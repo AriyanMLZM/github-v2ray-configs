@@ -2,7 +2,8 @@ name: Update V2Ray subscriptions
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    # Every hour at minute 17 UTC (minute 47 in Iran, UTC+3:30).
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -38,17 +39,10 @@ jobs:
 
       - name: Commit and push changes
         run: |
-          git add -- \
-            All_Configs_Sub.txt \
-            All_Configs_base64_Sub.txt \
-            ':(glob)Sub*.txt' \
-            Base64 \
-            Splitted-By-Protocol
-
+          git add -A
           if git diff --cached --quiet; then
             echo "No generated files changed; nothing to commit."
             exit 0
           fi
-
           git commit -m "🔥 Updated 1 hour ago! 🚀"
           git push

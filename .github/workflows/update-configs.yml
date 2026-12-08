@@ -2,7 +2,7 @@ name: Update V2Ray subscriptions
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -26,7 +26,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: '22'
 
       - name: Generate subscriptions
         run: npm run build
@@ -50,5 +50,5 @@ jobs:
             exit 0
           fi
 
-          git commit -m "chore: update proxy subscriptions"
+          git commit -m "🔥 Updated 1 hour ago! 🚀"
           git push

@@ -10,8 +10,8 @@ The aggregator creates `Sub1.txt`, `Sub2.txt`, and so on. Each file contains up 
 
 Example:
 
-- Plain text: `https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Sub1.txt`
-- Base64: `https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Base64/Sub1_base64.txt`
+- Plain text: https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Sub1.txt
+- Base64: https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Base64/Sub1_base64.txt
 
 ### Protocol-specific subscriptions
 

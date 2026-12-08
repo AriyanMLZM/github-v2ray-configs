@@ -122,7 +122,7 @@ async function createSplitFiles(configLines) {
 
 	for (let index = 0; index < chunks.length; index += 1) {
 		const number = index + 1
-		const title = `🆓 Git:barry-far | Sub${number} 🔥`
+		const title = `🔥 Ariyan V2Ray | Sub${number} 🚀`
 		const content = profileHeader(title) + chunks[index].join('\n') + '\n'
 
 		const plainPath = path.join(ROOT_DIR, `Sub${number}.txt`)

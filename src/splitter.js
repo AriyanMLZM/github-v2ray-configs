@@ -47,7 +47,7 @@ async function main() {
 
   for (const protocol of PROTOCOLS) {
     const fileName = FILE_NAMES[protocol];
-    const title = `🆓 Git:barry-far | ${protocol.replace("://", "").toUpperCase()} 🔥`;
+    const title = `🔥 Ariyan V2Ray | ${protocol.replace('://', '').toUpperCase()} 🚀`
     const content = profileHeader(title) + grouped[protocol].join("\n") + (grouped[protocol].length ? "\n" : "");
 
     await writeText(path.join(OUTPUT_DIR, fileName), content);

@@ -1,0 +1,13 @@
+{
+  "name": "github-v2ray-configs",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Aggregate public proxy subscriptions and publish protocol-specific feeds.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/aggregator.js && node src/splitter.js"
+  }
+}

@@ -1,0 +1,54 @@
+name: Update V2Ray subscriptions
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-v2ray-subscriptions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate subscriptions
+        run: npm run build
+
+      - name: Configure Git identity
+        run: |
+          git config user.name "AriyanMLZM"
+          git config user.email "ryanmolazem@gmail.com"
+
+      - name: Commit and push changes
+        run: |
+          git add -- \
+            All_Configs_Sub.txt \
+            All_Configs_base64_Sub.txt \
+            ':(glob)Sub*.txt' \
+            Base64 \
+            Splitted-By-Protocol
+
+          if git diff --cached --quiet; then
+            echo "No generated files changed; nothing to commit."
+            exit 0
+          fi
+
+          git commit -m "chore: update proxy subscriptions"
+          git push

@@ -3,12 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://4f160454-fbf5-4e61-9d83-78f6b6c25d80@13.51.238.84:42316?security=none&encryption=none&headerType=none&type=tcp#TEL;Father_vpn
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMWTk0Q0w4SG91VXdFUEYz@4.168.234.5:443#@v2rayng3
-vless://716903b1-e6bf-4420-9e27-65e4451692e9@201.34.137.15:4100?&type=ws&headerType=none&host=live.ok.ru&path=%2Fv1#%3E%3E%40v2nodes%3A%3ARU
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#خرید اشتراک اختصاصی @MDvpnSECBot
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&host=farsnewsir.pages.dev&fp=unsafe&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#@meliproxyy
-vless://01a21e01-6098-4c3b-a6fd-1a04d64d0c7f@cdn6.goonars.com:443?security=reality&encryption=none&pbk=VWDBW2RS3o-oFBrSNdpncoaVVU8KixbPNHoj4-Wy7lM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn6.goonars.com&sid=04a69fc6#@Tarkshodeh 🇸🇻
 vless://8e8e4592-6088-4d00-b061-ef5456d0eb9c@hys41.wba-pn.ru:443?encryption=none&fp=chrome&path=%2F&security=tls&sni=hys41.wba-pn.ru&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AXX
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnlzNzdwcG5hdDZ3Mnln@51.38.127.93:8080#خرید اشتراک اختصاصی @MDvpnSECBot
 vless://1My-chanel-Telegram-ATOVPN @167.104.219.66:18361?security=&encryption=none&headerType=&type=tcp#@ATOVPN_گیگی3500⚡  لکویشن ترکیه
@@ -83,3 +77,9 @@ vless://273e9057-8167-4d17-8de3-d44c82037cda@188.114.98.0:2083?path=/&security=t
 trojan://MiTIVPN@151.101.56.56:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇳🇬
 vless://766651c7-b5fa-4607-a1a9-2634bd41be23@login.arakphone.ir:5856?security=reality&encryption=mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc&pbk=nBD2ihLe0x5LzNWwktlZ3TizzxbY0GycKD99ttVem3c&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=9f75b4941decb98b#@V2ray_confiig
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@leviko-fi8504.shopingggg.ir:8009?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&sni=hy.cksurge.ir#🔵@chillguy_vpn
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.19:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#🇳🇱@Azaranv2ray
+vless://3d730013-2c01-42bd-9034-7aaf56da37bb@pl8.bexait.ir:2434?security=reality&encryption=none&pbk=yzCvRpbQ-cRePaJAuQkw42_xEf-R860gFsQwoPki2E0&headerType=none&fp=chrome&type=tcp&sni=icloud.com&sid=9de041877612a718#🇵🇱 Poland
+vless://4e2246aa-e475-4522-bb64-b30078ae24d2@cl.northbookway.shop:9090?encryption=none&security=reality&sni=play.google.com&fp=chrome&pbk=PjrfeECmiwCprZuCEwKnBMHR-DrMsJD3grImGepVpE0&sid=875f583f92dbd40e&type=grpc&authority=&serviceName=grpc-main-2026&mode=gun#[🇮🇷]t.me/v2ray_configs_pools
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCUjVONXBOUTQzUWVFakdyd3d5cHNCTWRVR3N2U282LQ@dash.chiex.ir:1349#@v2ray_configs_pools
+vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@95.182.89.112:443?security=reality&encryption=none&pbk=kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mcus.67resserv67.info&sid=29455a3a790acbd0#@meliproxyy
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.61-0187

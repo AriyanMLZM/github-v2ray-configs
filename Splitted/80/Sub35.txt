@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.133.149.26:22223?encryption=none&security=none&type=tcp#🇬🇧240546 | ⚡️Telegram = t.me/SOSkeyNET
-vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=akzvjfpucditncujua.fcloudservices.site#@appsooner کانال تلگرام 🕊️
 vless://6f2857ee-4d43-417f-8a60-6f29becf061f@45.151.70.116:443?encryption=none&security=reality&sni=www.amd.com&pbk=O-B_Lb2sUV9VaUIv0_d6gVMA20oSKEd1wwyZ5vJYvh8&sid=836c3060&type=tcp&headerType=none#🇩🇪All¹ | @BigSmoke_Config
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.199:8080?#Channel : @Daily_Configs
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@193.29.139.234:8080#@meliproxyy
@@ -83,3 +81,5 @@ vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&
 vless://d171ca507f47835e6bad52df8369af13@69.46.46.71:443?path=/ws/d171ca507f47835e6bad52df8369af13&security=tls&alpn=http/1.1&encryption=none&host=net-7a9ed4-1d0d16-production.up.railway.app&fp=chrome&type=ws&sni=net-7a9ed4-1d0d16-production.up.railway.app#All Operators @MaSTeRSeRVeR1
 trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=loosnsj5aboijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#Telegram 👉🏼 @planB_net  • 10
+vless://94a36075-670c-408f-a81e-601f98e7ecc5@www.cdnwizardxray.com:22?security=none&encryption=mlkem768x25519plus.native.0rtt.LiAF7TBMB4ODfh3BchCzsFXcYv-Jb87Fshc5y_MnaTU&host=render.com&headerType=http&type=tcp#🇺🇸 UpsetVPN|🚫 ɴᴏ ᴀᴅꜱ
+vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=/vless/&security=&encryption=none&type=ws#Tel-@AZARBAYJB1🌶️ 5

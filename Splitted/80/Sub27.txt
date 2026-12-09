@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@185.164.175.81:19999#🇩🇪All³ | @BigSmoke_Config
-ss://YWVzLTI1Ni1jZmI6VVRKQTU3eXBrMlhLUXBubQ==@185.135.86.175:9033#⚡03 | ⚡Telegram = t.me
-vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?security=reality&encryption=none&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&headerType=none&fp=chrome&spx=/b3f2fa7448676a1&type=tcp&sni=nvplm.stg.nvidia.com&sid=3b#@MDvpnSEC ✅
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=/?Telegram---Safewebsbot&headerType=none&type=tcp&flow=xtls-rprx-vision-udp443&sni=fuck.rkn&sid=01#✧𝗝𝗼𝗶𝗻 ➠ @v2raymelliii✧
 vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?flow=&type=tcp&headerType=none&security=tls&sni=akzvjfpucditncujua.fcloudservices.site&alpn=http/1.1,h2&fp=chrome#@iran_v2ray1
 vless://bcc2f72f-62ea-4d2d-914a-8a6ae5409724@78.159.245.51:6443?security=reality&encryption=none&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=docs.helpscenter.xyz&sid=4c2f8435d7555b76#@Tarkshodeh 🇮🇱
@@ -83,3 +80,6 @@ trojan://0a86dc91-6585-4718-a9f9-1d79c50404fe@trj.thugiping.com:443?security=tls
 vmess://eyJhZGQiOiIxNzIuNjcuMTUzLjEyNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJATmV4R296YXIgfCA4Iiwic2N5IjoiYXV0byIsInNuaSI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.36:19999#%F0%9F%87%A6%F0%9F%87%AAAE-151.241.19.36-0123
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.4.91:443?security=reality&encryption=none&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=pl2.nfnpx.online&sid=c47eebaddf019503#برای اتصال دائمی جوین شو🫟 TelegramID ⌲Express_freevpn 🪩
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱
+vless://e2bef06b-9dc1-4a96-833a-d90a924b0c47@par.molipen.ir:6543?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=Azarbayejan.molipen.ir#@VPsave
+vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=/&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi#@NexGozar | 12

@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://5d6d933d-948e-40dc-896b-a56f63a6ec9d@bn.krypton.info.tr:1500?encryption=mlkem768x25519plus.native.0rtt.dJfiBjt1uhgUJkOXFTdvasYLBkSUS3AivBdEFPNbjBw&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&host=bn.krypton.info.tr&sni=arxiv.org&fp=chrome&alpn=h3,h2,http/1.1&pbk=AmZpQrL6anpwch9Gr84yoLo4-87Ubpt9lH0lfUBZgD0&sid=392c2513a04dfb37#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🏉
-vless://5ab065b0-2c7a-45a0-829d-9af9af7d8e05@152.53.120.90:50955?security=none&encryption=none&headerType=none&type=tcp#@Begoo_VPN ³⁰¹
-vless://780aa2f6-1a02-4fa2-bcd0-fa7d469bdff7@wwww.qarvian.ir:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
 vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&fp=chrome&spx=/&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#@v2ray_phoenix
 vless://85c4c0ce-08ef-493d-96f3-a711a70ec995@104.21.38.220:443?security=tls&encryption=none&type=ws&host=cxrolvpn.vipserver2.workers.dev&path=/TvPAJHXEXlFdLMqF?ed=2560&sni=cxrolvpn.vipserver2.workers.dev&fp=chrome&alpn=http/1.1#Join Tel: @CxrolVPN (8)
 vless://2ab04aa0-5f28-432f-96c7-d168d09973d8@103.21.244.255:80?encryption=none&security=none&type=ws&host=hidden-river-df80-ppal03.bewome9099.workers.dev&path=/?ed=2560#😎Tel: @pPal03😎Join Telegram😎
@@ -55,6 +52,7 @@ vless://23330bd9-62f9-0001-b0a2-41c7951bb51b@178.254.168.56:443?security=reality
 vless://91c1a221-05b2-4dd5-b5ab-d9793f8a7a6b@87.58.203.4:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl8.zelviroi.org&sid=7da3ba09a037e956#@Nexus_Panell چنل تلگرام
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#5
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#[🇳🇱]t.me/ConfigsHub
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#United+States
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@153.56.228.241:443?security=reality&encryption=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=6d0d3ct.se5.h1clayd.shop&sid=5d790b096b251cd7#Tel@MARAMBASHI 🇳🇱
 vless://05d7a479-a099-40cf-aecf-41aa934767b0@93.152.215.176:8443?path=/api/v1/events&security=tls&encryption=none&insecure=0&host=nl5.hap-plus.ru&fp=chrome&type=ws&allowInsecure=0&sni=nl5.hap-plus.ru#@hopev2ray❣️
 vless://7d5cdbb1-9632-483a-9b50-27932cfa9390@188.132.174.14:24?security=none&encryption=mlkem768x25519plus.native.0rtt.ANymG3pbNTc9XneprZhNvxHRz5_PxHksy0egsbnZXFA&host=play.google.com&headerType=http&type=tcp#ترکیه🇹🇷 @ATOVPN_گیگی3500⚡
@@ -83,3 +81,5 @@ vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9z
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?security=reality&encryption=none&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=ae1.nfnpx.online&sid=eda3fdbedf69a6a3#@MigMigVPNSHOP
 vless://46b43ca5-c192-4e45-9515-f393ed9835b0@138.124.6.228:443?encryption=none&fp=chrome&host=fi1.internium.forum&mode=auto&path=/connect&security=tls&sni=fi1.internium.forum&type=xhttp#🇨🇭CH-🚀@VPNine1
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080#@V2raySamanbot
+vless://b8f74944-eece-4b77-bd5e-d7a37a737275@82.27.2.201:443?encryption=none&fp=chrome&host=n-eu-oidh.amberfieldtech.com&path=/ws-vless&security=tls&sni=n-eu-oidh.amberfieldtech.com&type=ws#🇩🇪DE-🚀@VPNine1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsUHFZN3ZQMUZRNkVONDdjVXF3MmE1dFpYQV9HQXFGXw@213.176.16.147:1080# 🇳🇱8@shadowsockskeys

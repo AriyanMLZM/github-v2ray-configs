@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱
-vless://e2bef06b-9dc1-4a96-833a-d90a924b0c47@par.molipen.ir:6543?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=Azarbayejan.molipen.ir#@VPsave
-vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=/&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi#@NexGozar | 12
 vless://a70646b9-a42b-48a9-80f6-a74e4eeb0d54@configfori.up.railway.app:443?encryption=none&security=tls&sni=configfori.up.railway.app&insecure=0&allowInsecure=0&type=httpupgrade&host=configfori.up.railway.app&path=/Telegram2:@Configfori#Telegram: @Configfori
 trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?alpn=http/1.1&fp=chrome&host=5.222.50.86&path=/connect/c793b4d749868ce5ebc23da06570f20e&security=tls&sni=5.222.50.86&type=ws#@pass_net 2
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=wccfu-ru-79dc.my-fade.cloud#@MigMigVPNSHOP
@@ -83,3 +80,6 @@ vless://f88d7990-7fe5-41d2-8c46-b498869cebea@bofallow.vurneq.ir:80?encryption=ml
 ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦
 vless://bfb5689c-90f4-4a0e-99fb-5f44f4faca92@yellow-1hmq5ehr3ievlnabv8l2.concept7.ru:443?sid=6b86b273ff34&spx=/&type=tcp&fp=chrome&headerType=none&security=reality&encryption=none&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&sni=api-maps.yandex.ru&flow=xtls-rprx-vision#AhmadV2ray 🇩🇪
 vless://11111111-2222-1111-1111-111111111111@Everyday-VPN.Telegram-Channel:443?mode=gun&security=tls&encryption=none&type=grpc&serviceName=#سرورها به ترتیب خلوت بودن از بالا به پایین مرتب شده اند:
+vless://232b90ca-1111-4b42-9544-07be1c12d9bb@185.227.137.69:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.digiturunc.com&fp=chrome&pbk=D0XU_vaxhJewIPzWLbXIVHfoq68Jcu48HUp9I4r30xU&sid=d211e464747fdf2c#🇹🇷 @UpsetVPN
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@193.29.139.234:8080#@V2ray_Alpha🛑 4
+vless://9d440601-dafc-40fc-a844-f7328b303604@soskeynets.lockdwn.com:8443?security=reality&encryption=none&pbk=s0oqxG7re5zHdXnKJvIPkMlo35O33LgS7nR0XjKAZjo&headerType=none&fp=chrome&spx=/so82mwvi99lkj6w&type=tcp&sni=dzen.ru&sid=7951018c4b35#🇺🇸139883 | ⚡️Telegram = t.me/SOSkeyNET

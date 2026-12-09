@@ -59,7 +59,7 @@ jobs:
           # Preserve the latest working tree and combine the commits.
           git reset --soft "HEAD~$COUNT"
 
-          git commit -m "chore: consolidate subscription updates"
+          git commit -m "✨ Daily Cleanup"
 
           # Refuse to overwrite remote changes made after checkout.
           git push --force-with-lease origin main

@@ -3,12 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://0d395568-76c1-4264-aa88-4b9d0bfacc25@brooded-plod.sports-streams.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=game.worldoftanks.com#Kansas City via Istanbul · Domain
-trojan://mitivpn@188.114.97.6:443?path=https://chatgpt.com&security=tls&alpn=http/1.1&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=mitivpn.sddde.ssddl.globddal.fassdtdly.cow.mitivpn.site#TEL;Father_vpn
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080#@Shh_Proxy-New⁹
-trojan://a75243d0f5c2e31bd6c8c118b4f6442f81ad@176.122.173.224:443?allowInsecure=1&sni=www.cloudflare.com#⚡05 | ⚡Telegram = t.me/ex_proxies
-vless://7715a37f-866a-4845-8c1c-4ee7d450ac96@pasarguardpanelmmd4.nenenet1.ir:5055?security=none&encryption=none&headerType=http&type=tcp#@leviconfigs🪐-17
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.212:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#@leviconfigs🪐-5
 vless://9412d680-6db4-436c-ba67-13eae8fb609b@87.58.203.36:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl8.zelviroi.org&sid=7da3ba09a037e956# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 vless://521d384f-450a-49fc-b9cd-d47f58694efd@204.11.2.127:59281?encryption=none&type=tcp&security=reality&fp=chrome&sni=microsoft.com&pbk=4K7x16NGDZo_Aab1KDA-PuwG9kna01BQh0xmChru8X0&sid=05cb8bed1b6fd3cc&spx=/d6fec236fa8bc95#⚡️ @Nap_v2ray 🇩🇪
 vless://eb5391dc-2b87-4141-9f8a-ce6956d8f979@168.119.97.118:443?security=reality&encryption=none&pbk=PCJTnX1bXxTj1kovn7SkKDWblbYkT4NAxhbHn_0Xw3E&headerType=none&fp=chrome&spx=/23e407b78105c99&type=tcp&sni=images.apple.com&sid=ef94fb929a#@Begoo_VPN ³⁰⁷
@@ -83,3 +77,9 @@ vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJo
 vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=szqbx-ru-77dc.my-fade.cloud#@Selinc
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&spx=/HesarWeb&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@V2raySaman
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.54-0150
+vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#@V2ray_confiig
+vless://44c8b101-0548-403f-8396-f8ebdeee0259@caudal-reason.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=supersklep.pl#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍁
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2YmZJRW84WnlKeWNEUnhI@52.236.66.41:443#[14077] - Telegram : @V2All
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#@FarazV2ray
+vless://7c9b4360-6be9-47f2-ace9-b87297ea3d8f@157.90.165.181:11762?security=reality&encryption=none&pbk=R2gKMF0Tetlnesc1pPkZH9NaOeehw-f5_U9JKG_cLjU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=swdist.apple.com#@hopev2ray🧡
+ss://aes-256-gcm:itzvpn@321@107.161.160.28:8388#🇩🇪All⁷ | @BigSmoke_Config

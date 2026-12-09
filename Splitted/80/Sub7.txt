@@ -66,7 +66,6 @@ vless://64ce5faf-427b-4dd1-926c-6b7ced6b8c38@199.232.78.160:443?pcs=cd6e838b9bfe
 vmess://eyJhZGQiOiI0My4yMjguMTI2LjE4NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI5ZTVjNmViZi0zNWY5LTQ5YTMtOWYxMi1jYmEyYjdjZGJjY2IiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjQ3NjMwIiwicHMiOiJAbGV2aWNvbmZpZ3Pwn6qQLTIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?sni=ea3933t.fi1.h1clayd.click&type=tcp&sid=8bb8b79f1b956c75&headerType=none&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&encryption=none&security=reality#kurdconfig
 vless://4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98@x4.c0-8.ccwu.cc:443?security=tls&fp=chrome&alpn=http/1.1&sni=x4.c0-8.ccwu.cc&type=xhttp#🚀@VPNine1
-vless://bc058e69-0444-4c7b-98da-bd67f0b143da@130.12.242.106:443?security=reality&encryption=none&pbk=vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8&host=/%3F&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#%40V2ray_confiig
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.212:8080#@hex_proxy ²
 vless://d0f0a880-0df1-48c9-bdf1-5669fb9483ce@144.31.168.59:443?security=reality&encryption=none&pbk=SB1uC0OEveYjSiS_Nuw9Ld-uVVXWqi794OGnldthY3I&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aotocon.ggisopi.su#@Tarkshodeh 🇺🇲
 vless://b6e5dc56-836f-48c1-9163-b0b0b43b647d@178.172.227.228:14430?type=ws&host=178.172.227.228&path=/vless#🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾
@@ -83,3 +82,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8
 vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?path=/zaya&security=none&encryption=none&host=d18hybc8il36ui.cloudfront.net&type=ws#@NexGozar | 5
 trojan://9daff824-6a0c-45c3-8331-6429342fdc65@18.167.36.41:80?security=tls&sni=czs1000.com#%F0%9F%87%AD%F0%9F%87%B0HK-18.167.36.41-0094
 vless://5e09cbb4-6bdf-417f-837e-1c3359d20a37@angel.wowwow851.ir:20873?encryption=none&security=none&type=tcp#@VPsave
+vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?security=reality&encryption=none&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=brointelengence.com&sid=1c3e8241a8743df9#Tel-@ProxyMtAlpha🌰 7

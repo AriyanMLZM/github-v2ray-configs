@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.165:443#@V2rayNPVTConfig
 vless://280f4d33-69fb-4f0d-a4c3-fe0bf841009f@43.161.193.181:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=nf9eFC0yVVO-peA-wmZ1EEIwAaSstK2JN3tJV0WNJQE&sid=8c994df3c4e175a4&type=tcp&headerType=none#🇭🇰12 | ⚡Telegram = t.me/ex_proxies
 vless://76f48d1f-113a-4f4a-b67b-ecc8dc172218@hw7.jirjirakirani.com:993?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=hw7.jirjirakirani.com.#@ICV2RAY
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#Telegram 👉🏼 @planB_net  • 08
@@ -83,3 +82,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dktOdWRWLU44QVVDcnlrUGl5em5B@location15.cpa
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@8.209.81.101:443#🇩🇪240316 | ⚡️Telegram = t.me/SOSkeyNET
 vless://44573770-963a-41f5-a080-3cc11e4957a2@82.24.203.37:2087?encryption=none&security=none&type=ws&path=/5c62e3c616d8#Telegram:@v2rayng3
 vless://5e09cbb4-6bdf-417f-837e-1c3359d20a37@angel.wowwow851.ir:20873?encryption=none&security=none&type=tcp#🇸🇪240478 | ⚡️Telegram = t.me/SOSkeyNET
+vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.225:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#@leviconfigs🪐-12

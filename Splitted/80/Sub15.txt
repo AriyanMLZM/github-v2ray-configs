@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://95f85937-7b95-45c4-8d69-95da6a978569@dl.megadrishto.com:443?encryption=none&type=grpc&mode=gun&serviceName=stats.v2.StreamService&security=tls&fp=chrome&sni=dl.megadrishto.com&alpn=h2#⚡️ @Nap_v2ray 🇵🇱
-vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?encryption=none&type=xhttp&mode=stream-one&path=/es/?TELEGRAM—B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub—TELEGRAM?ed=2048&extra={"xmux":{"hMaxReusableSecs":"1140-1260","maxConnections":3}}&security=tls&fp=chrome&sni=7d1a74fd.ferrin.uk&alpn=h2#⚡️ @v2rayToXIC_bot 🇪🇸
 vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTgwMDAiLCJwcyI6InZwbmJheiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 vless://466f1e48-4591-4827-85f6-2e3f3719ebaa@91.92.49.71:12391?security=reality&encryption=none&pbk=X7yrQMlwGPtAz3-tp5ZYNl4TsK7-eZhEZT_UXnIYYEc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=polandauth.travel-train.cc&sid=0ae49955ad8a90c4#@VPsave
 vless://1666cdd5-b83f-4dfd-bc46-3af4325e5d87@23.175.24.80:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&security=reality&pbk=Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE&sid=9c29d5bf24cadfba#تو کانال نتورلد نباشید قطع میشن@networld_vpn
@@ -83,3 +81,5 @@ ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#YFZ 649 @Outline_Vpn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#Channel : @Daily_Configs
 vless://844b758f-2a62-47fa-986f-5d71634ba2fe@leg.pesfifa.monster:13493?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=cloud.ir&headerType=http&fp=chrome&type=tcp&allowInsecure=0&sni=leg.pesfifa.monster#@MDvpnSEC ✅
+vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@MDvpnSEC 📍🇪🇺
+vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:57589?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.kBgqWiIjAtPWX9lrvFIIh991kpuZYMfgzTP4PjWncy0&pbk=gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg&fp=chrome&type=xhttp&sni=translate.google.com&sid=993c3d2bb93b03db#🇨🇦CA-🚀@VPNine1

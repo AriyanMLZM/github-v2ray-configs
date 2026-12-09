@@ -3,12 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@foriran.captain-na.com:49448?security=reality&encryption=none&pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY&host=technolife.com&headerType=http&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=896ca4#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🌼
-vless://7a46821a-fbd6-36e8-6a92-31b25d114920@demsn.welnax.ir:9443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=demsn.welnax.ir#@ICV2RAY
-vless://3bcedf7c-940a-478b-9555-217c740c5320@B1.abol.ahbpanel.ir:443?security=reality&encryption=mlkem768x25519plus.native.0rtt.fLgiRfeOJU5mDKpjd68AtYao6eKlNPszsJhg29IghSU&pbk=DBdgnNwtT2_qYt6twpSiIVrui9cbUDmJGdqnxq76hX0&headerType=none&fp=chrome&type=tcp&sni=tapsi.ir&sid=e645e5837f9f02f8#🇬🇧@AZARBAYJAB1
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080#@VPsave
-vless://8f154051-5b60-4e04-8880-a416c133a61b@31.77.56.68:2052?encryption=none&security=reality&sni=cdn.ozon.ru&pbk=4UA4nr9RIIEOC6ZDK5AHkj5v0Q-e3_jNeVI5cIgPSg4&sid=24&type=grpc&mode=gun&authority=&serviceName=plogrpc#🇩🇪All⁷ | @BigSmoke_Config
-vless://5b754a1a-11aa-4df9-a8ba-44af9a579fe1@94.228.171.159:8443?security=reality&encryption=none&pbk=hcjZwWlIplwEKT-Ea-vTM2n4jwiTCeL9wTUZG0WgCj0&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=de.b2ai.top#@Tarkahodeh 🏴󠁧󠁢󠁷󠁬󠁳󠁿
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptZmhxMWtkc3V5eTU1aW5x@51.77.144.182:8080#@MDvpnSEC 4️⃣
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#🇯🇵04 | ⚡Telegram = t.me
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#@GozargahAzad|🏁
@@ -83,3 +77,9 @@ vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?path=/?Telegram
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ==@208.69.78.133:443#[🇨🇭]t.me/v2ray_configs_pools]
 vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?path=/&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#Channel id: @ConfigV2RayNG 🇺🇸
 vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#@Shh_Proxy-New¹²
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?path=/?Telegram—V2ray_confiig—V2ray_confiig—V2ray_confiig—V2ray_confiig&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#@V2ray_confiig
+vless://89eeb27d-1a8c-4d84-9ca4-75d614d19900@webshecan.webredirect.org:2083?type=tcp&security=reality&fp=chrome&pbk=TTyvgA7WXFTrzGfnc3n2thNNEcWc_GWReVsvs5Gd9D4&sni=www.theverge.com&flow=xtls-rprx-vision&sid=7f321171&spx=/#@Webshecan-mci2
+vless://7d01ce6f-a998-4f16-b76f-ca42461d44f3@196.240.5.22:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=7d01ce6f.ferrin.uk#kurdconfig
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?path=/??ed=512&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#Tel@V2ray_confiig
+vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@212.115.55.88:8443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=vless-grpc-reality&allowInsecure=0&sni=lesnoy-cherdak.duckdns.org#@NexGozar | 9
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.210:8080#@FarazV2ray

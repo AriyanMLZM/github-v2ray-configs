@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://13e541f3-d09d-4633-89df-8513db0ced20@45.86.60.174:16443?encryption=none&type=tcp&security=none
+vless://93fff543-82f3-4cf2-a7be-e86fee09711d@194.116.236.18:443?security=reality&encryption=none&pbk=bdyH-J_6-eZzTVT0NDIaGQ1Zkq_WWLXG_0LnZnSRiwU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com&sid=6901dbd2#@NexGozar | 8
 vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:57589?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.kBgqWiIjAtPWX9lrvFIIh991kpuZYMfgzTP4PjWncy0&pbk=gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg&fp=chrome&type=xhttp&sni=translate.google.com&sid=993c3d2bb93b03db#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ😶‍🌫️
 vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?mode=gun&security=reality&encryption=none&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&fp=chrome&type=grpc&sni=it.nvidia.com&sid=8a0cce76#Tel-@ProxyMtAlpha🐆 4
 vless://8fe5187b-f767-47ea-889e-946268b993f1@ne2.zovpn.pro:443?mode=auto&path=/germany-xhttp&security=reality&encryption=none&extra={"xmux":{"cMaxReuseTimes":0,"maxConcurrency":"16-32","maxConnections":0,"hKeepAlivePeriod":0,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000"},"headers":{},"noGRPCHeader":false,"xPaddingBytes":"100-1000","scMaxEachPostBytes":1000000,"scMinPostsIntervalMs":30,"scStreamUpServerSecs":"20-80"}&pbk=ucleuGPWvBGG_8cIjDdymbz6IBpFb052qfITM9EXA3k&fp=chrome&type=xhttp&sni=ne2.zovpn.pro&sid=4be3b5e3#YFZ 559 @Outline_Vpn
@@ -81,5 +83,3 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:80
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?type=ws&host=free.nadun.store&path=/#🇱🇰 Join+Telegram:@Farah_VPN 🇱🇰
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999#@vpnsal
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.223:8080#@FarazV2ray
-vmess://eyJhZGQiOiJ3dzExLmxldmlrb2dqZ2ZkZC5pciIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiVGVsZWdyYW0tTGV2aWtvX3YycmF5IiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiI+PkB2MnJheU5HX01hdHN1cmk6OlhYIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@ConfigV2RayNG

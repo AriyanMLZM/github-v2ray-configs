@@ -3,6 +3,9 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://YWVzLTI1Ni1nY206cFgwdWhVM1pqVWNMV1lzMFZlejU1Qk8zSm9RclJsTA@172.238.244.13:17000#@daredevill_404
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@nl-egl-1.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#@filembad
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#@cnetvpn 🇧🇷
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.193.126:22222?encryption=none&security=none&type=tcp#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ👻
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@img2.plumstatic.com:443?path=/ws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=img2.plumstatic.com#@VPsave
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.137.99.183:19999#7
@@ -80,6 +83,3 @@ trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D
 vless://e676c6c8-44a8-4a1d-82cc-821a1f70f0c0@31.76.11.83:25150?type=tcp&encryption=none&security=none#Telegram:@v2rayng3
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5ZHRrc3hoeWRqYmprZzB3@198.100.154.175:8080#⚜️ @MDvpnSEC
 vless://2e409cdc-d0c9-4fc0-b285-9371034b8002@6.call-me-seyed.ir:2052?path=/&security=none&encryption=none&type=ws#TEL;Father_vpn
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.133:19999#@Shh_Proxy-New⁹
-vmess://eyJhZGQiOiIxNzIuNjcuMTUzLjEyNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJDb25maWdWMlJheU5HICIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==
-vless://06184d34-c8c0-403b-9df7-f5cbd865650f@57.131.38.163:2053?security=reality&encryption=none&pbk=r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=26add55edd7d1e11#@v2ray_phoenix

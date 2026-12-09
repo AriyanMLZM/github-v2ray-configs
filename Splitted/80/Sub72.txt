@@ -3,6 +3,10 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#@FarazV2ray
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.18-0132
+vless://3f3bb5cc-da8b-4551-8b76-ba223f1a5255@18.192.50.101:443?security=none&encryption=none&headerType=none&type=tcp#TEL;Father_vpn
+vless://0014494c-3294-4800-88cd-7a7d9ff7fb9a@167.233.183.188:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=static.108.112.28.2.clients.your-server.de#Channel : @Daily_Configs
 vless://5d6d933d-948e-40dc-896b-a56f63a6ec9d@wall.krypton.info.tr:1080?encryption=mlkem768x25519plus.native.0rtt.vYki-vWsC0wrKGDWogIVHHYear7TQXg7eznnOCDeSD0&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=newsweek.com&fp=chrome&alpn=h3,h2,http/1.1&pbk=dD0xcZfxhUOXZ8ychRNx8NaYFUDusatY-ZNVWxBpBjo&sid=a8402297b0c80657#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🎴
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.215:19999#@v2ray_phoenix
 vmess://ewogICAgImFkZCI6ICJ2bGVzc2UuZnNvbndvbi50ZWNoIiwKICAgICJhaWQiOiAwLAogICAgImhvc3QiOiAidmxlc3NlLmZzb253b24udGVjaCIsCiAgICAiaWQiOiAiMTEwMGI2MzItZDgyZi00NDI3LWFlNmItNjA4Y2JlYjQ4ZDQ2IiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiLyIsCiAgICAicG9ydCI6IDgwODAsCiAgICAicHMiOiAi8J+HqfCfh6pERS0xNzIuMTA0LjI0MC4xMzAtMDIxMyIsCiAgICAidGxzIjogIiIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwKICAgICJzbmkiOiAiIgp9
@@ -79,7 +83,3 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=realit
 vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&insecure=0&host=ch2.skskks.top&fp=chrome&type=xhttp&allowInsecure=0&sni=ch2.skskks.top#@V2ray_Alpha🐏 6
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#@v2rayyng7Irancell💛
 vless://35d200f6-7efa-47de-9b15-6d1ce422a295@login.arakphone.ir:8510?security=reality&encryption=mlkem768x25519plus.native.0rtt.zWfn9WHxOM2pL50jp_e6NXclWU_11qXrxRt4SEUtc2Y&pbk=xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o&headerType=none&fp=chrome&type=tcp&sni=farsroid.ir&sid=a66144f6e5932875#@fastkanfig
-vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=/BetForward&security=tls&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#Channel : @Daily_Configs
-vless://4077de3d-64cb-41cb-bee2-9178210e5fb4@167.233.54.146:2087?security=none&encryption=none&host=play.google.com&headerType=http&type=tcp#🇩🇪139762 | ⚡️Telegram = t.me/SOSkeyNET
-trojan://mitivpn@151.101.56.7:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇧🇿
-vless://3dbd2e43-dd29-40ba-aead-3ed188c8406c@185.130.107.43:443?security=reality&encryption=none&pbk=PDJpX4cEwDlPqw4IEyKT-bVs9AUniAI-HJMh-rmfKEw&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=developers.cloudflare.com&sid=58cac806d4753cb3#Tel@MARAMBASHI 🇷🇺

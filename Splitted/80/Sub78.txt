@@ -3,6 +3,9 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+trojan://humanity@198.62.62.23:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#TEL;Father_vpn
+vless://918107a6-0f85-4081-b059-9a6cf87fae41@fl.sorixset.ir:443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&sni=pakar.sorixset.ir#🇹🇷@v2ray_configs_pools ♻️ سرورهای بیشتر عضو شو
+vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@130.78.30.61:443?security=reality&encryption=none&pbk=3yIoPy1a8rdUazJ6uF1jIemqEKHjJX_mUSWA6zdu9R0&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.odido.nl&sid=8ee296ee2677db93#@v2ray313 کانالمون 🎹
 ss://YWVzLTI1Ni1nY206MTIzNDU2@3.4.5.0:0#📡电报频道:@clashv8
 vless://2d8a9bbe-e3a0-642f-ef53-4dede527b315@url.valuenethealth.ir:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&alpn=h2&encryption=mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI&extra={#@VPsave
 vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=0a6d793d.ferrin.uk#@meliproxyy
@@ -80,6 +83,3 @@ vless://2d96d4d6-a276-4ab5-9f20-8dc5cbf6e902@72.35.246.31:1244?security=reality&
 vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?encryption=none&fp=&mode=stream-one&path=%2Fxh&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&security=reality&sid=635a76c25a4b1820&sni=www.amd.com&type=xhttp#%E2%AD%9544@oneclickvpnkeys
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@content.plumstatic.com:443?flow=&type=ws&path=/ws&security=tls&sni=content.plumstatic.com&fp=chrome#@NOFILTERING2
 vless://a7c34591-cc3c-49fb-a270-6f4ef8e12de3@fi3.nucu4ka.space:4443?security=reality&encryption=none&pbk=s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=bobaibiba.site&sid=b6e0c5d0f2d5f45d#@v2ray313 کانالمون 🎪
-vless://467d14d9-7056-4ecf-8975-116cbf8c9451@3.132.11.169:443?path=/interviews/472306-iran-phone-registry-fee-adjustment/&security=tls&alpn=http/1.1,h2,h3&encryption=mlkem768x25519plus.native.0rtt.MiHKuUT4Ska1aF3te7_gYCuk38O2b6hkJKkxYrKRDhI&fm={"tcp":[{"settings":{"clients":[[{"delay":0,"packet":"865pSVZUUJ+BKh4TNAyqTw==","type":"base64"}]],"errors":[],"servers":[[{"delay":1,"packet":"","type":"str"}]]},"type":"header-custom"}]}&insecure=0&host=dl.bluenetdm.dpdns.org&fp=chrome&ech=AGn+DQBlAAAgACCJY3Aut4Riejq4UPm1jEu9Yj6PtgfK5fEqpDFPkXXibQAkAAEAAQABAAIAAQADAAIAAQACAAIAAgADAAMAAQADAAIAAwADABZkbC5ibHVlbmV0ZG0uZHBkbnMub3JnAAA=&type=ws&allowInsecure=0&sni=dl.bluenetdm.dpdns.org#@meliproxyy
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#YFZ 603 @Outline_Vpn
-vless://caae1933-40df-4835-914b-28548e98e320@5.255.100.156:2053?mode=auto&path=/cdn-edge&security=reality&encryption=none&pbk=s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE&fp=chrome&type=xhttp&sni=cdn-ams1.xecox.com&sid=6e73f574962fd13b#@appsooner کانال تلگرام 🕊️

@@ -1,9 +1,6 @@
 name: Update V2Ray subscriptions
 
 on:
-  schedule:
-    # Every hour at minute 17 UTC (minute 47 in Iran, UTC+3:30).
-    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -11,7 +8,7 @@ permissions:
 
 concurrency:
   group: update-v2ray-subscriptions
-  cancel-in-progress: false
+  queue: max
 
 jobs:
   update:

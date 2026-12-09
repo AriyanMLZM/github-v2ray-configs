@@ -1,0 +1,65 @@
+name: Squash Hourly Commits
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Share the lock with the hourly workflow.
+concurrency:
+  group: update-v2ray-subscriptions
+  queue: max
+
+jobs:
+  squash:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 25
+          persist-credentials: true
+
+      - name: Configure Git identity
+        run: |
+          git config user.name "AriyanMLZM"
+          git config user.email "ryanmolazem@gmail.com"
+
+      - name: Squash consecutive subscription updates
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          EXPECTED_MESSAGE="🔥 Updated 1 hour ago! 🚀"
+          COUNT=0
+          COMMIT=$(git rev-parse HEAD)
+
+          # Count consecutive automated commits from HEAD.
+          while [ "$COUNT" -lt 24 ]; do
+            MESSAGE=$(git show -s --format=%s "$COMMIT")
+
+            if [ "$MESSAGE" != "$EXPECTED_MESSAGE" ]; then
+              break
+            fi
+
+            COUNT=$((COUNT + 1))
+            COMMIT=$(git rev-parse "$COMMIT^")
+          done
+
+          echo "Found $COUNT consecutive subscription commits."
+
+          if [ "$COUNT" -lt 2 ]; then
+            echo "Not enough consecutive commits to squash."
+            exit 0
+          fi
+
+          # Preserve the latest working tree and combine the commits.
+          git reset --soft "HEAD~$COUNT"
+
+          git commit -m "chore: consolidate subscription updates"
+
+          # Refuse to overwrite remote changes made after checkout.
+          git push --force-with-lease origin main

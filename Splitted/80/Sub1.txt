@@ -61,6 +61,7 @@ vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?security=tls&a
 vless://9e4f2282-d27b-47be-867e-de555f5f62e2@adgof.mgodping12.xyz:2087?encryption=none&security=tls&fp=chrome&alpn=h2,http/1.1,h3&type=grpc#@v2ray_configs_pools 🌍 🔥
 vless://4e37e658-7c6f-42c1-2ad1-0fe06f571656@game.celvixo.ir:2087?encryption=none&host=cp.xelzano.ir&path=/&security=none&type=ws#@VPsave
 vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?security=reality&encryption=none&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=brointelengence.com&sid=1c3e8241a8743df9#@VPsave
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.219-0267
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@37.19.198.160:443?#✅  @vistav2ray کانال ما ✅
 vless://95f1f90e-8d42-4fe7-e26a-64c8b292a13f@[::ffff:681f:10c5]:80?path=/whoiam&security=none&encryption=none&host=cLUb.PRe-LoAd.sitE&type=ws#🔺@DemonVpn🔻
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@47.250.209.214:443#🇲🇾 7@shadowsockskeys
@@ -81,5 +82,4 @@ vless://467d14d9-7056-4ecf-8975-116cbf8c9451@3.132.11.169:443?path=/interviews/4
 vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?encryption=none&mode=auto&security=none&type=xhttp#🕹️93@oneclickvpnkeys
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#@MDvpnSEC ✅
 vmess://eyJhZGQiOiIxNzIuODYuMTA4Ljc5IiwiYWlkIjowLCJob3N0Ijoid3d3LmJpbmcuY29tIiwiaWQiOiI5YmNmZDNiNS01ZjcxLTQ5MzgtYjFkMi1mOGZkZDg5NTA5NWQiLCJuZXQiOiJ3cyIsInBhdGgiOiIvIiwicG9ydCI6NDI5MDYsInBzIjoiQGZhc3RrYW5maWcgfCDYs9ix2YjYsSAxIiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==
-vmess://ewogICAgImFkZCI6ICJmdWxsYWNjZXNzdG9ob25na29uZ25ldC5henVyZXdlYnNpdGVzLm5ldCIsCiAgICAiYWlkIjogMCwKICAgICJob3N0IjogImZ1bGxhY2Nlc3N0b2hvbmdrb25nbmV0LmF6dXJld2Vic2l0ZXMubmV0IiwKICAgICJpZCI6ICIyNzRmMTFjNi1mNjliLTQwYjktODk2Ni1mMzllMDZlOTdiZTciLAogICAgIm5ldCI6ICJ3cyIsCiAgICAicGF0aCI6ICIvd3MiLAogICAgInBvcnQiOiA0NDMsCiAgICAicHMiOiAi8J+HrfCfh7BISy0yMDcuNDYuMTQ3LjE0OC0wMDkyIiwKICAgICJ0bHMiOiAidGxzIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLAogICAgInNuaSI6ICIiCn0=
 vless://3adf4e88-a947-4358-91e6-c70991e42251@welovefoxy.ir:27418?security=reality&encryption=none&pbk=NK6XDLgB4fTDPA0MrAbMO1lI-abil9GMoVwonnzW5U8&headerType=none&fp=chrome&spx=/c7a6da01e21369d&type=tcp&flow=xtls-rprx-vision&sni=www.sony.nl&sid=5c9fd647#@vmesskhodam

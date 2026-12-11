@@ -3,10 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vmess://eyJhZGQiOiIxMjkuMTU0LjYxLjE5NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJhOTE1YjFkNi1jZjI4LTRkYzgtZTRiNC1lMDljNDhjMzdlYzAiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjgwMCIsInBzIjoiVGVsLUBQcm94eU10QWxwaGHwn5ibIDYiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@135.148.42.13:8388#🏳️ @ELiV2Ray- 622698
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4TXJxNldVYnFGVzBjWXB4clg0dlNYSFNtVjZQdXJSVg@94.130.148.115:1202#🇩🇪241199 | ⚡️Telegram = t.me/SOSkeyNET
-vless://9b02fc4a-f9c1-4012-bb20-fff18b41ccea@es.vilarisvpn.com:443?mode=gun&security=reality&encryption=none&pbk=c316piyXrzqkE8pyYJ53-b7aCOD6jCntt2-My8EqXAE&fp=chrome&type=grpc&serviceName=GunService&sni=es.vilarisvpn.com&sid=f5156a058584490a#@V2ray_confiig
 vless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@87.239.249.137:443?security=reality&encryption=none&pbk=G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.foxsports.com&sid=91af08b1ce1f#@hopev2ray💜
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#@V2rayNPVTConfig
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@audio.plumstatic.com:443?path=/ws?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=audio.plumstatic.com#@B2Hub
@@ -83,3 +79,7 @@ vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.133:19999#🇺🇸241142 | ⚡️Telegram = t.me/SOSkeyNET
 vless://a6c4de33-b99f-4ea0-8762-67eedd3917cc@bropas.netbazshop.ir:8080?security=reality&encryption=none&pbk=n6X7NsIIyoJD95edXX99lNR4Rm26bTl_2nVo3sml4jI&host=/?Telegram---mehrosaboran&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=488942#@mehrosaboran
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#@FarazV2ray
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
+vless://29b81e1a-1989-4778-b0cb-a7223730f59d@5.223.74.174:2053?security=reality&encryption=none&pbk=pIkxGlcFFawk7e0T-2VcdFXOc9LsjoBhl47vl8EuRgg&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=5.223.74.174&sid=36151c48e28cfb65#@daredevill_404
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Channel : @Daily_Configs
+vless://4bdeee92-97e8-414d-bef6-ec1d5e2ab73b@185.171.202.105:443?security=reality&encryption=none&pbk=bZpzmeWiEJyJQy0W2hHc34Nr6BuFXj1UDd80Cbwh1Fk&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fra.loozerp.wiki&sid=ff776ff77be48b88#@daredevill_404

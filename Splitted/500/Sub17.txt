@@ -3,12 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://03f929bb-7a94-4400-a882-d846d18b614e@185.141.107.42:777?encryption=none&security=none&type=tcp&headerType=none&host=@BlueberryNetWork#@BlueberryNetWork
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NWt2WlA0dEIvMitsRXo1bndieGJtNkxUQTkxaSs3R1lLZlJndWxqSnNJVT06OWFaRkZVaDJPbG4vTTcxak8yd0VRSkV4RjlNSnRzZGtIZy9sVWIzOXVnTT0@206.1.102.18:34315#YFZ 673 @Outline_Vpn
-vless://6e79ac0c-fe6a-4160-9ce3-27bc98a8d8dd@87.58.203.176:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&host=/?&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl15.zelviroi.org&sid=7da3ba09a037e956#Tel@V2ray_confiig
-vless://7715a37f-866a-4845-8c1c-4ee7d450ac96@pasarguardpanelmmd6.vahidzhv.ir:5051?security=none&encryption=none&headerType=http&type=tcp#@leviconfigs🪐-5
-vless://db8494dd-389e-4bda-985a-14f79ccabe79@129.101.99.45:443?mode=auto&path=/static/chunk/f2a94e46&security=tls&alpn=h2&encryption=none&insecure=0&host=vod1.fragbase.club&fp=chrome&type=xhttp&allowInsecure=0&sni=vod1.fragbase.club#🇷🇺241159 | ⚡️Telegram = t.me/SOSkeyNET
-vless://91c1a221-05b2-4dd5-b5ab-d9793f8a7a6b@87.58.203.4:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl8.zelviroi.org&sid=7da3ba09a037e956# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 vless://a3875c94-e968-404c-b62d-5a292d20e6d8@103.21.244.4:80?encryption=none&security=none&type=ws&host=polished-limit-deb9-ppal03.latopi8673.workers.dev&path=/?ed=2560#💟Tel: @pPal03💟جوین بدید عزیزانم💟
 vless://9b4792ad-187a-4775-bf4f-9b17b0a774ce@194.41.112.152:8443?security=reality&encryption=none&pbk=TNsQJHoX2M2u07a6oEPb3tY9U08Aph4Qvdk76dAZdio&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mozilla.org&sid=82ed5803a8047a3e#@hopev2ray❣️
 vless://6c62c203-43d9-4cdc-817a-36d2384d03d6@beta.altheora.ir:7554?security=reality&encryption=mlkem768x25519plus.native.0rtt.iHAOnXZRbcPdzNLzz5agg1EBPxvvyFzGOTa1k8HuMT4&pbk=wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=913ba29b511713ad#@Shh_Proxy-New¹⁰
@@ -157,6 +151,7 @@ vmess://eyJhZGQiOiAiZGFzaGJvYXJkLm9qZXNob3AudG9wIiwgImFpZCI6ICIwIiwgImFscG4iOiAi
 vless://cd07ae0d-f31d-4209-a0a4-d9d9cfcca1ad@199.232.78.160:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=firefox.com#🔰 @prrofile_purple (تلگرام)
 ss://YWVzLTI1Ni1nY206S2l4THZLendqZWtHMDBybQ==@51.68.206.229:8080#🔺@DemonVpn🔻
 vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?security=reality&encryption=none&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&sid=b725584749527b07#YFZ 582 @Outline_Vpn
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#V2rayng_Fast
 vless://b6518e4f-06ed-427e-a0b6-07fef349f625@hostelers-vocatives.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=rss.worldoftanks.eu#@VPsave
 vless://5aa02d95-185d-4205-9d5d-306440cce49f@poli.appleseraj.ir:2083?path=/?ed=2048&security=tls&encryption=none&insecure=0&host=russia2.appleseraj.ir&type=ws&allowInsecure=0&sni=russia2.appleseraj.ir#@KAFING_2
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggNiIsImFkZCI6IjIwNC4xMi4yMjUuMjI2IiwicG9ydCI6IjQ0MyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInBhdGgiOiIvbGlua3Z3cyIsImhvc3QiOiJhdmdvYmVhdC5vcmciLCJ0bHMiOiJ0bHMifQ==#@VPsave
@@ -228,6 +223,7 @@ vless://09a07693-f802-4607-ba0a-472f1370d123@5.8.93.203:443?encryption=none&type
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#🇳🇱@FreakConfig
 vless://43488128-319e-f480-64ea-0acdc712e2a8@51.255.71.16:443?security=reality&encryption=none&pbk=ZnlCl_Jc2dV5-KK_ymmMcEDoe5lPyZ-5z_LGMRoiNTU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.booking.com&sid=b87063a35aaa942e#TEL;Father_vpn
 vless://a297506d-7144-40dd-95a8-8f36294ca7ba@144.31.166.216:8443?mode=gun&security=reality&encryption=none&pbk=P_cdQAUz9wosfHFZp0XcKe5b9cWb0YdBVOA3F9MpPhg&type=grpc&serviceName=api&sni=chatgpt.com#@ICV2RAY
+ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.46:8080#%40FarazV2ray%20
 vless://d08d180d-cb07-4d82-b1bd-1e42fa523cd7@45.130.125.0:443?path=/sg-orcl&security=tls&encryption=none&insecure=0&host=ads.ruangguru.com.cyylr.eu.cc&type=ws&allowInsecure=0&sni=ads.ruangguru.com.cyylr.eu.cc#TEL:Father_vpn
 vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@104.18.13.178:443?path=/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=kfz.enzonic.dev#@V2ray_confiig
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&type=grpc&serviceName=grpc&sni=passport.yandex.ru#📍🇪🇺 @MDvpnSEC
@@ -503,3 +499,7 @@ vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@yx.l110.us.ci:443?path=/&security=t
 vless://ba92afaf-c97a-434c-b9bc-68d04954f68d@serv2simbaserver.itsthepx.shop:8446?encryption=none&flow=xtls-rprx-vision&security=reality&sni=play.google.com&fp=chrome&pbk=4zpPgJJFenKuSLN8QAhoa2ZorDk67dLaJrgmuNnEZRo&sid=0123456789abcdef&type=tcp&headerType=none&host=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/#Channel : @Daily_Configs
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnlzNzdwcG5hdDZ3Mnln@51.38.127.93:8080#@MDvpnSEC ✅
 vless://e5cc16a6-ea42-46b2-82ae-ad2157e1641b@172.64.150.28:2082?path=/fp&security=none&encryption=none&host=hhlfy.twiladaphne.ndjp.net&type=ws#@hopev2ray❤️‍🔥
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:2096?security=reality&encryption=none&pbk=CrbrmnQIxwg3zNLzvT6D1osJg9Q_wDCYSFWtRL4GbS0&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fi-sn.shelter-vpn.site&sid=34c1b24258bd35f4#@V2ray_Alpha🫑 3
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#@v2rayyng7Hamrahaval💙
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&fp=chrome&type=grpc&sni=45.145.56.78#@v2ray_phoenix
+trojan://8r<[9'l6hAO#8ZQi@172.64.149.54:2096?path=/tr&security=tls&insecure=0&host=Koma-YT.PAGeS.Dev&type=ws&allowInsecure=0&sni=Koma-YT.PAGeS.Dev#‌

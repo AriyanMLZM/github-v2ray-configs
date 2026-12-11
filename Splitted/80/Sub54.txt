@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@13.143.67.245:443?security=reality&encryption=none&pbk=su9BR8wuVzEIqOyGe86KUp2ZfEqSJbfOlQVhzql9xFQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nokia.com&sid=397921f284dc112d#@V2raySaman
+vless://8afd464f-223d-4672-990b-1c6a2b174563@game.celvixo.ir:2087?path=/&security=none&encryption=none&host=cp.xelzano.ir&type=ws#[🇹🇷]t.me/v2ray_configs_pools
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?mode=stream-one&path=/lv&security=tls&alpn=h2&encryption=none&extra={"xmux":{"hMaxReusableSecs":"1140-1260","maxConnections":3}}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#🇷🇺241141 | ⚡️Telegram = t.me/SOSkeyNET
 vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#Channel id: @ConfigV2RayNG 🇷🇺
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@23.162.152.245:443#@hex_proxy ⁶
@@ -81,5 +83,3 @@ vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality
 vless://398d124d-ed77-498e-acb6-be4a2c5d182a@free-server.techsonic.dev:443?allowInsecure=1&encryption=none&fp=chrome&security=tls&sni=android.googleapis.com&type=tcp#🇳🇱04 | ⚡Telegram =
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#@vpnbaz 🛸
 ss://YWVzLTEyOC1nY206RUUyVldlS29oSXdUeDZIR09vMVgycDFqak5BVWZSV1M@109.248.148.141:11471#YFZ 566 @Outline_Vpn
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080#[🇨🇦]t.me/v2ray_configs_pools
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206Y09pQyszSmhBWE13ZEdWNWV4bnJNU29ySlUwUmw1cWxMQ2JDQXVEbFdZND06SFdGRkpOMTlKa3ZiVEtvLzc5QWZuYlJCSzl1SFVVYUZOWkp5TGpFb0pHcz0=@51.222.107.43:2083#@Tarkshodeh 🇺🇲

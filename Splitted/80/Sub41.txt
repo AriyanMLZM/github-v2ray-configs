@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206cVcrRzR3a2EwWnhPaGRzK3VkT1ZqTHMyWUJPanBOWWJFWkY4NmRuc0ZmYz06SFU0K0hUdlNsL3pOdTJFVzZvQlRZSUJlQmdhWDBtTzdza1N5U2RqZkhndz0=@46.225.191.218:12882#VEGAAS_VPN
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999#@V2raySaman
 vless://a8743ff7-925b-4a25-880d-0efcd0bfb6c7@167.233.183.188:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=static.108.112.28.2.clients.your-server.de#VEGAAS_VPN
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.127:19999#🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭
@@ -83,3 +82,4 @@ vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@177.1.187.187:443?security=reality&
 vless://d6e9109b-582b-49f4-8e58-535520698b27@177.202.66.231:443?mode=auto&path=/&security=reality&encryption=none&extra={"mode":"auto","xmux":{"maxConcurrency":"16-32","hKeepAlivePeriod":30,"hMaxRequestTimes":"400-600","hMaxReusableSecs":"600-900"}}&pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc&host=dortmund.gosgenarchive.com&type=xhttp&sni=dortmund.gosgenarchive.com#Tel-@ProxyMtAlpha🥏 2
 vless://02232470-5937-4c7c-afc9-b028fd4f5f2d@rial-ge4.torshikhoone.ir:443?security=reality&encryption=none&pbk=eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=b1c9c3d3cc3b662b#@V2rayNPVTConfig
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNR1U0WmpWa01HTmhZMlkzWXpNME5tSXhNRGd5TkRRNU9HVmpaalkyWTJZPQ@144.24.226.223:61312#🇬🇧139861 | ⚡️Telegram = t.me/SOSkeyNET
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#%F0%9F%87%A8%F0%9F%87%ADCH-79.127.184.104-0238

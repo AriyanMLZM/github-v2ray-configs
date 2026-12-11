@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://82241d60-2bdf-4de7-9a29-2d57ebc09b76@188.114.96.6:443?path=/eyJqdW5rIjoiSWVocjJHeWRvSGxYaThvIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOltdfQ&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=h18i2jam-v6htjq-f-vwai0pvgltc6on.hghorbani-mc70.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=h18I2JaM-v6hTJQ-F-vwAI0PvGltC6On.hGhOrBAni-MC70.WoRkErS.dev#@KAFING_2
-vless://dbb78c94-9f87-4d7d-b945-2000b60352fd@57.129.132.223:80?path=/vless/&security=&encryption=none&type=ws&sni=---@external_net---@external_net---@external_net---@external_net---@external_net#@proxy_online_net
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@hopev2ray🤍
 vless://c26fe2f0-5c69-000B-8a1a-bf116ceb9215@c-1.mrcloudi.ir:443?path=/?ed=2560&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=jsv-p-de1.donick.ir#@Tarkshodeh 🇺🇲
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.75.226.78:443#13807@proxy_online_net
 vless://8b650352-292e-436d-a2b1-1795d293e7bb@Saiko.pastilles.site:195?encryption=mlkem768x25519plus.native.0rtt.V9g_e7T29CoYwWZCNzsyo7JO4NLQxi77CqMlOQjW5Fc&security=none&type=tcp#canfingV2rayNG-315
@@ -83,3 +80,6 @@ vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?mode=stre
 vless://3ea00657-d287-4e4b-ba44-b109345c09ea@160.21.74.16:2087?flow=xtls-rprx-vision&fp=chrome&pbk=3BWvKdhOGM2tYjRGTbKEU4TtQrvig_Ur6Z_wPCEjyCk&security=reality&sid=147372bc4990246a&sni=gateway.icloud.com&type=tcp#🇯🇵12 | ⚡Telegram = t.me/ex_proxies
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Telegram 👉🏼 @planB_net  • 05
 vless://086bf957-9cd0-4e55-8280-bbef10435b41@ai.smrtai.top:443?security=reality&encryption=none&pbk=R-w7BpNgtryZRBMyRoHx81OnjzAwrKhVtV1EUKLFJzc&host=/?TELEGRAMвҖ”V2ray_confiig&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=086bf957#🔵@chillguy_vpn
+vless://9d94f909-1e8d-4e7a-ab5c-6287bacc7bee@85.133.200.131:12155?encryption=none&security=reality&sni=aparat.com&fp=chrome&pbk=iFTOz3izde76_7aDLvj0f04blmr4fwdYkD6eW93jSmQ&sid=09&spx=/58be1c386db2164&type=tcp&headerType=none#🇩🇪All⁷ | @BigSmoke_Config
+vless://fe77a8e5-93bc-4465-8352-97c5d0631244@87.229.95.203:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ultranl11.scalenot.com&fp=chrome&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&type=tcp&headerType=none#Channel : @Daily_Configs
+vless://b585dc5e-55bf-4a8b-913a-27c9ccac05c3@81.95.4.189:443/?type=ws&encryption=none&flow=&host=bab-6.site&path=/vws/&security=tls&sni=bab-6.site&fp=chrome#🇩🇪227412 | ⚡️Telegram = t.me/v2ray_configs_pools

@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://534c0208-61aa-46b1-8847-e36a686f3ae5@45.136.5.71:4443?mode=multi&security=reality&encryption=none&pbk=vprSlPFXfs71fuY2eMIOwHR-rTMc6JSf5bVTunZdYi8&fp=chrome&spx=/8177a7ca14cbd95%&type=grpc&serviceName=5e17acdc&sni=www.samsung.com&sid=ef409ca5ff6fe0c5#@vmesskhodam
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ%3D%3D@208.69.78.133:443#%D8%B3%D8%B1%D9%88%D8%B1%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D9%88%20%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA%3A%20v2rayvpno%40
-vless://aeb891b8-defc-4148-5355-b078eefc9a58@lt.happy-cozy.com:443?mode=gun&security=reality&encryption=none&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&fp=chrome&type=grpc&serviceName=UserService&sni=ufw.org&sid=595704f74eb6#@bored_vpn
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#@VPsave
 vmess://eyJhZGQiOiIyMTYuMTA2LjE4Mi4yMjUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDQyQkYwMCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNDJCRjAwIn0=#🇺🇸 | تلگرام: @IRJetConfig #RK
 vless://0173d52e-8e1b-4681-831e-11529677b72f@196.198.111.179:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=api-6b04608f.adhil.uk&type=tcp#⚡06 | ⚡Telegram = t.me/ex_proxies
@@ -83,3 +80,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://2af227a8-599b-4155-b3e4-be91777aa7fa@www.gostarmizban.com:22?security=none&encryption=mlkem768x25519plus.native.0rtt.LiAF7TBMB4ODfh3BchCzsFXcYv-Jb87Fshc5y_MnaTU&host=render.com&headerType=http&type=tcp#VEGAAS_VPN
 vless://b8855c69-2d8f-4e44-97a1-064ce80192d3@login.arakphone.ir:8547?security=reality&encryption=mlkem768x25519plus.native.0rtt.SncqTa8wSYn_1uP_-B5yuZsqgOkSabfQSilWroEI5nE&pbk=DTa5gT2IhPihuppmXCeEOjwJ9-rukvpZvL5ocj7b0Wg&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=7ae4a56aa135b02e#kurdconfig
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#🇺🇸242309 | ⚡️Telegram = t.me/SOSkeyNET
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsUHFZN3ZQMUZRNkVONDdjVXF3MmE1dFpYQV9HQXFGXw@80.253.251.2:1080#@meliproxyy
+ss://YWVzLTI1Ni1nY206Z2oxK1hLdWxLVjBubXc2SVRoY2tPa2tKaDVEU003K0M@45.207.207.25:443#%3E%3E%40configV2rayNG%3A%3AXX
+vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJDaGFubmVsIDogQERhaWx5X0NvbmZpZ3MgIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9

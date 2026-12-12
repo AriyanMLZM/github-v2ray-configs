@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.223:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=8ffnoqoxjjfr.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@Nexus_Panell چنل تلگرام
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#@v2rayng3
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#🇺🇸242345 | ⚡️Telegram = t.me/SOSkeyNET
 vless://f832bacd-0d34-44c3-b242-f732bf4f512f@j9g4sz8h48d4.dop999.com:8443?security=&encryption=mlkem768x25519plus.native.0rtt.Fp4nSqL3Uctooqk5Wi8Y5IgzPC7tjJPld0zeMq3jmDA&host=icloud.com&headerType=http&type=tcp&flow=xtls-rprx-vision#13844@proxy_online_net
@@ -410,6 +409,7 @@ vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?security=reality&e
 vless://4077de3d-64cb-41cb-bee2-9178210e5fb4@167.233.54.146:2087?security=none&encryption=none&host=play.google.com&headerType=http&type=tcp#🇩🇪139762 | ⚡️Telegram = t.me/SOSkeyNET
 trojan://mitivpn@151.101.56.7:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇧🇿
 vless://8f017030-79f8-4b7c-9762-02bc0aad07df@200.165.226.254:25570?security=reality&encryption=none&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kookas.fi&sid=43dcff53849b81e6#🔰 @prrofile_purple (تلگرام)
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#%40v2raybaaz%20%C2%B3
 vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@leviko-de7022.shopingggg.ir:443?security=reality&encryption=none&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&headerType=&fp=chrome&type=tcp&sni=deepl.com&sid=0b13a6123f41#MTMVPN-201
 trojan://mitivpn@151.101.56.56:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇧🇿
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsUHFZN3ZQMUZRNkVONDdjVXF3MmE1dFpYQV9HQXFGXw@80.253.251.2:1080#@ICV2RAY

@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206MTIzNDU2@2.5.9.2:0#📡聊天群: @zomoxo
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@31.77.9.66:443?security=reality&encryption=none&pbk=Ab7oAUxKPnFWCtz_KKs1iUgAZyV8-AxbBo6ojcngQjM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lesson36.schoolpizorbz.xyz&sid=db0ba51484982eb2#@v2ray313 کانالمون 🚈
 vless://4b4c75c8-d676-5215-e937-512446a5638b@demsnp.welnax.ir:2087?mode=auto&path=/945746c7d0&security=tls&alpn=h2,http/1.1&encryption=none&extra={"xPaddingBytes":"100-1000"}&insecure=0&host=demsnp.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsnp.welnax.ir#@hex_proxy ⁸
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#✅  @vistav2ray کانال ما ✅
@@ -83,3 +81,5 @@ vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@216.57.105.110:443?security=reality&encryption=none&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=nl2.nfnpx.online&sid=76fcb5564b425e62#برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.165:443#@proxy_online_net
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnlzNzdwcG5hdDZ3Mnln@51.38.127.93:8080#[1] @MDvpnSEC
+ss://YWVzLTEyOC1nY206dHF6X3Z0OVU5bm5fSkZTLTBneEhrV2lGN1dXeG9CM0g@195.26.26.179:1080#@vasl_bashim
+vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#@mehrosaboran

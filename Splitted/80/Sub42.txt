@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.169:19999#@ghand_sheken
-vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@188.114.98.0:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&fp=unsafe&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#@v2ray313 کانالمون 🍊
 vmess://eyJhZGQiOiI4Mi4xOTguMjQ2Ljk3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJvbmUuY2YuY2RuLmh5bGkueHl6IiwiaWQiOiJkMTNmYzJmNS0zZTA1LTQ3OTUtODFlYi00NDE0M2EwOWU1NTIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxODAiLCJwcyI6Ij4+QFYycmF5TkczOjpYWCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#%F0%9F%87%AC%F0%9F%87%A7GB-141.98.101.178-0268
 vless://6962c372-27da-56d6-9d1f-8041abb7538e@fr.abbaas.net:443?security=reality&encryption=none&pbk=wBh3jtk45kBonp2-uVqsx71F4ziNH7vZcU6DAC6t2xs&headerType=none&type=tcp&sni=w-x.co&sid=1296174a86a6ac8c#@confing_v2rayy کانفینگ بیشتر در چنل 👈
@@ -83,3 +81,5 @@ vless://97e0ea78-67ae-4984-8a14-a7d1a51e58de@wwww.qarvian.ir:443?pcs=cd6e838b9bf
 vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?type=grpc&security=reality&encryption=none&sni=dji.com&fp=chrome&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&sid=09487e55&serviceName=grpc&mode=gun#[14224] - Telegram : @V2All
 vless://16e86a78-390a-4524-8a25-e83aaa818759@185.206.168.69:8888?security=reality&encryption=mlkem768x25519plus.native.0rtt.8K-s0aK6MZbpUWifvYFhLng62n_M5glnr430O3XiCxc&pbk=kFNOJXolsCfFkCCF7Nr7L2flfbH4-oro7ambXPvZYRE&headerType=http&fp=chrome&spx=/5b76f1ae892c7cd&type=tcp&sni=aparat.com&sid=0f#Telegram @mtmvpn
 vless://9d5e874a-6a09-4fef-9c5b-9595c2f89de3@dashmaku.jafarghasemivip.ir:8080?security=reality&encryption=none&pbk=qPBlLB1ukJw6bYEuII0z2hhgjSZ431hLBPt7fXnTlQQ&headerType=none&fp=chrome&spx=/ef1be301983571b&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=ee48592652#@meliproxyy
+vless://e685dff4-9d49-407e-8930-3c22dbb60184@france5.selqora.ir:31663?security=none&encryption=none&headerType=none&type=tcp#@configprxy
+vmess://eyJhZGQiOiAiMTA0LjE3Ljc3Ljc3IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvbE1uc1pVTjQvIiwgInBjcyI6ICIiLCAicG9ydCI6ICI4NDQzIiwgInBzIjogIlsxNDI0MF0gLSBUZWxlZ3JhbSA6IEBWMkFsbCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAidjJyYXkxLmRvemFwcC54eXoiLCAidGxzIjogInRscyIsICJ0eXBlIjogIiIsICJ2IjogIjIiLCAidmNuIjogIiJ9

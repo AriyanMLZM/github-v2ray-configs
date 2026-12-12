@@ -3,10 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.223:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=8ffnoqoxjjfr.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@Nexus_Panell چنل تلگرام
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#@v2rayng3
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#🇺🇸242345 | ⚡️Telegram = t.me/SOSkeyNET
-vless://f832bacd-0d34-44c3-b242-f732bf4f512f@j9g4sz8h48d4.dop999.com:8443?security=&encryption=mlkem768x25519plus.native.0rtt.Fp4nSqL3Uctooqk5Wi8Y5IgzPC7tjJPld0zeMq3jmDA&host=icloud.com&headerType=http&type=tcp&flow=xtls-rprx-vision#13844@proxy_online_net
 vless://69c4d58e-b232-4668-97d7-b43d96b739fb@77.83.198.35:443?security=reality&type=tcp&packetEncoding=xudp&sni=6a64d6t.pl5.hopnode.icu&fp=chrome&flow=xtls-rprx-vision&sid=ade1cf236f098397&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&encryption=none#@VPsave
 vless://5d5b329e-857c-4403-85ab-ef32e3251496@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#@VPsave
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#Tel%40V2rayng_Fast%20%F0%9F%87%AE%F0%9F%87%B9
@@ -503,3 +499,7 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?secu
 vless://e0b41183-510d-48a2-adc6-80287f612bfa@hello.xorpel.ir:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&alpn=h2&fp=chrome&type=xhttp&sni=steamstatic.com&mode=auto&path=/assets?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&extra={"mode":"auto"}&insecure=0&host=oak-fair-early-63727.global.ssl.fastly.net&allowInsecure=0#🔵@chillguy_vpn
 vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@2.27.12.161:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#@vmesskhodam
 vless://71748931-046a-4b26-a61f-81f87950fda5@104.24.92.11:2087?path=/?TELEGRAM--i10VPN?ed&security=tls&alpn=http/1.1,h3,h2&encryption=none&insecure=0&host=vpn.parsvisit.org&fp=chrome&type=ws&allowInsecure=0&sni=vpn.parsvisit.org#@i10VPN⁷
+ss://YWVzLTI1Ni1jZmI6VmNGdXlYdk5EMnlRV1NGWQ@213.183.63.60:9054#@sora1co
+vless://cf63446e-f6b7-4d34-b7ed-d8648eeed0f7@104.21.80.209:443?encryption=none&security=tls&sni=vps.181110.xyz&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=vps.181110.xyz&path=/cf63446e-vl#🇺🇸 美国 CNServer 15
+vless://d6c595c9-bff4-4510-893a-dfa3c87fa0cd@172.67.187.219:8880?security=&encryption=none&host=lucky-cell-d20c.78-107.workers.dev&type=ws#@Tarkshodeh 🇺🇲
+vless://1ee1f28d-4975-4d7c-95c7-76172c20eed5@185.143.234.238:2086?path=/&security=none&encryption=none&host=parsi.parsi.sbs&type=ws#@hopev2ray🩷

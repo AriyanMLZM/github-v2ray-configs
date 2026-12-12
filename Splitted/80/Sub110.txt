@@ -3,11 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://8419bd29-8bd4-4a38-a739-d5d7adeb5c3c@cdn-waw.edgeptr.org:2052?path=/&security=none&encryption=none&type=ws#@UpsetVPN 🇵🇱×🇮🇷
-vless://1737df47-a4b2-4096-9fc3-1d869aa50c08@104.21.64.1:8080?security=none&encryption=none&type=ws&host=cxrolvpn.freev2-edb.workers.dev&path=/AKzyeMv5F4RdKNLT?ed=2560#CxrolVPN Free (2)
-vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=slotsecondary.cleanfoodshop.org#kurdconfig
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#@V2raySaman
 vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.114:443?security=reality&encryption=none&pbk=PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=1ef51449#YFZ 634 @Outline_Vpn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@136.176.66.193:443#@V2ray_confiig
 vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA1RTQ0NkMiLCJzY3kiOiJhdXRvIiwic25pIjoiY29tbXVuaXR5LmZhc3RseS5zdGVhbXN0YXRpYy5jb20iLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=#🇺🇸 | تلگرام: @IRJetConfig #RK
@@ -83,3 +78,8 @@ vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@109.224.231.4:443?path=/vless&secur
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.26.190:31569?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY&sid=67ce41457763df90&sni=bg.chick-chirik.com#@VPsave
 vless://2c634977-584e-4e1f-b501-1b70c77a6743@78.159.246.85:2053?mode=auto&path=/api/v1/upload&security=tls&alpn=h2,http/1.1&encryption=none&extra=null&insecure=0&host=fitindoor.net&fp=chrome&type=xhttp&allowInsecure=0&sni=fitindoor.net#@sora1co
 vless://44eae030-290b-4083-8102-6f8bab05701b@104.16.10.100:443?path=/&security=tls&encryption=none&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104","1"],"delays":["0"],"maxSplit":"0"}},{"type":"fragment","settings":{"packets":"1-1","lengths":["114","1"],"delays":["1"],"maxSplit":"11"}}]}&insecure=0&host=cfvvv-ev1.pages.dev&type=ws&allowInsecure=0&sni=cfvvv-ev1.pages.dev#@Tarkshodeh 🇮🇱
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#@ConfigV2RayNG
+vless://9e81276e-5d48-4238-b725-5ed2feec5f51@104.24.66.98:80?encryption=none&security=none&type=ws&host=muddy-sun-f05e-ppal03.nakojof452.workers.dev&path=/?ed=2560#🧔🏻Tel: @pPal03🧔🏻Join🧔🏻
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.175:19999#%F0%9F%87%AB%F0%9F%87%B7FR-167.17.64.175-0228
+vless://f2eeb977-35f3-4e64-b51c-5db83bd9d6f6@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=liggo.love#@canfingV2rayNG♣️
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&spx=/v/7zpgq7humsv6y&type=grpc&serviceName=grpc&sni=passport.yandex.ru#@VPsave

@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@storage-finland.peregrine-sub.net:25353?security=reality&encryption=none&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage-finland.peregrine-sub.net&sid=664b92f5168dd1b4#@V2raySaman
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#Tel-@ProxyMtAlpha⚽ 12
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnlzNzdwcG5hdDZ3Mnln@51.38.127.93:8080#@Shh_Proxy-New¹
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.110:19999#🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷
@@ -83,3 +82,4 @@ vless://3d8554fe-5048-49cb-851c-b5f7074dd83b@132.243.242.219:9543?security=reali
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#@FarazV2ray
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#Channel:@v2rayng3
 vless://b71634e9-8a59-46c6-941f-11215e5d59e5@homestead-walloping.sports-streams.org:443?encryption=none&type=xhttp&path=/&host=gofuture.games&mode=auto&security=reality&sni=gofuture.games&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#@meliproxyy
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#@hex_proxy ⁵

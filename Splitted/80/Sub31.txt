@@ -3,12 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://cfc856cf-f830-4f58-889c-11a7af76784e@88.210.12.89:2096?encryption=none&fp=&mode=auto&path=/xhttp&pbk=cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc&security=reality&sid=1febc316&sni=n4k8s2u3p7.kaspers.icu&type=xhttp#👁9@oneclickvpnkeys
-vless://cfc856cf-f830-4f58-889c-11a7af76784e@88.210.12.89:443?security=reality&encryption=none&pbk=cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=n4k8s2u3p7.kaspers.icu&sid=2e7feb84#Telegram 👉🏼 @planB_net  • 02
-vless://be3960db-f339-0065-be7b-c1a130601141@213.193.255.206:443?security=reality&encryption=none&pbk=fYAeaCv2jMnzpu7WzQmx38eBRW43kEfpUqj_RwnVnEA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gb.cdn.cachefleet.com#@leviconfigs🪐-1
-vless://5386cd46-5736-4451-b9ab-81cecf23c85c@213.182.201.52:3090?mode=multi&security=&encryption=none&type=grpc&serviceName=vless#@V2ray_confiig
-trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&fp=chrome&type=grpc&serviceName=ajv&sni=fl.global-cdn.org#@v2ray_phoenix
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#@ghand_sheken
 vless://8f154051-5b60-4e04-8880-a416c133a61b@31.77.56.68:2052?mode=gun&security=reality&encryption=none&pbk=4UA4nr9RIIEOC6ZDK5AHkj5v0Q-e3_jNeVI5cIgPSg4&type=grpc&serviceName=plogrpc&sni=cdn.ozon.ru&sid=24#YFZ 547 @Outline_Vpn
 vless://4201786b-d99b-4147-a5f0-20d47acddb81@195.206.235.202:443?security=reality&encryption=none&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=4935e4t.de25.h1clayd.click&sid=6976d670818644cc#@NexGozar | 11
 vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@dgmhuqm87ko3p.cloudfront.net:443?&security=tls&fp=chrome&alpn=http/1.1&sni=dgmhuqm87ko3p.cloudfront.net&type=ws&headerType=none&host=dgmhuqm87ko3p.cloudfront.net&path=/#🇳🇴 Join+Telegram:@Farah_VPN 🇳🇴
@@ -83,3 +77,9 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:
 vless://05d7a479-a099-40cf-aecf-41aa934767b0@93.152.215.176:8443?path=/api/v1/events&security=tls&encryption=none&insecure=0&host=nl5.hap-plus.ru&fp=chrome&type=ws&allowInsecure=0&sni=nl5.hap-plus.ru#@hopev2ray❣️
 vmess://ewogICAgImFkZCI6ICIxOTAuOTMuMjQ2LjE5NSIsCiAgICAiYWlkIjogMCwKICAgICJob3N0IjogIm9wZnIxLnYycmF5ZnJlZTEueHl6IiwKICAgICJpZCI6ICI0NjEyNjE4Yy0yNGNkLTQzNzktOTkyNC1jZmRmM2Q2MWZhNWEiLAogICAgIm5ldCI6ICJ3cyIsCiAgICAicGF0aCI6ICIvSVlLTEQ1M00iLAogICAgInBvcnQiOiA0NDMsCiAgICAicHMiOiAi8J+PgVJFTEFZLTE5MC45My4yNDYuMTk1LTAwODciLAogICAgInRscyI6ICJ0bHMiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IGZhbHNlLAogICAgInNuaSI6ICJvcGZyMS52MnJheWZyZWUxLnh5eiIKfQ==
 vless://7d5cdbb1-9632-483a-9b50-27932cfa9390@188.132.174.14:24?security=none&encryption=mlkem768x25519plus.native.0rtt.ANymG3pbNTc9XneprZhNvxHRz5_PxHksy0egsbnZXFA&host=play.google.com&headerType=http&type=tcp#ترکیه🇹🇷 @ATOVPN_گیگی3500⚡
+vless://de5cba37-6808-4f66-ae1f-184d51af0ed6@static.134.247.222.5.clients.your-server.de:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.149.116.98.91.clients.your-server.de#Telegram @mtmvpn
+vless://71091100-c6ed-41fa-84ac-acf7ff9eeb7f@212.46.33.90:443?security=reality&encryption=none&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=slowkd.sadiepinki.com&sid=9c2378562188c3cb#@hopev2ray🧡
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@84.75.64.35:25497?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api-netherlands.peregrine-sub.net&pbk=M3cW3uVtrRj74OwV9utDH4GtkPOFYTplPZvON6zTlno&sid=cf26ac9caceaca85&type=tcp&headerType=none#Channe : @Daily_Configs
+trojan://MiTiVPN@151.101.56.7:443?security=tls&sni=ssl.fastly.com&alpn=http/1.1&fp=chrome&allowinsecure=0&type=ws&host=mitivpn-mitivpn-mitivpn--mitivpn-mitivpn--mitivpn.global.ssl.fastly.net&path=@mehrosaboran#@configprxy
+vless://4eb6facf-58d3-4fd9-8fe7-e98f24e47c55@nokia.samesung.tr:8080?security=none&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp#[14726] - Telegram : @V2All
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#@vmesskhodam

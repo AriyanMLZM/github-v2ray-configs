@@ -3,10 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://e8c61352-444f-4154-ba34-9d3141154a8d@162.159.253.41:8443?path=/uploader.php&security=tls&encryption=none&insecure=0&host=maple.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=maple.adaspoloandco.com#@ai_duet عضو باشید
-vless://b5bf9485-f066-448d-afb6-ad4a003573cd@82.22.36.16:2053?path=/e836aaccf195#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d-ch2.mixerobxod.site&type=ws&allowInsecure=0&sni=d-ch2.mixerobxod.site#Tel@MARAMBASHI 🇫🇷
-vless://84e71dfb-1fd8-417c-b2da-e42777b8a7a0@127.0.0.1:1234?security=none&type=tcp&headerType=&path=&host=#🇯🇵 Japan @sora1co
-vless://155e8dd4-a559-407a-9ea8-13a5e829f066@185.247.16.3:2200?path=/v1&security=none&encryption=none&host=rzd.ru&type=ws#@hopev2ray❤️
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#@Selinc
@@ -66,6 +62,7 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@V2rayNPVTConfig
 vless://3854a58f-a164-4452-84be-7a69f4c84dbb@noc.fovrax.ir:443?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=graphs.4cdn.de&fp=chrome&pbk=wpvQ_U5NsJcLTPGYDV5wiAab-Gxo-7sOYzBWC-YcQ10&sid=f07d08dd07b1bd01#🇫🇮242831 | ⚡️Telegram = t.me/SOSkeyNET
 vless://52ecd916-ded6-4668-a572-8f40c5936875@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#Channel : @Daily_Configs
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#%3E%3E%40oneclickvpnkeys%3A%3ATW
+vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi2LPYsdmI2LEg2LHYp9uM2q/Yp9mGINmIINm+2LHYs9ix2LnYqjogdjJyYXl2cG5vQCIsInNjeSI6ImF1dG8iLCJzbmkiOiIzOC45MS4xMDcuNDkiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQEVYUFJFU1NWUE5fNDIwIiwic2N5IjoiYWVzLTEyOC1nY20iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@13.141.37.75:443?mode=gun&security=reality&encryption=none&pbk=XlAgXmtfWd-q1ONGwuDdA4x7J3g_jHgqqPE1nK5f6D4&type=grpc&serviceName=7dbc047fd74c&sni=9d8461g.nl18.h1clayd.click&sid=12fc100d0217c44e#Chanel:@v2rayng3
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@emotionalsupportbrick.space:443?security=reality&encryption=none&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=emotionalsupportbrick.space#Telegram @mtmvpn
@@ -83,3 +80,6 @@ trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?alpn=h2&fp=chrome&se
 vless://ef2dddef-631b-4c3d-94db-71f69465e674@89.223.7.251:2053?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=zainb9IJdm06lF0R_iXm7jJS-d93UI3NSO8xHbhrCiE&security=reality&sid=2cba5882b6a81b07&sni=strm.yandex.net&type=tcp#@VPsave
 trojan://humanity@www.speedtest.net:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs+udp://8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 vless://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?security=reality&encryption=none&pbk=2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.msftconnecttest.com&sid=3e58f1cd0d95a553# telegram @mtmvpn
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#v2ray_configs_pools
+ss://YWVzLTI1Ni1nY206ZmFCQW9ENTRrODdVSkc3@15.204.247.124:2375#@ConfigV2RayNG
+trojan://2223970e6a0b8ad289d3c43dd85dd2c9@167.82.101.159:443?mode=auto&security=tls&alpn=h2&extra={  "uplinkDataPlacement" : "auto"}&insecure=0&host=denyyyour-name.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=ssl.fastly.com#@V2rayLs | Telegram ✅️

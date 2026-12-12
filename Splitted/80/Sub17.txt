@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://2271c50f-ac7a-4d7f-8b04-64085b0daa56@a.pabloping.cloud:2052?mode=auto&path=/pabloping&security=none&encryption=none&host=s1.nakosgol.com&type=xhttp#@KAFING_2
-vless://e685dff4-9d49-407e-8930-3c22dbb60184@it5.selqora.ir:22211?security=none&encryption=none&headerType=none&type=tcp#@configprxy
 vless://6d5275b1-eced-4b3c-9f67-cf2e1eefc6e4@nl7.tutu4ka.online:65483?security=reality&encryption=none&pbk=zk5YbLp3ndwv55xgzwciqyi84mCDr0rMYYdoJ_wxsmA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=greenwillow.cyou&sid=ac2602c824f2b11d#@bored_vpn
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.152:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=learn.connectingpeoplewithgreatjobs.com#@AZARBAYJAB1
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.38.160:22222?encryption=none&security=none&type=tcp#🇫🇷242736 | ⚡️Telegram = t.me/SOSkeyNET
@@ -83,3 +81,5 @@ vless://574b437b-f673-4eaf-bffc-9d5caa072944@doccity.ir:443?security=none&encryp
 vless://743aa979-b073-4884-a4fb-a67ad7683d25@84.75.64.174:443?security=reality&encryption=none&pbk=7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=be54bct.nl12.hopnode.icu&sid=5e13aacb2a4c9c41#Tel@MARAMBASHI 🇳🇱
 ss://2022-blake3-aes-256-gcm:hEzBZw+S3SFV5kRjyKhvnfu7NASZXlfkzCosaqj+ios=:SSdtSE3r9XCSb/5D0tkvScw8YknCRf9Q+xL6TZY416o=@206.1.103.120:24374?type=tcp#⚡️ KURDNET | کورد نت | @vpn_kurdnet
 vless://0970324b-8c61-4ae7-8c3f-385a6f1e17e4@194.76.173.6:2053?encryption=none&security=tls&sni=vpn47.cc.cd&fp=chrome&insecure=0&allowInsecure=0&ech=cloudflare-ech.com+https://dns.alidns.com/dns-query&type=ws&host=vpn47.cc.cd&path=/#t.me/ConfigFori  -  Config 88292
+vless://f6b91664-0903-4063-8e15-dba1bc9ee9a2@webshecan.webredirect.org:2087?type=tcp&security=reality&fp=chrome&pbk=2M6UwPCIFyRuf41xzoiHRo_5DUDNBs8lfe-sK3c8-Dw&sni=www.speedtest.net&flow=xtls-rprx-vision&sid=53242a95&spx=/#@WebShecan-28Mordad-Night
+vless://686c62d9-17a7-43c9-a40a-f6747df60a9f@chatgpt.com:2096?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=ca.adobe-connect.top&fp=chrome&type=ws&allowInsecure=0&sni=ca.adobe-connect.top#⚡Telegram =@CUSTOMVPNSERVER

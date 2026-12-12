@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@90.98.22.163:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=qylcoj0lplnd.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#VEGAAS_VPN
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Channel : @Daily_Configs
 vless://a6fd3ff6-a1c8-434d-9d60-0f5023e28050@x1.sky-line.ir:1207?security=reality&encryption=mlkem768x25519plus.native.0rtt.jW_WsGZTGzZGSGlWmrvfUiTY8kW1Exf84SS2eXG04gg&pbk=rkL_mbU3po3t6HzPV7Ya2I6nLZ8MIwkpv92ukf-k32o&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.hetzner.com&sid=664547eb567326e9#@meliproxyy
 vless://4eb6facf-58d3-4fd9-8fe7-e98f24e47c55@ao7ntq71fb04.dop72.com:8080?security=&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp#🇩🇪 | 𝗚𝗘𝗥𝗠𝗔𝗡𝗬 | 𝗙𝗔𝗦𝗧 🚀
@@ -83,3 +82,4 @@ vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?security=reality&e
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.72.224:443#@Selinc
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#@proxy_online_net
 vless://48289373-b721-437e-88bf-643d4ba37d5f@spindle.filnex.baby:443?security=tls&fp=chrome&sni=elderglade.elvano.website&type=ws&headerType=none&host=elderglade.elvano.website&path=/api/de5/stream#🇷🇺RU-🚀@VPNine1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Tel-@ProxyMtAlpha🏫 1

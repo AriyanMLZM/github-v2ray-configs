@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://b3be45af-c907-4320-9532-614c8cef5953@adambarfi.up.railway.app:443?encryption=none&security=tls&sni=adambarfi.up.railway.app&insecure=0&allowInsecure=0&type=httpupgrade&host=adambarfi.up.railway.app&path=/adambarfi2#AdamBarfi-httpupgrade
+ss://YWVzLTEyOC1nY206U3lTV0RhUDhybTFORUswd2RMZG9hVjVDbGtTakZEZnc@173.212.251.231:51058#@leviconfigs🪐-8
 vless://a0299431-182f-40e1-b25e-73be4ecdb233@swe4.mlbaz.ir:8880?security=none&encryption=mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4&host=ajax.googleapis.com&headerType=http&type=tcp#@vasl_bashim
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?mode=auto&path=/xh&security=tls&encryption=none&insecure=0&host=fi2.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi2.detectivegame.world#🇫🇮242881 | ⚡️Telegram = t.me/SOSkeyNET
 vless://032c5a4d-0e1b-4077-89ad-129386180d2c@zibanabz.jonsonvip.ir:3939?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ai.android&fp=chrome&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&sid=d9a2600fdecd7be2&spx=/16504cba99195d6&type=tcp&headerType=none&path=/@zibanabz#🇩🇪03 | ⚡Telegram = t.me/ex_proxies
@@ -10,7 +12,6 @@ vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?security=tls&al
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#@v2ray_phoenix
 vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@108.162.198.178:8880?eh=Sec-WebSocket-Protocol&encryption=none&host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080?spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#@B2Hub
-vless://a9326747-fcd9-466d-b451-9495457edfae@ultranl14.scalenot.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&security=reality&sid=48900d5e744ad448&sni=ultranl14.scalenot.com&type=tcp#%F0%9F%91%8134@oneclickvpnkeys
 vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@90.98.22.33:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=vdizq8tq0zmz.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@VPsave
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.20:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#✧𝗝𝗼𝗶𝗻 ➠ @v2raymelliii✧
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.102.151:22224?encryption=none&security=none&type=tcp#%3E%3E%40VlessConfig%3A%3AGB
@@ -25,7 +26,6 @@ vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?path=/&security=t
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.89:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=/?Telegram—V2ray_confiig—V2ray_confiig—V2ray_confiig—V2ray_confiig&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#@V2ray_confiig
 vless://a9326747-fcd9-466d-b451-9495457edfae@ultranl14.scalenot.com:443?security=reality&encryption=none&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ultranl14.scalenot.com&sid=48900d5e744ad448#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍭
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#@v2rayyng7Irancell💛
-vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBGYXJhelYycmF5ICIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 vless://64ce5faf-427b-4dd1-926c-6b7ced6b8c38@199.232.78.160:443?encryption=none&security=tls&sni=cdn.akamai.steamstatic.com&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&type=ws&host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&path=/#🇮🇷11 | ⚡Telegram = t.me/ex_proxies
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@193.29.139.234:8080#@MDvpnSEC ✅
 vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a2.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=usher.ttvnw.net&fp=chrome&pbk=HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM&sid=db6c5ea1b87e1f59&type=tcp&headerType=none#@VPsave

@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.75:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#🇺🇸139823 | ⚡️Telegram = t.me/SOSkeyNET
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080#@ghand_sheken
 vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?mode=stream-one&path=/xh&security=reality&encryption=none&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&fp=chrome&type=xhttp&sni=www.amd.com&sid=635a76c25a4b1820#@NexGozar | 3
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=voucherportal.cleanfoodshop.org#@V2ray_confiig
@@ -83,3 +82,4 @@ trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni
 vmess://eyJhZGQiOiIxNTUuMTAzLjcwLjE5NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4MjY0OGI1Yi1iMDFmLTRiZWUtYjlkZC0yNjAxNDRmZTZiZTQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjI2Nzc5IiwicHMiOiJDaGFubmVsIDogQENvbmZpZ1YyUmF5TkcgIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
 ss://2022-blake3-aes-256-gcm:Bz8UfpIg1mfq1NKzWJHCqMJKnir+XnFlmg66uhQwadg=:JUq5CmRM+NCKAIwhqfiVvKX/UJnYaGelTBzBQsQFrAY=@206.1.103.22:44364?type=tcp#⚡️ KURDNET | کورد نت | @vpn_kurdnet
 vless://c1f13264-e96a-4e20-b134-daabb04c9481@5.8.93.203:443?type=xhttp&security=reality&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=www.worldoftanks.eu&host=www.worldoftanks.eu&mode=auto&encryption=none#@VPsave
+vless://5289399d-8266-49d4-91be-bd524db40bd2@217.217.227.95:443?mode=auto&path=/sds&security=reality&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&pbk=azjNxd1eEadTbU4DBbkJiv2Tpd0t94IXIemgbkBrQk4&host=217.217.227.95&fp=chrome&spx=/0e982b9e69e5a75&type=xhttp&sni=www.cloudflare.com&sid=c1095a663aa2#YFZ 643 @Outline_Vpn

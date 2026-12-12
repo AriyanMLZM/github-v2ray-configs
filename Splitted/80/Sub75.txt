@@ -3,11 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://549766c3-fa5f-471e-8031-ffc1f8d5064f@217.60.27.93:22443?encryption=none&security=reality&sni=nl16.blog-forme.ru&fp=chrome&pbk=b4IjSqjLCM2MZyRiqv-VBsRB1D7CrRaQCDXaUIfp6mA&sid=646903b46c069439&type=xhttp&mode=auto&path=/v2/notes/b237806342be#🇩🇪All³ | @BigSmoke_Config
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozUmgwOVpKam5SQ3dwaEl5NUs5YVRUMTZ2UjlMdDVkRg@H1.abol.ahbpanel.ir:1080#🇳🇱@AZARBAYJAB1
-vmess://eyJhZGQiOiI2Mi45My4xNjYuMTg0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQFNoaF9Qcm94eS1OZXfigbYiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#@NexGozar | 6
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.180:8080#%3E%3E%40v2nodes%3A%3AXX
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#@proxy_online_net
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJY1VFYTFlV1p4c0FLTzFWcWNVT3BlM1lYVS1ueWhkVw@shadow2.ultimatemann.ir:9595#YFZ 676 @Outline_Vpn
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@216.24.57.1:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade#@VPsave
@@ -49,7 +44,6 @@ vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=realit
 vless://5f7feaa8-6c91-4661-a805-6a084c434a99@fqx17c44sb.jorlima.ir:200?encryption=none&security=tls&type=ws&headerType=none&path=/&host=Tunde3.pasarguardspeed.ir&sni=Tunde3.pasarguardspeed.ir&fp=chrome#🇮🇷IR-🚀@VPNine1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#@Shh_Proxy-New²
 vless://eb5391dc-2b87-4141-9f8a-ce6956d8f979@168.119.97.118:443?encryption=none&security=reality&sni=images.apple.com&fp=chrome&pbk=PCJTnX1bXxTj1kovn7SkKDWblbYkT4NAxhbHn_0Xw3E&sid=ef94fb929a&type=tcp&headerType=none#Channel : @Daily_Configs
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.133:19999#United%20States
 vless://55f7d143-a594-4a91-b030-f227039f85ef@79.127.196.11:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=cdg-1.fromblancwithlove.com#TEL;Father_vpn
 vless://3854a58f-a164-4452-84be-7a69f4c84dbb@noc.fovrax.ir:443?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=graphs.4cdn.de&fp=chrome&pbk=wpvQ_U5NsJcLTPGYDV5wiAab-Gxo-7sOYzBWC-YcQ10&sid=f07d08dd07b1bd01#🇩🇪DE-🚀@VPNine1
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.121:443?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=www.unlockyourfuturefindyourperfectcareer.com#@fastkanfig | سرور 4
@@ -83,3 +77,9 @@ vless://3d8554fe-5048-49cb-851c-b5f7074dd83b@132.243.242.246:9543?security=reali
 ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ==@82.38.31.46:8080#@V2rayNGVPN > کانفیگ رایگان
 vless://9be4a83d-3717-418d-a845-e49147cf7d63@151.241.173.79:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&security=reality&pbk=2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw&sid=c0129ed0f372d951#تو کانال نتورلد نباشید قطع میشن@networld_vpn
 ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#%F0%9F%87%A8%F0%9F%87%A6CA-51.222.141.125-0253
+vless://781d1198-acd2-4aa9-a823-6452b469a330@wallweb-f078.shipzo.tech:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-f078.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-f078.shipzo.tech#@WallWeb Shipzo 🇮🇳
+vless://58a4730e-d000-4f74-80c3-4675cb61de05@fi-3-n.meepo1.com:443?security=tls&encryption=none&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&sni=fi-3-n.meepo1.com#🇮🇷242727 | ⚡️Telegram = t.me/SOSkeyNET
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOUnZHTVIyeF9BRUszTExtdzQtTWhYRmlScms2UTZPXw@octpus.qavmuk.ir:2095#@v2ray_phoenix
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@bd09cbr.nl10.hopnode.icu:25360?security=reality&encryption=none&pbk=pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=bd09cbr.nl10.hopnode.icu&sid=4a32765e4de4cfc9#Telegram @mtmvpn
+vless://7f57d740-1731-4b66-8164-c7188903b3f2@badboy.msi-tech.ir:3443?security=reality&encryption=none&pbk=HbL5qEYyhn48ttzVOlL1gELWtHJSvVDLCE1I93NBhV0&fp=chrome&spx=/a8acea26f8c32fe&type=grpc&serviceName=svc40ba33ec2a05dd332a9d6c62&sni=www.microsoft.com&sid=6914191c3cce943a#🔵@chillguy_vpn
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpyNUQ2WU9TclQ2a0M3NnJv@20.123.34.66:443#@V2rayLs | Telegram ✅️

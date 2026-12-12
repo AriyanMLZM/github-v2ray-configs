@@ -3,12 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=/BetForward&security=tls&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#🍁TEHRANARGO@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#%3E%3E%40freeland8%3A%3AUS
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080#🇳🇱@IRAN_V2PING
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍉
-vless://a3d18bab-1760-4002-8d81-41cb3b9fa77a@199.195.254.136:27393?security=reality&encryption=none&pbk=QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w&headerType=none&fp=chrome&type=tcp&sni=www.apple.com&sid=a827c5c49e9bcf48#@meliproxyy
-vless://8975546a-375c-4966-8064-19fc0f66f30a@31.76.80.69:2083?mode=auto&path=/?@leviconfigs?ed=2048&security=reality&encryption=none&pbk=zq3gOJkXi6laNuxMohL3lr-wFOKi4Z9oG7QuMMiTDAk&fp=chrome&spx=/y52f8gp4rv1il6u&type=xhttp&sni=www.amd.com&sid=29b21343ab4d#@leviconfigs🪐-26
 vless://b5bf9485-f066-448d-afb6-ad4a003573cd@82.22.36.16:2053?path=/e836aaccf195?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d-ch2.mixerobxod.site&type=ws&allowInsecure=0&sni=d-ch2.mixerobxod.site#Telegram 👉🏼 @planB_net  • 10
 vless://a47c49ec-6eaa-44ce-9108-8427426a1123@162.159.253.41:8443?path=/admin.php&security=tls&encryption=none&insecure=0&host=ratatouille.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=ratatouille.adaspoloandco.com#@v2rayngsupbot @ai_duet
 vless://15b780c4-0df0-00ff-8a36-677f1017dd81@dev.rivenbrook.com:22?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#@meliproxyy
@@ -83,3 +77,9 @@ vless://44eae030-290b-4083-8102-6f8bab05701b@104.16.10.121:443?path=/&security=t
 vless://2330c45e-200c-44ea-a941-906fe0afa07d@5.83.134.143:256?security=reality&encryption=none&pbk=4DXdsee639zjirhZtFU4ULXNxAxMVgCTEyc75U2guSY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.site.quest&sid=be938d423a66c2d0#@NexGozar | 3
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@193.29.139.234:8080?type=tcp&headerType=none#%3E%3E%40freeland8%3A%3AXX
 vless://d7ea2f45-a2fc-467e-a2dc-ce3e9cbd9158@65.109.177.64:44003?encryption=none&security=none&type=tcp#@VPsave
+vless://38ede46b-d237-4c76-9de1-a10738642adc@172.66.170.53:8880?type=ws&encryption=none&path=%2Fpyip%3DProxyIP.KR.CMLiussss.net&host=summer-hat-ba5c.430.workers.dev&fp=chrome&alpn=http%2F1.1&headerType=none#%3E%3E%40ShadowsocksM%3A%3AUS
+vless://e4737ce4-c646-44cc-9067-390e13c2a5f6@itproxy4.lockdwn.com:443?encryption=none&host=itproxy4.lockdwn.com&path=%2F&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AIT
+vless://a0cbcae7-53b0-5972-a140-c896694207c2@142.111.17.243:443?encryption=none&fp=&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&security=reality&sid=85338d3f6157600a&sni=www.microsoft.com&type=tcp#👁73@oneclickvpnkeys
+vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@nl-109-9i7c.new-wave-split.site:8444?alpn=h2,http/1.1&encryption=none&fp=chrome&host=nl-109-9i7c.new-wave-split.site&mode=auto&path=/xh&security=tls&sni=nl-109-9i7c.new-wave-split.site&type=xhttp#@VPsave
+vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?fp=chrome&path=/&pbk=Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU&security=reality&sid=e5bf7369f94cab43&sni=www.apple.com&type=tcp#@OutlineReleasedKey
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#@hex_proxy ⁶

@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://MiMiTDL@91.107.253.205:5613?mode=stream-one&path=/index.php&security=reality&encryption=mlkem768x25519plus.native.0rtt.fQoLvwWOEgiP43aOgc1dbxmyWBuL7VYvGpe0a7PB-wk&extra={"mode":"stream-one","xPaddingBytes":"100-1000"}&pbk=ItjKKFEOVQpUVywdXs676tf0A7lHRr4TZrxOLDJZtWU&fp=chrome&spx=/f6ac618b193bbee&type=xhttp&flow=xtls-rprx-vision&sni=api.steampowered.com&sid=877d6952e4b8#@meliproxyy
 vless://a0cbcae7-53b0-5972-a140-c896694207c2@142.111.17.243:443?security=reality&sni=www.microsoft.com&fp=chrome&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&sid=85338d3f6157600a#🇺🇸 | تلگرام: @IRJetConfig #RK
 vless://4ad9f982-b56a-444a-9684-35ce51307a36@109.172.114.57:2058?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=chrome&sni=www.cloudflare.com&pbk=lJBsn9ndieTIUBzXkJUhf6O0OE8pm29_z1fUtARwL0s&sid=937255313d6ce673#⚡️ @Nap_v2ray 🇨🇭
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#%F0%9F%87%BA%F0%9F%87%B8US-198.98.53.130-0276
@@ -83,3 +82,4 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?security=reality&encryption=none&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a63367d06006b716#@ConfigV2RayNG
 vless://a214d671-56eb-4064-ae03-94f84c1ff1ea@wallweb-a214.acq.lat:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-a214.acq.lat&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-a214.acq.lat#@WallWeb Acqua 🇨🇦
 vless://2b41e87d-7d83-4b9b-ff4c-f96e73c1ccd0@game.celvixo.ir:2087?encryption=none&host=cp.xelzano.ir&path=/&security=none&type=ws#@V2rayNPVTConfig
+vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.75:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#🇺🇸139823 | ⚡️Telegram = t.me/SOSkeyNET

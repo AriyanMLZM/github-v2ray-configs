@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+trojan://0a86dc91-6585-4718-a9f9-1d79c50404fe@trj.thugiping.com:443?security=tls&sni=grmtrj.thugiping.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=/#✅  @vistav2ray کانال ما ✅
 vless://71091100-c6ed-41fa-84ac-acf7ff9eeb7f@slowkd.sadiepinki.com:443?security=reality&encryption=none&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=slowkd.sadiepinki.com&sid=9c2378562188c3cb#@Tarkshodeh 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.45-0178
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?security=reality&encryption=none&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&host=c3c488t.de27.hopnode.icu&headerType=none&fp=chrome&type=tcp&sni=c3c488t.de27.hopnode.icu&sid=755b0495328ac861#@meliproxyy
@@ -82,4 +83,3 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.181:443#@IRAN_V2PING
 vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@48.102.143.105:8443?mode=gun&security=reality&encryption=none&authority=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=ToEUItAN5Af4NmizWY-S0D94mBxAf60mCxOa2Ogm33I&fp=chrome&type=grpc&serviceName=api&sni=chatgpt.com#Tel@MARAMBASHI 🇬🇧
 vless://534c0208-61aa-46b1-8847-e36a686f3ae5@45.136.5.71:4443?mode=multi&security=reality&encryption=none&authority=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=vprSlPFXfs71fuY2eMIOwHR-rTMc6JSf5bVTunZdYi8&fp=chrome&spx=/8177a7ca14cbd95&type=grpc&serviceName=5e17acdc&sni=www.samsung.com&sid=ef409ca5ff6fe0c5#Tel@MARAMBASHI 🇩🇪
 vless://93e81c90-4691-47b0-85d1-1f04706f0da3@static.228.98.98.91.clients.your-server.de:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.95.13.224.46.clients.your-server.de#@VPsave
-vless://d2b002e3-2132-4cca-8b24-eb5f5a023704@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=liggo.love#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍋

@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://1a6063be-dacc-484b-aa0f-42e91e3df5bd@89.105.208.118:2083?path=/vless-ws?ed#Telegram—V2ray_confiig—V2ray_confiig—V2ray_confiig—V2ray_confiig&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=onecloudstream.com#@V2ray_confiig
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#@ghand_sheken
 vmess://eyJhZGQiOiAiYXUtZnVsbC5wcml2YXRlaXAubmV0IiwgImFpZCI6ICIwIiwgImhvc3QiOiAiIiwgImlkIjogIjQwZDc0OGFjLWMxMzAtNDJmMC1hZDNiLTRlZWIyNmMzOWU0MiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvUkFDRVZQTiIsICJwb3J0IjogIjQ0MyIsICJwcyI6ICJASG9wZV9OZXQtam9pbi11cy1vbi1UZWxlZ3JhbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#🇺🇸 | تلگرام: @IRJetConfig #RK
 vless://72ea5a91-ffcc-43d2-9297-5993c3abf186@148.113.5.44:443?security=reality&encryption=none&pbk=QLjTpkXRB453R9fXhJzKkc_q_gSm2MZrIOuxW4uW-mI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=221873918e0bb74d#@hopev2ray🤍
@@ -81,5 +83,3 @@ vless://4c687ae5-3a56-4269-950c-ea7306db566d@miva.netvia.ir:443?mode=auto&securi
 ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.233.41:8882#🇺🇸 | تلگرام: @IRJetConfig #RK
 vless://4f35284c-311a-4c2c-b196-fda3ac8a0b66@85.198.101.160:443?type=tcp&security=reality&sni=api-maps.yandex.ru&pbk=MSHKV2n0D01xQkXUY64I1gSraEVZb1GH8YPF9tF55kQ&fp=chrome&spx=/api/87567408&flow=xtls-rprx-vision&encryption=none#🇪🇺  👉 ‼️📱 VPN для Telegram ‼️👈 - @Raydikalx
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8443?mode=gun&security=reality&encryption=none&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&fp=chrome&type=grpc&sni=ch3.skskks.top&sid=81628ceb#@ICV2RAY
-vless://252f7811-d86f-4dc2-97e0-83d3172ef4b8@50.7.33.218:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=ZZwdN1Lt-fIR8A4Y1NbYCCEI6th2YXYHHRLHraVXyn0&security=reality&sid=72461ccce5373103&sni=edge-fr2.mystatic-cdn.ru&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3AXX
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.218:443?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=learn.discoverfreshgraduatejobsstartyourprofessionaljourney.com#@fastkanfig | سرور 1

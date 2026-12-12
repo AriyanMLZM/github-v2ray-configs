@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://a12875f4-5f79-463c-8f16-6b4099ccb24c@216.9.226.74:8443?mode=stream-one&path=/ai-9ec166a7&security=reality&encryption=none&extra={"mode":"stream-one"}&pbk=R4gIryjG9kQttLYwaat405RYmeR1-E205V_qpvKEBy0&fp=chrome&spx=/f74c70cc279a5dd&type=xhttp&sni=www.apple.com&sid=5a87fde40530d004#@Nexus_Panell چنل تلگرام
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5dHcyYXdu@54.36.174.140:443#%3E%3E%40V2rayNG3%3A%3APL
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.27:19999#%F0%9F%87%AB%F0%9F%87%B7FR-167.17.64.27-0220
 ss://YWVzLTI1Ni1jZmI6cnBnYk5uVTlyRERVNGFXWg@185.135.86.175:9094#⚡02 | ⚡Telegram = t.me
 vless://aabfa4e8-c32b-4f41-b980-36819d9d8ed5@66.bmi.ir.asopardaz.ir:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=timeline.www.cloudflare.com&fp=chrome&pbk=JtA0d5K6Jnmg35oWP9SDOsc1ceuqaxOsNg33fiPHJQs&sid=e915&type=tcp&headerType=none#Channel : @AZARBAYJAB1
@@ -81,5 +83,3 @@ vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&e
 vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 vless://4735a740-a86d-428d-aeee-95e2e14c238d@wallweb1.shipzo.tech:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb1.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb1.shipzo.tech#WallWeb-4735
 vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@103.17.203.156:443?security=reality&encryption=none&pbk=qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl01.stillgrid.net&sid=54e6b22bb76580ce#MTMVPN-110
-vmess://eyJhZGQiOiIxODUuMjEyLjE0OS43IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImVjM2M4Yjk3LWYzMDgtNGZlZS1hYTE2LTk1ZTJjNzU5NWFjZCIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvM3giLCJwY3MiOiIiLCJwb3J0IjoiNTIwODAiLCJwcyI6IkBTaGhfUHJveHktTmV34oG5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJodHRwIiwidiI6IjIiLCJ2Y24iOiIifQ==
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.74:443?security=reality&encryption=none&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&headerType=none&type=tcp&sni=f0d7aft.nl13.h1clayd.click&sid=8956c57cb4c4f8d2#@i10VPN⁸

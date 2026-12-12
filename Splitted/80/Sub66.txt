@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#@ConfigV2RayNG جاوید شاه 👑 🇯🇵
 vless://3dd66821-7091-49b5-96c1-32e97f9a8951@87.58.203.19:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl8.zelviroi.org&fp=chrome&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&sid=7da3ba09a037e956&type=tcp&headerType=none#✅  @vistav2ray کانال ما ✅
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#MTMVPN-311
 vless://ebd1c0d6-7ff4-4b9f-8692-237517a27a64@tgfree.rush-server.com:443?security=reality&encryption=none&pbk=mza5Hn1aolSz65qu-UwvBP3oesxMe25r11o4nxvikF0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=anyfile2file.com&sid=64c1fe36c7846400#@configprxy
@@ -82,4 +83,3 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@app.betust.net:443?security=reality
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2YmZJRW84WnlKeWNEUnhI@52.236.66.41:443#@fastkanfig عضو باش
 vless://ac006062-f051-43c6-bd4c-f409285c8635@45.130.125.6:443?mode=auto&path=/v2raylink&security=tls&encryption=none&insecure=0&host=germany4.alibaba1405.org&fp=chrome&type=xhttp&allowInsecure=0&sni=germany4.alibaba1405.org#@𝐓𝐮𝐧𝐧𝐞𝐥𝐜𝐫𝟕🇩🇪
 vless://83fa2b85-20ae-4905-ae8d-1f5487918612@104.21.76.177:443?path=/api/v4/f9853951e81cad0a&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=crazy.nursatkurylys.kz&fp=chrome&type=ws&allowInsecure=0&sni=crazy.nursatkurylys.kz#🇺🇸242276 | ⚡️Telegram = t.me/SOSkeyNET
-vmess://eyJhZGQiOiIxNDkuODguMTA3LjUxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkNoYW5uZWwgaWQ6IENvbmZpZ1YyUmF5Tkcg8J+HuPCfh6wiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=

@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://818a98bf-e7d0-45d5-800b-24d4058234c6@104.24.172.153:80?encryption=none&security=none&type=ws&host=still-smoke-881e-ppal03.cabit21569.workers.dev&path=/?ed=2560#🤖Ch: @pPal03🤖جوین بدید🤖
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#Telegram 👉🏼 @planB_net  • 08
 vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@5.175.161.102:443?mode=stream-up&path=/qx7m2d?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=reality&encryption=none&pbk=x3hvcm2GsiqkNhYvWkqYSNU2e48z-FwE6DerH4N8qEA&type=xhttp&sni=d2.source-open.cc#@B2Hub
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@178.162.254.38:8388#[🇩🇪]t.me/v2ray_configs_pools
@@ -83,3 +82,4 @@ vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality
 vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@fr-free.vallystream.com:443?mode=stream-up&path=/700gvlx&security=tls&alpn=h2,h3&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=fr-free.vallystream.com#@v2ray313 کانالمون 🎱
 vless://24491fcb-f180-4e9f-b091-36cfb2d918ce@194.58.68.192:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=6bJTn_PjVC0zVkzv3157U0M1AbCc-W04t3Gh7mBgp3k&security=reality&sid=1d8356aceee5f73a&sni=www.nos.nl&type=tcp#💠70@oneclickvpnkeys
 vless://9d328839-6d44-44bb-af3e-075f7f0002d6@cdn.devmixa.ir:443?security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&host=english.havray2025.ir&fp=chrome&type=ws&allowInsecure=0&sni=english.havray2025.ir#🇬🇧139804 | ⚡️Telegram = t.me/SOSkeyNET
+vless://7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08@45.195.137.121:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=storage.yandex.net&fp=chrome&pbk=IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY&sid=e3d38cee79d4f94c&type=tcp&headerType=none@soskeynets#🇨🇭139764 | ⚡️Telegram = t.me/SOSkeyNET

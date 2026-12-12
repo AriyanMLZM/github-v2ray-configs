@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://69818a96-0c2b-42fb-b978-27ff5faab87c@172.67.143.24:443?security=tls&type=ws&headerType=&path=/vless&host=wislore2.kdns.fr&sni=wislore2.kdns.fr&fp=chrome&alpn=h3,h2,http/1.1#🇨🇦139901 | ⚡️Telegram = t.me/SOSkeyNET
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOemMxTQ@83.171.224.79:8388#🇳🇱241167 | ⚡️Telegram = t.me/SOSkeyNET
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.186:2053?encryption=none&flow=xtls-rprx-vision&security=tls&sni=191.217.215.186&fp=chrome&type=tcp&headerType=none#🇩🇪05 | ⚡Telegram = t.me%2SmoothConnectBot
@@ -83,3 +82,4 @@ vless://45016458-a8c5-4e3f-814a-437145e4dd4f@87.120.165.52:443?security=reality&
 vless://5f704d93-7e7f-45b5-81f5-08db4a946220@104.17.70.206:8443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#@hopev2ray🧡
 vless://34f62515-e6bf-458a-a823-09332361cc5d@155.138.156.13:8443/?type=ws&encryption=none&flow=&host=lfk45ky1.zibayeman.com&path=/&security=tls&sni=lfk45ky1.zibayeman.com&fp=chrome#channel_@networld_vpn
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.158:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=resources.nextjobopportunityandclaimyouridealrole.com#@Selinc
+vless://a346c521-7a7f-452b-9356-a4893feb5982@leviko-de9982.shopingggg.ir:443?security=reality&encryption=none&pbk=FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ee1-r.bankai.party&sid=457fab2ac885dbe0#@v2ray313 کانالمون 🍌

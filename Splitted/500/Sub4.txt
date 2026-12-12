@@ -3,6 +3,9 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://5d5b329e-857c-4403-85ab-ef32e3251496@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#filembad-216
+vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=reality&encryption=none&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&sid=b725584749527b07#@B2Hub
+vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&encryption=none&headerType=none&type=tcp#@hopev2ray💕
 vless://cabbfe13-038b-4dbb-9c45-5079c829abfa@151.101.2.219:80?path=/&security=none&encryption=none&host=max-gb1.global.ssl.fastly.net&type=ws#TEL;Father_vpn
 ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M@141.164.45.187:9090#%3E%3E%40shadowproxy66%3A%3AKR
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999#@proxy_online_net
@@ -15,7 +18,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.189:8
 vless://b5bf9485-f066-448d-afb6-ad4a003573cd@82.22.36.16:2053?path=/e836aaccf195&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d-ch2.mixerobxod.site&type=ws&allowInsecure=0&sni=d-ch2.mixerobxod.site#@meliproxyy
 vless://4bc774b9-d313-4db1-badf-8c11fca077ac@hozix.ge.takrah.xyz:22?security=none&encryption=mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE&host=hubspot.com&headerType=http&type=tcp#🔰 @prrofile_purple (تلگرام)
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0195
-vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#%40FarazV2ray%20
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIkNoYW5uZWwgOiBARGFpbHlfQ29uZmlncyIsDQogICJhZGQiOiAiMTY5LjE5Ny4xNDIuMjIiLA0KICAicG9ydCI6ICIxODAwMCIsDQogICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogInRjcCIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICIxNjkuMTk3LjE0Mi4yMiIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIxNjkuMTk3LjE0Mi4yMiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiLA0KICAiaW5zZWN1cmUiOiAiMCIsDQogICJ2Y24iOiAiIiwNCiAgInBjcyI6ICIiDQp9
 vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@167.17.70.66:443?path=/700gvl&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&fp=chrome&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#YFZ 641 @Outline_Vpn
@@ -428,6 +430,7 @@ vless://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?security=reality&e
 vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=0a6d793d.ferrin.uk#@meliproxyy
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#v2ray_configs_pools
 ss://YWVzLTI1Ni1nY206ZmFCQW9ENTRrODdVSkc3@15.204.247.124:2375#@ConfigV2RayNG
+vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?security=reality&encryption=none&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.github.com&sid=10e6b484e4ec#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 trojan://2223970e6a0b8ad289d3c43dd85dd2c9@167.82.101.159:443?mode=auto&security=tls&alpn=h2&extra={  "uplinkDataPlacement" : "auto"}&insecure=0&host=denyyyour-name.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=ssl.fastly.com#@V2rayLs | Telegram ✅️
 vless://9df8abae-763c-0004-90d1-1bb7955dbd9c@cdn.vsida.ir:25565?flow=&type=tcp&headerType=http&host=chatgpt.com&path=&security=none#@IRAN_V2RAY1
 vless://8c561eb2-f643-49ce-b5b6-81690ec268c0@b2n.ir:2087?mode=auto&path=/FiShChIpS&security=tls&encryption=none&extra={"mode":"auto","xPaddingBytes":"1-1","xPaddingObfsMode":true,"xPaddingKey":"ctx","xPaddingHeader":"x-grpc-context","xPaddingMethod":"tokenish","sessionIDPlacement":"header","sessionIDKey":"Idempotency-Key","seqPlacement":"header","seqKey":"Upload-Offset","sessionPlacement":"header","sessionKey":"Idempotency-Key"}&insecure=0&host=fish.kaftarkakolbesarwifi.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=fish.kaftarkakolbesarwifi.ir#@Tarkshodeh 🇺🇲
@@ -500,6 +503,3 @@ vmess://eyJhZGQiOiAiNjIuNjAuMjE3LjE3OSIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.206:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@hopev2ray🩶
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.29:19999#🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱
 vless://b9ea760d-3200-4d6d-8000-30514ebbce5a@104.26.13.40:8880?security=false&fp=chrome&type=ws&headerType=none&host=aged-pine-d8c4.379.workers.dev&path=%2Fpyip%3DProxyIP.JP.CMLiussss.net#%3E%3E%40ShadowsocksM%3A%3AUS
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.50.195:443#@ghand_sheken
-vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQE1EdnBuU0VDIDHvuI/ig6M177iP4oOjIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsUHFZN3ZQMUZRNkVONDdjVXF3MmE1dFpYQV9HQXFGXw@80.253.251.2:1080#@V2ray_confiig

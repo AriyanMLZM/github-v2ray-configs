@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#🇳🇱242302 | ⚡️Telegram = t.me/SOSkeyNET
 vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@45.9.156.27:443?mode=gun&security=reality&encryption=none&authority=/?TELEGRAM-leviconfigs&pbk=XBfCioniAKXgKYBUVnvBXu80AIaIa4SpAB3w8qeF7Gk&fp=chrome&type=grpc&serviceName=home.v1.ApiService&sni=bg3.univesalsrv.com&sid=1be1bd931c98c84a#@leviconfigs🪐-14
 vless://1d07b529-16b4-4570-9e16-2512a59ebd24@104.25.60.147:2053?flow=&fm={  "tcp" : [    {      "type" : "fragment",      "settings" : {        "lengths" : [          "10-30"        ],        "delays" : [          "5-15"        ],        "length" : "10-30",        "delay" : "5-15",        "packets" : "tlshello"      }    }  ]}&type=ws&host=cdn.velqarion.ir&path=/e299f0bbdf&security=tls&sni=cdn.velqarion.ir&alpn=http/1.1&fp=chrome#@IRAN_V2RAY1
 vless://2ee26119-94e5-40b4-ba3a-16354021b600@185.18.250.127:2096?security=tls&allowInsecure=0&encryption=none&type=ws&host=69565ce3109804e7813f98ee.mmdbay.blog&path=/graphql&sni=69565ce3109804e7813f98ee.mmdbay.blog&fp=chrome&alpn=h2,http/1.1#🇨🇦 Canada @sora1co
@@ -82,4 +83,3 @@ vless://2330c45e-200c-44ea-a941-906fe0afa07d@5.83.134.143:256?security=reality&e
 vless://8d425d5f-d958-5733-aa62-d65a75ce593c@113.20.5.153:443?flow=xtls-rprx-vision&security=reality&sni=d.bsbb.cc&fp=chrome&pbk=Dvsg3U5Y-4WA3J4mKLAs8azAnUeJYgwC3u6ydyiCXzQ&sid=d6c90c927056fa89&encryption=none&type=tcp#@canfingV2rayNG
 vless://eba1353a-e926-476d-b92b-5370f85467be@179.253.160.59:8443?security=reality&encryption=none&pbk=awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl12.zelviroi.org&sid=bcc28fb511500088#✅ t.me/bigAVPN ایران آزاد 👑
 trojan://humanity@104.19.229.21:443?path=%2F%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%3E%3E%40freeland8%3A%3AFR
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#@fastkanfig کانال تلگرام ما

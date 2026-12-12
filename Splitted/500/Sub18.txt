@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://719b9ff5-1b25-47a1-8ff1-8d8109246c7c@swe4.mlbaz.ir:8880?encryption=mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4&security=none&type=tcp&headerType=http&path=/&host=ajax.googleapis.com#🇫🇮242404 | ⚡️Telegram = t.me/SOSkeyNET
 vless://f2eeb977-35f3-4e64-b51c-5db83bd9d6f6@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=liggo.love#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🌰
 vless://14ba9603-1936-4d79-889a-f2b12d7508c2@cD4UL9u4hliL.fly.p7d.ir:80?mode=auto&path=/assets&security=none&encryption=none&host=xn--9kqz4c3d8f2a9b7e6h5m4n3p2q1r0s8t7u6v5w4x.global.ssl.fastly.net&type=xhttp#@KAFING_2
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=voucherportal.cleanfoodshop.org#YFZ 715 @Outline_Vpn

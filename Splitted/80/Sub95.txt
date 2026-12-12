@@ -50,6 +50,7 @@ vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&security=
 vless://9015f0bc-2053-4ca1-9b9b-a018b97b32d2@144.31.125.60:443?security=reality&encryption=none&pbk=SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.intel.com&sid=85c86a9863#@ICV2RAY
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#@hex_proxy ⁷
 vless://c6857724-4678-463f-908d-4201fbc2b275@www.gostarmizban.com:22?security=&encryption=mlkem768x25519plus.native.0rtt.LiAF7TBMB4ODfh3BchCzsFXcYv-Jb87Fshc5y_MnaTU&host=chatgpt.com&headerType=http&type=tcp#MTMVPN-106
+vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@45.145.40.35:443?encryption=none&fp=&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&security=reality&sid=0b13a6123f41&sni=deepl.com&type=tcp#%F0%9F%91%811@oneclickvpnkeys
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#@proxy_online_net
 vmess://eyJhZGQiOiIxNzguODMuNDUuMjkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNDg0MjIzMDAtNDU4Zi00ZGJiLWIwZjUtOTZmNDU0NTBhYjlmIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIzODk5OCIsInBzIjoiY29uZmlpZ19odWIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://e08b14af-835a-4c7b-8f05-4936e3e72c2e@85.198.10.216:2053?encryption=mlkem768x25519plus.native.0rtt.kDAxUoxTpUYUhGv06E9mahs2HJpgL5rBS1_iYFkxo1k&security=none&type=ws&path=/&headers={  "Host": ""}#🇩🇪All⁶ | @BigSmoke_Config
@@ -82,4 +83,3 @@ vless://20be5387-ac14-45ea-a9d5-9ceb89eb64da@196.240.6.121:443?mode=auto&securit
 vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#@MDvpnSEC ✅
 vless://e8b1500b-e9e8-5492-8312-f4eadf7d0767@nasnet-162191099-direct.mbghalibaf.com:443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=nasnet-162191099-direct.mbghalibaf.com&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3AXX
 trojan://humanity@188.42.145.180:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.volumeroot.com&fp=chrome&type=ws&allowInsecure=0&sni=www.volumeroot.com#@configprxy 🌵
-vless://c10d882e-f5e0-4015-9987-c566e43ef8ad@ch1-6k9.wcloud.su:3280/?type=grpc&encryption=none&flow=&serviceName=grpc&security=tls&sni=ch1-6k9.wcloud.su&alpn=h2&fp=chrome#تو کانال نتورلد نباشید قطع میشن@networld_vpn

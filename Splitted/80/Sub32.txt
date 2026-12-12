@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphVzRLdkdkb1M4bGR0bVJDUzU4aUhn@p1tun2.greewebservices.ir:2060#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.35-0239
 vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:2083?security=reality&encryption=none&pbk=7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=e17a4b39c5853660#Tel-@ProxyMtAlpha🥖 3
 vless://534c0208-61aa-46b1-8847-e36a686f3ae5@45.136.5.71:4443?mode=multi&security=reality&encryption=none&pbk=vprSlPFXfs71fuY2eMIOwHR-rTMc6JSf5bVTunZdYi8&fp=chrome&spx=/8177a7ca14cbd95&type=grpc&serviceName=5e17acdc&sni=www.samsung.com&sid=ef409ca5ff6fe0c5#Telegram @mtmvpn
 vless://4b371c5c-60c3-40cb-b7d0-b9701932ca8c@koe.montago-shop.ir:80?encryption=mlkem768x25519plus.xorpub.0rtt.LsZcpRAWlPNoSYLF2IEn7Tx5uto_LfMrZtYJT5HAmAc&security=none&type=tcp&headerType=http&path=/api/v1/stream&host=graphs.4cdn.de#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🩸
@@ -83,3 +81,5 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@84.75.64.182:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl14.hopnode.icu&sid=c71118d9399fb8c2#@meliproxyy
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#@MDvpnSEC 📍🇪🇺
 vless://b5bf9485-f066-448d-afb6-ad4a003573cd@d-de7.mixerobxod.site:2053?alpn=http/1.1&encryption=none&fp=chrome&host=d-de7.mixerobxod.site&path=/e836aaccf195&security=tls&sni=d-de7.mixerobxod.site&type=ws#💠94@oneclickvpnkeys
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-it0888.shopingggg.ir:19999# @VConfing
+vless://764a13da-76a5-4bc0-a2c9-e2a02f62408f@[2a01:4f8:1c1b:7df::1]:443?encryption=none&security=reality&sni=gsmarena.com&serviceName=@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN&fp=chrome&pbk=AVesZ9rUbwnESVl0YSPs98oWmZbXlhDVjR4ssJAw6yw&sid=32d7a82d&spx=%2F&type=grpc#@Everyday_VPN | 01 🇩🇪⚡️

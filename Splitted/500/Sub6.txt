@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?allowInsecure=1&sni=vlso5.1d.mom&type=ws&host=vlso5.1d.mom&path=/fp=chrome&security=tls#🇨🇾 Join+Telegram:@Farah_VPN 🇨🇾
 vless://414b2c7f-26e8-4c08-a357-a4f00043804e@192.166.82.74:8443?security=reality&encryption=none&pbk=vmfswX2VwSAGOSd9gleiWLfZK8BVyMI7D6oMDPUjpCk&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=www.google.com&sid=f15240e5244c7ba8#%3E%3E%40mehrosaboran%3A%3AUS
 vless://558b26f6-061b-4079-9b84-ca13b3e90ae3@144.31.215.114:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=c12.qwyak.ru&pbk=_KW3heutvbzbrT2m8YUKoyjj0LzRuZZRYRJ1eS3U2Tw&sid=1390632cb141834f&type=tcp&headerType=none#Channel : @AZARBAYJAB1
 vless://9be4a83d-3717-418d-a845-e49147cf7d63@151.241.173.79:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw&security=reality&sid=c0129ed0f372d951&sni=www.apple.com&type=tcp#🧊61@oneclickvpnkrys
@@ -503,3 +502,4 @@ vless://2567e2e0-8d4c-4c51-aee9-5d1f36024472@[2001:bc8:32d7:302::10]:65513?path=
 ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#%F0%9F%87%A8%F0%9F%87%A6CA-51.79.85.185-0225
 vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?encryption=none&flow=xtls-rprx-vision&security=tls&sni=direct.tkteam-shop.com&type=tcp#💠12@oneclickvpnkeys
 vless://f54ce397-4e7e-4e24-b815-7f1891a4b511@slot4.ipoxxo.online:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=github.com&fp=chrome&pbk=nsygKb893m_SuA1BfH55efjT0sQlJQDCwIWGM8krawQ&sid=b5870ad75616c0da&type=tcp&headerType=none#🇩🇪All² | @BigSmoke_Config
+vless://76f6b7fe-5de8-4637-87a0-6ddd33d67b3e@103.126.50.203:443?security=reality&encryption=none&pbk=xp7g5asMyVx4aI7vEwfZZPrpd57izUvnNzAOpBs4mh0&host=/?BIA_TELEGRAM@leviconfigs_leviconfigs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ro.getvlessvpn.com&sid=b9f8f9772217538f#@leviconfigs🪐-1

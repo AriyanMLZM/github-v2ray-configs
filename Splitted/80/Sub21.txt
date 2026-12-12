@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@5.222.1.72:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=app66.killershop.shop&sid=1b2a3f#@V2ray_Alpha🎠 3
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&fp=&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp#🧊95@oneclickvpnkrys
 vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQFNoaF9Qcm94eS1OZXfCsiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
 vmess://eyJhZGQiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZTcwYTViNzAtZjYzYy00NDUwLWFmOGItOTQ5OTBjZGY4MGMwIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiQE1EdnBuU0VDIOKchSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==
 vless://e82fb509-5254-438d-a724-cbc2c8e79adc@hello-up.myservicehptt11.ir:57589?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.kBgqWiIjAtPWX9lrvFIIh991kpuZYMfgzTP4PjWncy0&pbk=gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg&fp=chrome&type=xhttp&sni=translate.google.com&sid=993c3d2bb93b03db#@Nexus_Panell چنل تلگرام
@@ -81,5 +83,3 @@ vmess://ewogICAgImFkZCI6ICIzNy4xNTIuMTg3LjEwOSIsCiAgICAiYWlkIjogMCwKICAgICJob3N0
 vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#YFZ 728 @Outline_Vpn
 vless://c4b13d22-205f-4ed2-a331-bdd912ffb692@Sn5.pconnectq.ir:8020?security=none&encryption=none&host=mangaarabics.com&headerType=http&type=tcp#@Tarkshodeh 🇨🇵
 vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#Tel-@ProxyMtAlpha🐫 2
-vless://b55dd203-630d-46a3-b506-c52ebcafa77c@154.222.9.98:443?security=reality&encryption=none&pbk=ISa-DZOI4LRRb9DHMFYm5oFqBXDjYzz0hVWUfWvzLmo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.net&sid=8d3293f0066e129a#@leviconfigs🪐-1
-vless://d662d09d-61e8-42ba-bc17-a40121589b26@mtn-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=tm.iTV2RAY.fun#@iTV2RAY+/+MTN

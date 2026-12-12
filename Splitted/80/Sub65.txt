@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#@hex_proxy ¹
 vless://cbc5b8c8-69a3-4c09-bd8a-6b19592877d6@www.speedtest.net:443?mode=stream-up&path=/&security=tls&alpn=h2&encryption=none&extra={  "noGRPCHeader" : false,  "xmux" : {    "hMaxReusableSecs" : "1800-3000",    "maxConcurrency" : "16-32",    "cMaxReuseTimes" : 0,    "maxConnections" : 0,    "hMaxRequestTimes" : "600-900",    "hKeepAlivePeriod" : 0  },  "scStreamUpServerSecs" : "20-80",  "scMaxEachPostBytes" : 1000000,  "headers" : {  },  "xPaddingBytes" : "100-1000",  "scMinPostsIntervalMs" : 30}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=de-3.85858569.xyz#@KAFING_2
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@dl.plumstatic.com:443?path=/ws&security=tls&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=dl.plumstatic.com#🇺🇸239591 | ⚡️Telegram = t.me/v2ray_configs_pools
 vless://e91a08fa-f796-45e9-a55d-a9c814ccb556@31.76.39.74:8443?mode=auto&path=/f3ff87fac931&security=reality&encryption=none&pbk=gVEaDxdLyKB1GZmCEg26MKSZsuGs2y_7T8k7yzcfqBg&type=xhttp&sni=dol.roytg.com&sid=9223967fd0728ddc#[14227] - Telegram : @V2All
@@ -81,5 +83,3 @@ vless://59dcf86b-3174-4ea4-83a3-307b618554d2@51.21.127.61:443?security=&encrypti
 vless://51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb@login.arakphone.ir:9742?security=reality&encryption=mlkem768x25519plus.native.0rtt.Y6LqIeUS_8JI6OVC-CMKFPC2bo_bUoiv97mXGQbLGiA&pbk=9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=525bcd72a73d3776#@vmesskhodam
 vless://6d68f1bd-c636-4985-acc1-e17c53ccedb8@5.75.194.217:56539?encryption=mlkem768x25519plus.random.0rtt.swY_aKEuuHUHKO0BHVV2uot-UFbtrXpLWr7g8uZk0xk&security=none&type=tcp&headerType=http#configprxy
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#@ConfigV2RayNG جاوید شاه 👑 🇯🇵
-vless://3dd66821-7091-49b5-96c1-32e97f9a8951@87.58.203.19:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl8.zelviroi.org&fp=chrome&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&sid=7da3ba09a037e956&type=tcp&headerType=none#✅  @vistav2ray کانال ما ✅
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#MTMVPN-311

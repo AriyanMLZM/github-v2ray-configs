@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?type=grpc&security=reality&encryption=none&sni=dji.com&fp=chrome&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&sid=09487e55&serviceName=grpc&mode=gun#🇦🇱242370 | ⚡️Telegram = t.me/SOSkeyNET
 vless://bb58f698-5ae3-4ae7-97f8-c9712221a387@153.52.255.103:443?path=/api&security=tls&alpn=h2&encryption=none&insecure=0&host=aizen-app-w1-production.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=aizen-app-w1-production.up.railway.app#@UnboundWave🇳🇱
 vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@144.31.62.205:443?security=reality&encryption=none&pbk=ev-NKBEGGWsoiRwEuzzU-3SV5XsFyjSyDTi4F601MH0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=31cge.67resserv67.info&sid=29455a3a790acbd0#@V2ray_Alpha🫥 4
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555?#✅  @vistav2ray کانال ما ✅
@@ -83,3 +82,4 @@ vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&
 vless://486169a3-ce5f-4d93-8d01-f619d4443e5d@cp.so.rezzip.com:443?path=?ed=2560&security=tls&alpn=h2&encryption=none&insecure=0&host=pandura.lat&fp=chrome&type=ws&allowInsecure=0&sni=pandura.lat#Arshiavpn12
 vless://d10ea503-b527-4b00-8636-bdf5d44845af@dr.lezzatflow.ir:8080?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=direct.tkteam-shop.com#@NexGozar | 2
 vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?encryption=none&security=none&type=ws&host=varzesh3.com&path=/#Channel : @Daily_Configs
+trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.223:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=8ffnoqoxjjfr.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@filembad

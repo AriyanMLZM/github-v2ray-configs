@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@leviko-de0840.shopingggg.ir:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#@Nexus_Panell چنل تلگرام
 vless://5610fd08-e16b-4ef2-899c-6399b4c3db00@109.122.249.117:4059?security=reality&encryption=none&pbk=epURgfE1_eEZA7NfrZByiMygPoOkwTUwiyLtfctbp20&headerType=none&fp=chrome&spx=/&type=tcp&sni=www.nvidia.com&sid=0b7ed187#@VPsave
 vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@vpn-770e.ch1.wcloud.pw:443?security=reality&encryption=none&pbk=EfgXW2AT1bf72cEjUQKSsmozLernywJjNf0V22ywJ00&headerType=none&fp=chrome&type=tcp&sni=vpn-770e.ch1.wcloud.pw&sid=c7ea1fdea549eb75#@v2ray313 کانالمون 🎫
 vless://aeb891b8-defc-4148-5355-b078eefc9a58@de1.happy-cozy.com:443?security=reality&encryption=none&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=usw.org&sid=3c49#@NexGozar | 10
@@ -83,3 +82,4 @@ vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoi
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=aszbk-ru-78dc.my-fade.cloud#Channel:@v2rayng3
 vless://b5bf9485-f066-448d-afb6-ad4a003573cd@82.22.36.16:2053?encryption=none&security=tls&sni=d-ch2.mixerobxod.site&fp=chrome&alpn=http/1.1&type=ws&host=d-ch2.mixerobxod.site&path=/e836aaccf195#@VPsave
 vless://574b437b-f673-4eaf-bffc-9d5caa072944@doccity.ir:443?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.v5oYXIqAgkXnLlxA4eAPp2K2ewMbp3x7AgrQhnVQ2k0&headerType=none&type=tcp&flow=xtls-rprx-vision#@v2ray_configs_pools 🇮🇷 💎
+vless://91a32c70-7a90-42ca-94d5-cd44b98cd262@www.e.mobilenarges.ir:7333?security=reality&alpn=http/1.1&encryption=none&pbk=isO0qF2Xg6UI1GKARgfg9UHZSrrUBcOazkz04mTl-kE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=amp-api-edge.apps.apple.com&sid=0f62cf6250eb31c0#چنل عضو شو @v2ra_config

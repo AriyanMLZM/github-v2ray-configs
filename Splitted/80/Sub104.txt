@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080#TEL;Father_vpn
 vless://c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd@e842det.lv1.hopnode.icu:443?security=reality&encryption=none&pbk=7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw&headerType=&fp=chrome&type=tcp&sni=e842det.lv1.hopnode.icu&sid=0b33dbeefa773325#MTMVPN-185
 vless://ec1bb388-649c-4deb-9eb1-a096b784e0d3@104.16.25.21:80?encryption=none&security=none&type=ws&host=round-truth-4e97-ppal03.vegasow726.workers.dev&path=/?ed=2560#🇺🇸Ch: @pPal03🇺🇸جوین بدید عزیزانم🇺🇸
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.201:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.201-0190
@@ -82,4 +83,3 @@ vmess://eyJhZGQiOiIxODYuMTkwLjIxNS4yMzciLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiNWMw
 vless://74ed8b25-5ff1-40bf-bcd7-3db03be19f53@31.220.86.213:443?mode=auto&path=/&security=reality&encryption=none&pbk=VHidBoU58xA5kEh8pmXf0gQYzvz-KVH9-XAuM4TrMUs&host=status.play.google.com&fp=chrome&spx=/&type=xhttp&sni=status.play.google.com&sid=49bcf0de6392f0#@v2rayng3
 vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?flow=&type=xhttp&host=sos.zompen.ir&path=/BetForward&mode=auto&extra={  "mode" : "auto",  "xPaddingBytes" : "100-1000"}&security=tls&sni=sos.zompen.ir&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&fp=chrome#@NOFILTERING2
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.202:8080?spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#lrnbymaa
-vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@193.219.97.198:443?encryption=none&security=tls&sni=fs.qicai99.com&type=ws&host=fs.qicai99.com&path=/&headers={  "Host": "fs.qicai99.com"}#𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @ISVvpn

@@ -3,12 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.216.243.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#🇩🇪03 | ⚡Telegram = t.me/ex_proxies
-vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?mode=stream-one&path=/kavir&security=tls&alpn=h2&encryption=none&insecure=0&host=dey.lnmarketplace.net&type=xhttp&allowInsecure=0&sni=dey.lnmarketplace.net#@Tarkshodeh 🇩🇪
-vless://978d2a58-bd01-4b61-b953-dc8e66728460@91.107.182.189:993?encryption=none&security=tls&sni=hw8.iranichergh.com.&fp=chrome&alpn=http/1.1&insecure=0&allowInsecure=0&type=ws&path=/#ZikkOVpnBot | نامحدود ماهی ۲۰۰ت
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#@VPsave
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#@vpnbaz
-trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#@pass_net 2
 vless://df1b2741-f059-4ef1-8de9-f7fec189153c@d13nis2ifyk18x.cloudfront.net:443?path=/ws-cf&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d13nis2ifyk18x.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d13nis2ifyk18x.cloudfront.net#MTMVPN-48
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?mode=gun&security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28#@fastkanfig
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#@V2raySaman
@@ -83,3 +77,9 @@ vless://ecf12398-8689-4c8d-91e2-8f1aeb8bd556@13.143.187.75:443?mode=auto&path=/1
 vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&security=reality&sid=158e0d07275f5969&sni=www.asus.com&type=tcp#%F0%9F%93%A433@oneclickvpnkeys
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.106:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#🇺🇸US-🚀@VPNine1
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080#@V2raySamanbot
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.88.25:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#@fastkanfig
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.73:19999#🇲🇩 Join+Telegram:@Farah_VPN 🇲🇩
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplVkM2MzRRdlZrNWw@188.116.23.244:8388#@v2rayng3
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.214:23576/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=fuck.rkn&fp=chrome&security=reality&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01#%3E%3E%40oneclickvpnkeys%3A%3AUS
+vless://d19439ac-1031-46a0-bd4d-31547876398c@c4j10bz8sj.evolutionx.ir:4540?encryption=none&security=tls&type=ws&headerType=none&path=/&host=Tunde.pasarguardspeed.ir&sni=Tunde.pasarguardspeed.ir&fp=chrome#🇮🇷IR-🚀@VPNine1
+vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&encryption=none&pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0123456789abcdef#@FarazV2ray

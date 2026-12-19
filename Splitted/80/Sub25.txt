@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://27adf238-8358-482a-b72f-b3139d497cf3@gpu.mehranpccomp.com:8080?mode=stream-one&security=reality&encryption=none&extra={"xPaddingBytes":"1-32","xPaddingObfsMode":true,"xPaddingMethod":"tokenish"}&pbk=KHABFK7MKq5lTLc4fIx8VN0F5qkYtExdP-kpn_g_RV0&host=games.bazitory.com&fp=chrome&type=xhttp&sni=aparat.com&sid=5c2b610c2abc2e94#@V2ray_confiig
-vless://64ce5faf-427b-4dd1-926c-6b7ced6b8c38@146.75.59.186:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#kurdconfig
 vmess://eyJhZGQiOiIxNzIuNjcuMTUzLjEyNyIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwic25pIjoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwibmV0Ijoid3MiLCJwYXRoIjoiXC90cnV0aCIsInYiOiIyIiwiZnAiOiJjaHJvbWUiLCJwb3J0IjoiNDQzIiwic2N5IjoiYXV0byIsInBzIjoi8J+HqPCfh6ZATk9GSUxURVJJTkcyIiwidGxzIjoidGxzIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSJ9
 vless://9e0af40e-b2c6-4634-a79a-1554efd60093@iTV2RAY.ddns.net:666?mode=gun&security=reality&encryption=none&pbk=fKCqvEzVLiU1zAkzclsSQAJZCbHQoLhpu-RKnpMZgnk&fp=chrome&spx=/iTV2RAY&type=grpc&serviceName=@iTV2RAY&sni=www.speedtest.net&sid=767543c7#@iTV2RAY+/+All+oprator+/Android
@@ -83,3 +81,5 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7hVU18xMV9AU3VyZmJvYXJkdjJyYXkiLCAiYWRk
 vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQE5leHVzX1BhbmVsbCDahtmG2YQg2KrZhNqv2LHYp9mFIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#TEHRANARGO@کانال تلگرام
 vless://9345b461-15bb-4df7-b838-39131b97c06c@sashvedete.xinkali.site:443?security=reality&encryption=none&pbk=g1SW5jxKO4WAu9zOdeQnl2HrrBAQAdnuLeHbOeKtqD8&host=/?&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=sashvedete.xinkali.site#Tel@V2ray_confiig
+ss://YWVzLTI1Ni1nY206ZDFmYTJmNGI5OGEzOGJjOA@194.87.47.204:10901#%3E%3E%40configV2rayNG%3A%3AIT
+vless://2271c50f-ac7a-4d7f-8b04-64085b0daa56@a.pabloping.cloud:2052?mode=auto&path=/pabloping/?TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI&security=none&encryption=none&host=s5.nakosgol.com&type=xhttp#@KAFING_2

@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://bbc62372-5e9e-4144-de1d-0bda3b9bd2be@mtn-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=tm.iTV2RAY.fun#@iTV2RAY+/+MTN
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#خرید اشتراک اختصاصی @MDvpnSECBot
 vmess://eyJhZGQiOiAiZGFzaGJvYXJkLm5peG9udGhvc3QudG9wIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIi8/VGVsZWdyYW0tLS1AcGlyb3ppX0FyR2FQLS0tQHBpcm96aV9BckdhUC0tLUBwaXJvemlfQXJHYVAtLS1AcGlyb3ppX0FyR2FQIiwgImlkIjogImRhYmRiNTdhLWFjMmYtNDBmOS1iMGIzLTIzNTcyMDhlZDg0YiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiNDEwNDIiLCAicHMiOiAiQ29uZmlnVjJSYXlfRnJlZSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9#kurdconfig
 vmess://eyJ2IjoiMiIsInBzIjoiQGZhc3RrYW5maWciLCJhZGQiOiIxNzguODMuMjA5LjY5IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
@@ -83,3 +82,4 @@ vless://aaed8b49-d3a0-4ec7-a000-e63c7dfecd51@grq3.sublinkplas.ir:64361?flow=xtls
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@voucherportal.cleanfoodshop.org:443?path=/media/ws/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=voucherportal.cleanfoodshop.org#@NexGozar | 16
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999?#Channel%20%3A%20%40Daily_Configs
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#YFZ 727 @Outline_Vpn

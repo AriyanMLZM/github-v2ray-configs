@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#MTMVPN-95
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#configraygan-21
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.127.169.139:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#@fastkanfig
 ss://YWVzLTI1Ni1nY206Y0NNSmdKVEEzQkE0ODlZVVlyRnE3WEhYU2lTcFdsTGE@91.206.92.158:18443#T.me/Vpn_Mafia 🇷🇺
@@ -16,7 +15,6 @@ vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?path=/?TELEGRAM--
 vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&encryption=none&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#@V2ray_Alpha💎 2
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@ghand_sheken
 vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?mode=gun&security=reality&encryption=none&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&fp=chrome&type=grpc&sni=it.nvidia.com&sid=8a0cce76#Channel:@v2rayng3
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.127.141.110:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%E2%9C%85%40vmessprotocol
 vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=/BetForward/?@MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI?ed=2048&security=tls&encryption=none&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#@ConfigV2RayNG
 vless://c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd@82.24.145.222:443?security=reality&encryption=none&pbk=7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw&headerType=&fp=chrome&type=tcp&sni=e842det.lv1.hopnode.icu&sid=0b33dbeefa773325#MTMVPN-158
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@gmb.khinikadze.com:443?security=reality&encryption=none&pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gmb.khinikadze.com#@MDvpnSEC 🌱

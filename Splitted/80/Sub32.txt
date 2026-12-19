@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://889d642e-5d0f-44e6-956a-fee3ae5d671c@tun-4.katooniha.my.id:3300?security=reality&encryption=none&pbk=tfO2La00NpMOsJRHaEBnsK14n1q-b3IntO0PDr34B2A&headerType=&fp=chrome&type=tcp&sni=lamssettings-pa.googleapis.com&sid=b3af270d10262f3e#@meliproxyy
 vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/dGVsZWdyYW0tLWIyaHViLWIyaHViLWIyaHViLWIyaHViLWIyaHViLWIyaHViLWIyaHViLWIyaHViLWIyaHViLWIyaHViLS10ZWxlZ3JhbSIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQ29uZmlnVjJSYXlORyAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
 vless://2e2db95b-659e-4b7a-8eaf-eb03c5397545@sub.hamyar-danesh.ir:8080?security=reality&encryption=none&pbk=KoA__PZSZSMRzYfIcxF49P6_h3iOwHrOWUC-rFuBF0M&headerType=&fp=chrome&spx=/5b10d83d6174dc3&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=44#@meliproxyy
 vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=/&security=tls&encryption=none&insecure=0&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#@bored_vpn
@@ -83,3 +82,4 @@ vmess://eyJ2IjoiMiIsInBzIjoiQGZhc3RrYW5maWciLCJhZGQiOiI4Mi4xNTMuNjIuODkiLCJwb3J0
 vless://aefad5ba-0f2f-4ff9-bbb6-33c3c954efce@193.233.199.233:8443?security=reality&encryption=none&pbk=G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=5f72ca3cb6ccd3f7#@NexGozar | 13
 vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?mode=stream-one&path=/kavir&security=tls&alpn=h2&encryption=none&insecure=0&host=dey.lnmarketplace.net&fp=chrome&type=xhttp&allowInsecure=0&sni=dey.lnmarketplace.net#@Tarkshodeh 🇩🇪
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#🇩🇪15 | ⚡Telegram = t.me/ex_proxies
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.213.18:19999#%F0%9F%87%A8%F0%9F%87%ADCH-178.94.213.18-0486

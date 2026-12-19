@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#MTMVPN-10
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.94.213.9:19999#@hex_proxy ⁴
 vless://0d863091-6358-4cf5-9d3a-a47f29997baf@91.107.166.1:443?security=&encryption=mlkem768x25519plus.random.0rtt.swY_aKEuuHUHKO0BHVV2uot-UFbtrXpLWr7g8uZk0xk&headerType=http&type=tcp#@Tarkahodeh 🏴󠁧󠁢󠁷󠁬󠁳󠁿
 vless://bc1ad038-0df5-4bdc-b942-a8415570fbf9@gefast.truetunnel.xyz:443?security=reality&encryption=none&pbk=ZqN10cSeXVbT4yUI6TG-GsZuccFu086eaeUzYD1ewFc&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gefast.truetunnel.xyz&sid=90d0d4c1682fa8c2#MTMVPN-60
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.143.112.79:443?security=reality&encryption=none&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lesson10.schoolpizorbz.xyz&sid=c9899c71959d69e4#Channel:@v2rayng3
@@ -83,3 +81,5 @@ ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjd
 vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@us.onecloudtraining.com:443?encryption=none&type=xhttp&mode=stream-up&path=/media/v1/push/NKdRufUu3q&extra={"xmux":{"cMaxReuseTimes":0,"hKeepAlivePeriod":0,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000","maxConcurrency":0,"maxConnections":2}}&security=tls&fp=chrome&sni=us.onecloudtraining.com&alpn=h2,http/1.1#⚡️ @Nap_v2ray 🇬🇧
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXc043R0pka2FuUEI0bHNNVGlxSVJx@13.79.22.98:33759#🔺@DemonVpn🔻
 vless://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?security=reality&encryption=none&pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de3.global-cdn.org&sid=f7d0420b8ab26060#Channel : @Daily_Configs
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.160:52014?type=tcp&security=reality&path=/&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#filembad-227
+vless://7c179faf-f0cb-4472-b5be-7682a23707b4@43.165.5.27:443?security=reality&encryption=none&pbk=FtcYfXkdV1DuKXGGbG_UbJmyq1Pf1skJ_0g3DIOZARU&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=2f259235#@V2raySaman

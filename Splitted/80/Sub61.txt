@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#YFZ 727 @Outline_Vpn
 vless://17d461d2-2f7f-475c-95f0-668bc4ac4a9e@140.225.209.136:24443?security=reality&encryption=none&pbk=mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.onecloudstream.com&sid=630ef6ed156efe69#@ICV2RAY
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#%F0%9F%87%BA%F0%9F%87%A6UA-185.164.175.81-0272
 vmess://eyJhZGQiOiIxODguMTE0Ljk2LjEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiTVRNVlBOLTMwMjQiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
@@ -83,3 +82,4 @@ vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.254:443?encryption=none&fp
 vless://c24a32f1-b645-47da-98a3-1e7c713229c1@104.18.12.149:8880?path=/api&security=none&encryption=none&host=armenia.chatgpt.com.siasia.ir&type=httpupgrade#Armenia(@proSSH)
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@pass_net 3
 vless://27adf238-8358-482a-b72f-b3139d497cf3@cpu.mehranpccomp.com:2086?mode=stream-one&path=/explore&security=reality&encryption=none&extra={"xPaddingBytes":"1-32","xPaddingObfsMode":true,"xPaddingMethod":"tokenish"}&pbk=DOgTUHJINT8lHb7CMNEm1Nay03Frxd8mF6AXdnYmWg0&host=telelivee.ir&fp=chrome&spx=/appid&type=xhttp&sni=aparat.com&sid=82126dd27aacf015#@configraygan
+vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#خرید اشتراک اختصاصی @MDvpnSECBot

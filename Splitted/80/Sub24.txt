@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://cba8674f-c167-4672-a6c8-97bdb7b52717@am255.amin5646.ir:2082?type=xhttp&encryption=none&path=/telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY?ed=2560&host=am290.amin5646.ir&mode=auto&security=none#Telegram : @BinexTiFy 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.77.117.9:19999#@proxy_online_net
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@gmb.khinikadze.com:443?security=reality&encryption=none&pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gmb.khinikadze.com#@outline_ir
 vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@leviko-de1688.shopingggg.ir:443?path=/&security=none&encryption=none&type=ws#@V2raySaman
@@ -83,3 +82,4 @@ vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9z
 vless://cf627b5b-6f3e-4c6b-b86c-37b3d96b6ec3@fastly.takrofast.ir:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//&security=tls&encryption=none&insecure=0&host=tpruf4ld1647.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@iranping24
 vless://27adf238-8358-482a-b72f-b3139d497cf3@gpu.mehranpccomp.com:8080?mode=stream-one&security=reality&encryption=none&extra={"xPaddingBytes":"1-32","xPaddingObfsMode":true,"xPaddingMethod":"tokenish"}&pbk=KHABFK7MKq5lTLc4fIx8VN0F5qkYtExdP-kpn_g_RV0&host=games.bazitory.com&fp=chrome&type=xhttp&sni=aparat.com&sid=5c2b610c2abc2e94#@V2ray_confiig
 vless://64ce5faf-427b-4dd1-926c-6b7ced6b8c38@146.75.59.186:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#kurdconfig

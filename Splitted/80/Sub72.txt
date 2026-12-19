@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://4d6d8e9b-0738-43c6-994f-ab475a7b3381@www.speedtest.net:443?security=tls&encryption=none&type=ws&host=cxrolvpn.vipserver4.workers.dev&path=/flrSNTQ2nbV5eH6t?ed=2560&sni=cxrolvpn.vipserver4.workers.dev&fp=chrome&alpn=http/1.1#Join Tel: @CxrolVPN (4)
-vless://4c6f143f-21df-3ac5-8ef0-385000000000@cf.877774.xyz:443?path=/sync&security=tls&encryption=none&insecure=0&host=plain.d346dgss.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=plain.d346dgss.workers.dev#MTMVPN-160
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#@FarazV2ray
 vless://6cf6d70c-c444-4f49-894e-9f33429238b6@141.0.187.4:11443?security=reality&encryption=none&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&host=/?&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=141.0.187.4&sid=26ca0f0ba115925d#@outline_ir
 vless://3f3bb5cc-da8b-4551-8b76-ba223f1a5255@18.192.50.101:443?security=none&encryption=none&headerType=none&type=tcp#TEL;Father_vpn
@@ -83,3 +81,5 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=realit
 vless://800d3c1e-695b-44b7-b742-f85f39c873da@ci.cloudof1.ir:2053?security=none&encryption=none&headerType=none&type=tcp#@V2raySaman
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.171:19999#%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.171-0505
 vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js/?Telegram—V2ray_confiig—V2ray_confiig—V2ray_confiig—V2ray_confiig&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#YFZ 742 @Outline_Vpn
+vless://4077de3d-64cb-41cb-bee2-9178210e5fb4@167.233.54.146:2087?security=none&encryption=none&host=play.google.com&headerType=http&type=tcp#🇩🇪139762 | ⚡️Telegram = t.me/SOSkeyNET
+trojan://mitivpn@151.101.56.7:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇧🇿

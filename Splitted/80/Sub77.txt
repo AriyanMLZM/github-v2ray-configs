@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.51.16:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇺🇸US-🚀@VPNine1
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel-@ProxyMtAlpha🚄 2
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#@Nexus_Panell چنل تلگرام
 vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?mode=gun&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=grpc&allowInsecure=0&sni=it.amplik.net#@v2ray313 کانالمون 🚐
@@ -83,3 +82,4 @@ vless://e0454af2-6fe9-4983-a55d-05e1da202602@199.232.78.159:443?path=/&security=
 vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=none&encryption=none&type=xhttp#@NexGozar | 4
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.7.70:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#MTMVPN-110
 vless://5cbc49cc-b18a-414c-8491-5aed339a0223@136.148.86.170:443?security=reality&encryption=none&pbk=nwx6T8kh95ooU72LBbBE70wu5u99ZJ7_aA4tLPkrOFw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl2b.manulconnect.org&sid=4d22dda1f98fd072#@v2ray313 کانالمون 🌆
+vmess://eyJhZGQiOiJvbnl4dnBuLmN2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjZjOTEyZGE4LWRkYjUtNDAzMS05OGE5LTAxYmMxZDFiZGNlNyIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiODAiLCJwcyI6IkBOZXhHb3phciB8IDciLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9

@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-trojan://8r<[9'l6hAO#8ZQi@104.16.7.70:443?path=/tr&security=tls&insecure=1&host=Koma-YT.PAGeS.Dev&type=ws&allowInsecure=1&sni=Koma-YT.PAGeS.Dev#Telegram : @spikevpn   @spikevpn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#@vpnsal
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@pass_net 4
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.18:19999#@proxy_online_net
@@ -58,6 +57,7 @@ vless://aaed8b49-d3a0-4ec7-a000-e63c7dfecd51@grq3.sublinkplas.ir:64361?flow=xtls
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@voucherportal.cleanfoodshop.org:443?path=/media/ws/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=voucherportal.cleanfoodshop.org#@NexGozar | 16
 ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.220:8080#@V2raySamanbot
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999?#Channel%20%3A%20%40Daily_Configs
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.186.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#YFZ%20806%20%40Outline_Vpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#YFZ 727 @Outline_Vpn
 vless://17d461d2-2f7f-475c-95f0-668bc4ac4a9e@140.225.209.136:24443?security=reality&encryption=none&pbk=mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.onecloudstream.com&sid=630ef6ed156efe69#@ICV2RAY

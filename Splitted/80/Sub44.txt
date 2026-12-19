@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://dcd76488-b856-490f-8a0c-29a11dd0d522@87.120.106.147:443?mode=auto&path=/&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=www.samsung.com&fp=chrome&type=xhttp&sni=www.samsung.com#Channel : @Daily_Configs
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.159:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com#@Selinc
 vless://a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b@demsn.welnax.ir:2087?mode=auto&path=/945746c7d0&security=tls&alpn=h2,http/1.1&encryption=none&extra={"xPaddingBytes":"100-1000"}&insecure=0&host=demsn.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsn.welnax.ir#YFZ 729 @Outline_Vpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.108:19999#%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.108-0171
@@ -82,4 +83,3 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.165:4
 vmess://eyJhZGQiOiIxODUuMTU2LjExMC4yMCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIxOTM2YWNlMi00ZGZiLTRiODYtYThlOS0xYjNhZjljZjUyMGEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjY2MCIsInBzIjoiQHYycmF5MzEzINqp2KfZhtin2YTZhdmI2YYg8J+Hs/Cfh7EiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.77:443/?type=tcp&encryption=none&flow=&sni=4d4f0et.ee5.tidalnest.shop&fp=chrome&security=reality&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&packetEncoding=xudp#🇪🇪17@exclavevpn
 vless://df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f@zibanabz.jonsonvip.ir:8080?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&path=/@zibanabz@zibanabz@zibanabz&sni=ssh.webdade.com&fp=chrome&pbk=aiFPeLurQNAOYZhwdXsYwxCxBgw6qg8rt0UvdrdNPTY&sid=ed516450fce897dd#کانفیگ رایگان @zibanabz
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.22.99.7:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#Telegram : @Daily_Configs

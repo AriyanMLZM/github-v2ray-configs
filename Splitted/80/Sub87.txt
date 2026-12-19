@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://cdb5ab76-8610-45d9-b22d-dbb351e2b135@5.161.29.23:443?security=reality&encryption=none&pbk=IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk&host=www.python.org&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.python.org&sid=f79125b987dc2e81#@Nexus_Panell چنل تلگرام
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.68.134.29:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.68.134.29-0218
 vless://9cf40e8b-07e0-4e4d-a1f0-09b37ca5f5f1@vip-76.f-sub.cfd:1517?security=none&encryption=none&host=testspeed-foreign.tci.ir&headerType=http&type=tcp#@KAFING_2
 vless://30a0a178-1511-44fa-8f39-37effabde69e@static.denmexa.ir:2789?security=reality&encryption=none&pbk=Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE&host=www.yahoo.com&headerType=&fp=chrome&spx=/example&type=tcp&sni=tgju.org&sid=6ab3373ea7da156f#@MTMVPN-208
@@ -65,6 +64,7 @@ vmess://eyJhZGQiOiI5My4xNzcuMTE1LjQyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhv
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443?spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#@B2Hub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#🇳🇱@Azaranv2ray
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080#@V2raySaman
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.127.141.110:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#Channel%20%3A%20%40Daily_Configs
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel-@ProxyMtAlpha🍟 8
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&spx=/?TELEGRAM—B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub—TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@ICV2RAY
 vless://b1671405-ffaa-4aed-811b-40855d3be66a@162.19.244.198:8443?encryption=none&type=xhttp&security=tls&path=/&host=usa.fortunate.de5.net&mode=packet-up&extra={"scMaxEachPostBytes":"+1000000","+\"scMaxConcurrentPosts\"":"+100","+\"scMinPostsIntervalMs\"":"+30","+\"xPaddingBytes\"":"+\"100-1000\"","+\"noGRPCHeader\"":"+false"}&sni=usa.fortunate.de5.net&alpn=h2&fp=chrome#@V2rayNPVTConfig

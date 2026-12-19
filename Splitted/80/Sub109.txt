@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://d000923a-9f7d-4d2e-94b6-6792ae236cdc@api-edge-production-96392d10.up.railway.app:443?path=/socket.io&security=tls&alpn=h2&encryption=none&insecure=0&host=api-edge-production-96392d10.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=api-edge-production-96392d10.up.railway.app#@UnboundWave
 vless://d342d11e-d424-4583-b36e-524ab1f0afa4@147.90.26.37:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=cdn8848.776676.xyz#@Tarkshodeh 🇧🇿
 vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@94.141.162.76:4443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&alpn=networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-&fp=chrome&security=reality&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&sid=3f645109a2aeec5c#
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#@NexGozar | 11
@@ -82,4 +83,3 @@ vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality
 vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&encryption=none&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#@ConfigV2RayNG
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.7.16.32:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@meliproxyy
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.165.215:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
-vless://83c8ff7b-7be9-4235-aaff-ea03630af89f@panel.jorvexo.ir:1152?encryption=none&security=reality&sni=in.tradingview.com&fp=chrome&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&sid=ead6bdba606219a2&type=tcp&headerType=none#@V2ray_confiig

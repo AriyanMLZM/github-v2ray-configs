@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://c9dcf142-10a2-4864-8359-71d4a211b512@191.217.253.12:443?security=reality&encryption=none&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=191.217.253.12&sid=db04ce8bdb8900f1#YFZ 674 @Outline_Vpn
-vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=/BetForward&security=tls&encryption=none&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#@FarazV2ray
 vless://0d395568-76c1-4264-aa88-4b9d0bfacc25@176.126.122.168:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=melious.ai#Kansas City via Chicago · IPv4
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#@proxy_online_net
 vless://ecf12398-8689-4c8d-91e2-8f1aeb8bd556@193.23.200.213:45011?mode=gun&security=reality&encryption=none&pbk=Mff-kn6Ea1zxRi0azOyxTkzZ5LLwDDcDP4ug3Iu3RHg&fp=chrome&spx=/5eb6fb3476782fe&type=grpc&serviceName=a5c4fe744853&sni=altbakery.ru&sid=30bbe9305ba64b64#🇸🇪 @cnetvpn
@@ -83,3 +81,5 @@ ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh
 trojan://humanity@104.18.9.83:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0#Telegram:@v2rayng3
 vless://4721f64ffe78862f3920b5b35c8f3d52@69.46.46.71:443?path=/ws/4721f64ffe78862f3920b5b35c8f3d52&security=tls&alpn=http/1.1&encryption=none&host=web-f1f020-4cf484-production.up.railway.app&fp=chrome&type=ws&sni=web-f1f020-4cf484-production.up.railway.app#All Operators @MaSTeRSeRVeR1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.124:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 2ms
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.18:19999#Channel : @Daily_Configs
+vless://07c6f5e3-2898-4971-a9e7-23ce990efd44@KO.XORFUNO.IR:2096?mode=stream-up&path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=irsil5.wannexo.ir#@Capoit

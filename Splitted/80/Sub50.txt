@@ -3,11 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.19.229.21:2095?path=/&security=&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#🇺🇸@FreakConfig
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.7:19999#🇬🇧GB-🚀@VPNine1
-vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#@V2ray_Alpha🧶 3
-vmess://eyJhZGQiOiI5Mi4xMTMuMTk0LjgiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiW+KchV0gW/Cfh7rwn4e4IFVTXSBWTWVzcy10Y3AgfCBzcmM6MHhyYWRpa2FsLWFsbCB8IDc5bXMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==
-vless://f5e7246e-cadf-41d7-b34e-3729e45daa3e@login.arakphone.ir:13323?security=reality&encryption=mlkem768x25519plus.native.0rtt.HA2Limh_x-YBQpCkBZyhz2-FjRnrTTokRpcP46QuxBc&pbk=xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o&headerType=none&fp=chrome&type=tcp&sni=farsroid.ir&sid=f1702e9ba388719d#@Capoit
 vless://14b48651-3738-4926-bc09-4c04e87ff80b@5.175.249.149:443?mode=stream-one&path=/Join-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&insecure=0&host=static.lotussec.com&fp=chrome&type=xhttp&allowInsecure=0&sni=static.lotussec.com#Telegram:@v2rayng3
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#@V2raySaman
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.60.117:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 19ms
@@ -81,5 +76,10 @@ vless://719b9ff5-1b25-47a1-8ff1-8d8109246c7c@swe4.mlbaz.ir:8880?security=none&en
 vmess://eyJhZGQiOiI5NS4xNTUuMTMxLjg3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IkBWMnJheV9BbHBoYfCfko4gNyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vless://T@ELEGRAM-ID-conf0088@img.tworiverssoftware.com:3324?mode=gun&security=&encryption=mlkem768x25519plus.native.0rtt.0BcVV-q_vlYX5aToavoSYuhagjrUC9ag-mQm6vFZuy4&type=grpc&serviceName=clvrone.com#Telegram 👉🏼 @planB_net  • 09
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.187:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#🇩🇪DE-🚀@VPNine1
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.217:8080#%40Artemisvpn1
 vless://AlfredConfig@164.38.155.135:443?path=/?ed=2048&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=alfi.yas-nowin.ir&fp=chrome&type=ws&allowInsecure=0&sni=alfi.yas-nowin.ir#Alfred_Config
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.115:52014?security=reality&type=raw&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🔵@chillguy_vpn
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@91.92.155.128:443?security=reality&encryption=none&pbk=yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit69.eclipsecore.is&sid=dbbdce4571ac9856#MTMVPN-2025
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#@fastkanfig
+vmess://eyJ2IjogIjIiLCAicHMiOiBb8J+HqfCfh6pddC5tZS9Db25maWdzSHViIiwgImFkZCI6ICIxODYuMTkwLjIxNS4xMjUiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@38.91.106.182:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp
+vless://e73df646-1f62-41bf-8c50-653497d603d0@sc-thenetherlands2.09vpn.com:80?path=/vless/&security=none&encryption=none&type=ws#@V2ray_confiig

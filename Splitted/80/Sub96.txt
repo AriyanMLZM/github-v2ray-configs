@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@5.188.72.87:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=nepaly597.lkfnvflknsdn.com&pbk=0Z3I5CPO_-r4A7wQw9RT7lPwUzs-QroFCEYJbVUv2EA&sid=9ac2917279ee6eb8&fp=chrome#@VPsave
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.135.82.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🔺61@oneclickvpnkeys
 vless://b710a6da-bcbe-474a-bdc7-9162ba483c4d@5.75.201.230:56539?security=&encryption=mlkem768x25519plus.random.0rtt.swY_aKEuuHUHKO0BHVV2uot-UFbtrXpLWr7g8uZk0xk&headerType=http&type=tcp#@configprxy : چنل
 vmess://eyJhZGQiOiIyMTYuMTIyLjE4Ni42IiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IjA0NDcgfCDwn4e68J+HuCBVbml0ZWQgU3RhdGVzIHwgWzUxM21zMC4wbWJwc10gfCDwn4+0IEJsYWNrIHwgVEc6IEBGbGFyZUZlZWR0ZyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ#@VPsave
 vless://af02bcda-806b-4bdb-d0bd-83af1301dbed@mci-iTV2RAY.ddns.net:2087?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=tm.iTV2RAY.fun#@iTV2RAY+/+MCI
@@ -83,3 +81,5 @@ vmess://eyJhZGQiOiIxNzguOTUuMjI0LjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9z
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#@hopev2ray🤍
 vmess://eyJhZGQiOiI0NS40My4xOTIuNjAiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEMyMUY0NyIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoi4pqhMTIgfCDimqFUZWxlZ3JhbSA9IHQubWUvZXhfcHJveGllcyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9
 vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&encryption=none&pbk=RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.cloudconsole.ru&sid=d16188300cd57a53#@NexGozar | 12
+vmess://eyJhZGQiOiIzOC42NC4xMzguMTkwIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiW+KchV0gW/Cfh7rwn4e4IFVTXSBWTWVzcy10Y3AgfCBzcmM6MHhyYWRpa2FsLWFsbCB8IDY5bXMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+trojan://UX82473651@87.121.33.113:443/?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#🇭🇲15@exclavevpn

@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?security=reality&encryption=none&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&host=/?TELEGRAM---ICV2RAY---ICV2RAY---ICV2RAY---ICV2RAY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🦇
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.140.9:19999#@ICV2RAY
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@104.21.18.141:443?path=/vl/uS3nCneDSYbdF04CAp?ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=f2AU50vwMiGE9OFTDa.NEtiZO14.WORkERs.DEv#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080#@appsooner کانال تلگرام 🕊️
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.216.242.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@hex_proxy ⁶
@@ -83,3 +81,5 @@ ss://2022-blake3-chacha20-poly1305:+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=@
 vless://6bd94ee9-3c63-43d2-8f19-31570cfbef25@narcod-ping.numallaf.shop:58978?type=tcp&path=/&host=zula.ir&headerType=http&security=none#-ray4fw14
 vless://24eece57-44c1-45ef-9b74-f4260982d8c1@www.2freenet.ddns.info:443?mode=auto&path=/&security=reality&encryption=none&pbk=eRMo4lY1fy9WbBCnAi7DUSIexoMwuWHtHMJ46maYQB0&host=www.aparat.com&fp=chrome&spx=/download&type=xhttp&sni=www.aparat.com&sid=284f933fef3a62b6#@Net2ray
 vmess://eyJhZGQiOiJnZWZvcmNlLXJ0eC5zaW1wcm9vbmxpbmUuYml6LnRyIiwiYWlkIjoiMCIsImFscG4iOiJoMixodHRwLzEuMSIsImZwIjoiIiwiaG9zdCI6InNjaG9sYXIuZ29vZ2xlLmNvbSIsImlkIjoiMzYyMmZhMzQtMjQ2OC00MzM1LWJlNjYtNWJlZmMyMGRkZWUwIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoieGh0dHAiLCJwYXRoIjoiLz9lZFx1MDAzZDI1NjAiLCJwY3MiOiIiLCJwb3J0IjoiMjg1IiwicHMiOiJDaGFubmVsIDogQERhaWx5X0NvbmZpZ3MgIiwic2N5IjoiYXV0byIsInNuaSI6ImFzdXMtcm9nc3RyaXguc2ltcHJvb25saW5lLmJpei50ciIsInRscyI6InRscyIsInR5cGUiOiJhdXRvIiwidiI6IjIiLCJ2Y24iOiIifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.225:19999#🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪
+vless://a8d41546-37ba-4be7-b466-a6b4075650ca@hyz.napsternetx.ir:1017?mode=stream-up&path=/assets&security=&encryption=mlkem768x25519plus.native.0rtt.8GwGC7WG74F4K3o8FQBE7jMw1WpHWF4jN_GQTKpmex8&extra={"sessionIDKey":"100-1000"}&host=skyroom.online&type=xhttp#•🇳🇱🚀 هلند پرسرعت نیم بها•

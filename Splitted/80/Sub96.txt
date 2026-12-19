@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=api-v2.adhara.gripe&type=tcp#@V2ray_confiig
-vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@150.40.126.24:443?mode=gun&security=reality&encryption=none&pbk=X8mPYnsoTd8QCnvFZKSy7VvpSn_nrt_NWJkCUJhFCyE&fp=chrome&type=grpc&serviceName=gw.v1.ObjectService&sni=rs5.univesalsrv.com&sid=4872856d5489c37d#@leviconfigs🪐-2
 vless://43add026-128a-47d3-a403-b3875b4638db@177.3.213.177:8446?mode=auto&path=/somonxh&security=reality&encryption=none&pbk=1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q&host=177.3.213.177&type=xhttp&sni=yastatic.net&sid=bcefc042d39188e0#YFZ 696 @Outline_Vpn
 vless://6ba8077f-0e37-44d8-b6e0-c3b1871fe439@5.202.4.8:5066?security=reality&encryption=none&pbk=LTA0C-rWwGeaNv3oHvYti-zGGhVu4mo_8xyoEM34n3s&headerType=none&fp=chrome&spx=/26a7a1f1620a112&type=tcp&sni=api.receptivity.io&sid=c849e1d5d92374#🇹🇷  TUNNEL Free for @config7x
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@pass_net 1
@@ -83,3 +81,5 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://c297349a-02e0-435e-99e9-d6364cba6afd@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#@V2raySaman
 vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.101:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&security=reality&sid=eb3f70d5c2adb308&sni=anytype.io&type=tcp#🇩🇪246400 | ⚡️Telegram = t.me/SOSkeyNET
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.118.45:2083?security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=site.check-looks.space#@v2ray313 کانالمون 🍓
+vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.51.12.98:443?encryption=none&security=tls&sni=vps3.nemnogogo.com&fp=chrome&type=grpc&mode=gun&authority=&serviceName=mobile.api.Event#🇩🇪All² | @BigSmoke_Config
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MXlsb1FDOEQ5dzFXYWU3Rkh0STY1@azure-sto.edgeservers.org:48172/?POST%20#Ainita%20Server%20azure-sto.edgeservers.org

@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.160:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
-vless://2e2db95b-659e-4b7a-8eaf-eb03c5397545@sub.hamyar-danesh.ir:8080?security=reality&encryption=none&pbk=KoA__PZSZSMRzYfIcxF49P6_h3iOwHrOWUC-rFuBF0M&headerType=&fp=chrome&spx=/5b10d83d6174dc3&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=44#@meliproxyy
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.22.99.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Telegram 👉🏼 @planB_net  • 03
 vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=/&security=tls&encryption=none&insecure=0&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#@bored_vpn
 vless://bb58f698-5ae3-4ae7-97f8-c9712221a387@153.52.255.103:443?path=/api&security=tls&alpn=h2&encryption=none&insecure=0&host=aizen-app-w1-production.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=aizen-app-w1-production.up.railway.app#@UnboundWave🇳🇱
@@ -83,3 +81,5 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.212
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpSUzN0dmd5dUlnMUxxenEyRDdZYnZwc0JQN2FIQlZ4Zw@185.156.110.20:1080#@v2ray313 کانالمون 🇪🇺
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=mrv2ray7&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@V2raySamanbot
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.140.209:19999#@hex_proxy ³
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@163.8.44.9:19999#%F0%9F%87%AF%F0%9F%87%B5JP-163.8.44.9-0240
+vless://cf2f7b94-f5a8-4782-8ad7-e70097e12d1c@ssl.hostirann.xyz:443?security=&encryption=none&host=varzesh3.com&headerType=http&type=tcp#@ASinTech   ⚠️ * آموزش اتصال به کانفیگ

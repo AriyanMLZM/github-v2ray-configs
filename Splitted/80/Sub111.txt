@@ -3,10 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.197:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@hopev2ray🤍
-vless://b4d0f7dc-0820-41b9-bb72-c6877b9d20cf@mojigr.fusetea.ir:1102?mode=packet-up&path=/&security=reality&encryption=none&pbk=r753xovnUQvFw0toamiB3UsmgR33o8SXswOK_HrKrmU&host=www.aparat.com&type=xhttp&sni=www.aparat.com&sid=886cff912766c2d1#@Shh_Proxy-New⁴
-vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@153.52.85.142:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&security=reality&sid=fbcbe39a1765a63d&sni=www.oxaeprivett.ru&type=tcp#@V2ray_confiig
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#برای اتصال دائمی جوین شو🪀 TelegramID ⌲Express_freevpn 🪩
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@147.90.31.18:19999#@vpnsal
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.138.33:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#kurdconfig
 vless://41b1216b-01ba-4da7-83b1-4c7b69c4b213@sawyers-debrief.sports-streams.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com#All Operators @MaSTeRSeRVeR1
@@ -83,3 +79,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vmess://eyJhZGQiOiIxMjkuMTQ2Ljc3LjI0OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmODM2YzczNi04N2ZjLTRmZGUtYWFiYy0wMDg1N2VjZGZmM2UiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwY3MiOiIiLCJwb3J0IjoiMzk0OTUiLCJwcyI6IkNvbmZpZ1YyUmF5TkcgIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#@V2raySaman
 vless://b0be9e0e-6222-4fc1-9f45-bd8ab7b5d8ce@nx.shadowcrow.ir:2093?security=reality&encryption=mlkem768x25519plus.native.0rtt.7fHjOZK828oIhL1LsX53GPGiDVV6aWkDsyBFLil6QhA&pbk=MReUy6En4SVITy59vCH7hi5YpnEptMVSCZrheBzeyCY&host=nx.shadowcrow.ir&headerType=&fp=chrome&type=tcp&sni=speed.cloudflare.com&sid=cfc194e774eea858#MTMVPN-20
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.106.54:443#@AZARBAYJB1🧐 2
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@108.162.198.178:80?eh=Sec-WebSocket-Protocol&encryption=none&host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
+vless://ae9bcc43-5fd8-4891-b06e-1c93e2747ed9@45.74.178.41:719?security=none&type=ws&host=play.google.com&path=/api/v2/xtrnwqjbkr?ed=2560&encryption=none#@v2rayng3
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@107.149.35.18:19999#@OutlineReleasedKey

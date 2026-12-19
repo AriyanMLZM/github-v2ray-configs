@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.197:19999#@VPsave
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:2999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.27-0288
-vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@rs3.univesalsrv.com:443?mode=gun&security=reality&encryption=none&pbk=gHDoSWGWMVZKWNKONWHw-Cpl0-bdI6GaKusgJIQ-vWQ&fp=chrome&type=grpc&serviceName=edge.v2.FeedService&sid=35d05b666e2c6cdf#@Tarkshodeh 🇺🇲
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#@ConfigV2RayNG
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQV2ZOdW5LRkxhb19ZdXZKTURJT0J6dl9qU0hKZTI1RQ@51.89.224.94:55407#Telegram 👉🏼 @planB_net  • 07
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#@vmesskhodam
@@ -83,3 +80,6 @@ vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhv
 vless://b0be9e0e-6222-4fc1-9f45-bd8ab7b5d8ce@176.117.107.240:55749?security=reality&encryption=mlkem768x25519plus.native.0rtt.-m2bSMnZ9RxrJyijP5NaghYWn2nzZEzrNzKd46ZAiVM&pbk=jGTw2A3OVtL8vxvB5knXRvB7WYyedft4K9I2wRNlHXs&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=f3c0030178c382ac#@Shh_Proxy-New⁹
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#@V2raySamanbot
 vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#@NexGozar | 3
+vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@wallweb-c24d-3e0d-2uwfg2.cranl.net:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net#@WallWeb CranL 🇩🇪
+vless://120a7a9c-b31e-47a9-ad47-09d17fe8010f@176.117.107.77:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.C3MILrSjQjzOxqoQjaBhXXpdxjORDqdMrL8r-tbfG2M&host=tgju.org&headerType=http&type=tcp# Channel : @Daily_Configs
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#@v2raybaaz

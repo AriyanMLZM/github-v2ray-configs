@@ -3,6 +3,9 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@48.102.167.68:443?security=reality&encryption=none&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=b79e34c67850ba15#برای اتصال دائمی جوین شو🪀 TelegramID ⌲Express_freevpn 🪩
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@188.114.97.4:443?path=/GOrbEh#TELEGRAM-leviconfigs_leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=rubifen.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#@leviconfigs🪐-7
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.215:19999#@vpnsal
 vless://27adf238-8358-482a-b72f-b3139d497cf3@gpu.mehranpccomp.com:2086?encryption=none&security=reality&type=xhttp&headerType=none&path=/explore&host=telelivee.ir&mode=stream-one&extra={"xPaddingBytes":"1-32","xPaddingObfsMode":true,"xPaddingMethod":"tokenish"}&sni=aparat.com&fp=chrome&pbk=DOgTUHJINT8lHb7CMNEm1Nay03Frxd8mF6AXdnYmWg0&sid=e97c0266eb9c8b20&spx=/appid#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🎲
 vless://73a27a6d-a111-4576-a6b3-e8594aeac2f2@backend.xwhiteness.site:443?security=reality&encryption=none&pbk=gifIrcPX_n54pgouOfegoOXfTtQTE3DUHjjrVqF0qGY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=backend.xwhiteness.site#TEL;Father_vpn
 vless://1e938e70-de83-4ab3-94dd-7413e5341366@151.241.173.112:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk&security=reality&sid=8a8fb1485bee7c6b&sni=www.apple.com&type=tcp#@fastkanfig
@@ -80,6 +83,3 @@ vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMjQ2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhv
 vless://9be4a83d-3717-418d-a845-e49147cf7d63@151.241.173.79:443?security=reality&encryption=none&pbk=2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=c0129ed0f372d951#@fastkanfig
 vless://0ee37a27-ce91-03e9-8861-03a55aad1b40@rub.strauspro.com:443?security=reality&encryption=none&pbk=gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mail.google.com&sid=df52bcc58115a930#MTMVPN-1004
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEWlJ5NFEzUUgwalVHZktGbDJqRENa@138.197.89.234:28960#@AZARBAYJB1
-vmess://eyJhZGQiOiI5NC4xMzEuOS4xNTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImhvc3QiOiJyYjI0LmlyIiwiaWQiOiIwMGFiZmMyOC1kN2QyLTQ3ODctZjJhMy1kYTFjMmYzOGQ3YjgiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIzODg1NCIsInBzIjoi8J+UukBEZW1vblZwbvCflLsiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Imh0dHAiLCJ2IjoiMiJ9
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.140.209:19999#%F0%9F%87%A9%F0%9F%87%AADE-158.173.140.209-0151
-vless://a6ec1f2a-7c88-4723-88b1-0e452e883887@aizen-app-production.up.railway.app:443?encryption=none&security=tls&sni=aizen-app-production.up.railway.app&fp=chrome&alpn=http/1.1&type=ws&host=aizen-app-production.up.railway.app&path=/stream/111d159c-2819-47d0-945e-4df366c7af0d?ed=2560#@V2ray_confiig

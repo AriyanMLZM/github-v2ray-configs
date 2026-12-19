@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@217.217.212.27:19999#@ICV2RAY
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.160.74:22224?encryption=none&security=none&type=tcp#@VPsave
 vless://781d1198-acd2-4aa9-a823-6452b469a330@40.80.94.58:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-f078.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-f078.shipzo.tech#@WallWeb Shipzo 🇮🇳-IP
 vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@109.224.231.4:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net#@WallWeb CranL 🇩🇪-IP
 vmess://eyJhZGQiOiI2NC4yMDQuMTQ3LjYiLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTEzNzEiLCJwcyI6IvCfh6nwn4eqMTQgfCDimqFUZWxlZ3JhbSA9IHQubWUvZXhfcHJveGllcyIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==

@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://cf627b5b-6f3e-4c6b-b86c-37b3d96b6ec3@vh-pan-2.kingmna.com:30002?mode=stream-up&path=/fd8c2542&security=reality&encryption=none&pbk=7JUypu-1faJhIpsfw1T9v5oGUbS5CYffKL-TSwGEL3M&host=vh-pan-2.kingmna.com&fp=chrome&spx=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/&type=xhttp&sni=aws.amazon.com&sid=5762ec2ea896818d#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🌙
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@217.217.212.27:19999#@ICV2RAY
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.160.74:22224?encryption=none&security=none&type=tcp#@VPsave
 vless://781d1198-acd2-4aa9-a823-6452b469a330@40.80.94.58:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-f078.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-f078.shipzo.tech#@WallWeb Shipzo 🇮🇳-IP

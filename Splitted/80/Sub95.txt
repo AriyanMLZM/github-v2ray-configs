@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#[✅] [🇺🇸 US] SS | src:0xradikal-all | 8ms
 vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=httpupgrade&allowInsecure=0&sni=germanyhetz.onlineblog.ir#@NexGozar | 6
 vless://27adf238-8358-482a-b72f-b3139d497cf3@gpu.mehranpccomp.com:8080?mode=stream-one&security=reality&encryption=none&extra={"xPaddingBytes":"1-32","xPaddingObfsMode":true,"xPaddingMethod":"tokenish"}&pbk=KHABFK7MKq5lTLc4fIx8VN0F5qkYtExdP-kpn_g_RV0&host=games.bazitory.com&fp=chrome&type=xhttp&sni=aparat.com&sid=5c2b610c2abc2e94#@meliproxyy
 trojan://humanity@srv1.khatibirepair.ir:443?path=/assignment&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=www.calmlunch.com#TEL;Father_vpn
@@ -82,4 +83,3 @@ vless://AlfredConfig@199.232.237.245:443?mode=auto&path=/&security=tls&alpn=h2&e
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#@appsooner کانال تلگرام 🕊️
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.85.245.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#MTMVPN-192
 vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=api-v2.adhara.gripe&type=tcp#@V2ray_confiig
-vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@150.40.126.24:443?mode=gun&security=reality&encryption=none&pbk=X8mPYnsoTd8QCnvFZKSy7VvpSn_nrt_NWJkCUJhFCyE&fp=chrome&type=grpc&serviceName=gw.v1.ObjectService&sni=rs5.univesalsrv.com&sid=4872856d5489c37d#@leviconfigs🪐-2

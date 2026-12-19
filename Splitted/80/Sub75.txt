@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#🇦🇷AR-🚀@VPNine1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@81.22.36.18:19999?udp=1#🇮🇹246374 | ⚡️Telegram = t.me/SOSkeyNET
 vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.183.11:443?security=reality&encryption=none&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=smart-api02.burevestnik.io#@appsooner کانال تلگرام 🕊️
 vless://27adf238-8358-482a-b72f-b3139d497cf3@cpu.mehranpccomp.com:2086?encryption=none&security=reality&type=xhttp&headerType=none&path=/explore&host=telelivee.ir&mode=stream-one&extra={"xPaddingBytes":"1-32","xPaddingObfsMode":true,"xPaddingMethod":"tokenish"}&sni=aparat.com&fp=chrome&pbk=DOgTUHJINT8lHb7CMNEm1Nay03Frxd8mF6AXdnYmWg0&sid=82126dd27aacf015&spx=/appid#@filembad
@@ -59,7 +58,6 @@ vless://285c39ff-a58f-4bd3-b7c7-c1da44396081@172.67.143.104:443?path=/vless&secu
 vless://ddc0bc7e-04c6-4ff9-9adb-c68c71606e8f@95.217.24.119:2087?security=reality&encryption=none&pbk=_FKzdndiMfCSU5YLVXSBqzk2lIG0W2-DauFpos684Uc&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=62.238.103.54&sid=e9fae729e40ae07e#@NETMelliAnti
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#@appsooner کانال تلگرام 🕊️
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&fp=chrome&host=ru-nltw1.wemakecode.ru&mode=auto&path=/api/v2/nl-xhttp/&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#@VPsave
-vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?security=reality&encryption=none&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&sid=b725584749527b07#Tel%40V2rayng_Fast%20%F0%9F%AB%80
 vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IklSQU5fVjJQSU5HQCIsInNjeSI6Im5vbmUiLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 vless://406d8436-0eb9-4eb2-84fb-960e076ffba6@45.130.125.160:443?mode=stream-one&path=/de&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=de.lezzatzone.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=de.lezzatzone.ir#@ai_duet تنهانت
 vless://c31cbb83-4d28-4725-bcc6-b65812bdf3f2@mych.lostgaming.ir:2626?mode=auto&path=/Deliveryxut//?TELEGRAM-TEHRANARGO/&security=reality&encryption=mlkem768x25519plus.native.0rtt.lXgnMVFwg4gX2HKZIPtjlSNS_QzQjs_uklSPbTzImgo&pbk=3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU&host=channel.varna-rp.ir&fp=chrome&type=xhttp&sni=Aparat.com&sid=d730b1113d638b44#canfingV2rayNG@کانال تلگرام
@@ -83,3 +81,5 @@ vless://9f9f3f6a-05a1-415b-8b08-23d9abea7a78@arzoonitunel10.ultimatemann.ir:8888
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5dHFoTWRJclRrZ1E0NlB2aHlBdE1I@92.112.126.90:443#%3E%3E%40configV2rayNG%3A%3ANL
 vless://d4c7937b83242588878da7ab7eb1e9a8@69.46.46.71:443?path=/ws/d4c7937b83242588878da7ab7eb1e9a8&security=tls&alpn=http/1.1&encryption=none&host=core-166442-d9f37e-production.up.railway.app&fp=chrome&type=ws&sni=core-166442-d9f37e-production.up.railway.app#@ehsawn8
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱
+vless://eb49d7c0-b97f-470a-86eb-323587467980@fi12.h1cloud.net:25346?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cdn-fi.floweb.club&fp=chrome&pbk=9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w&sid=f4b172a5760c2a5a&type=tcp&headerType=none#@V2ray_confiig
+vless://9894cc2c-95d4-4ce3-bceb-25a707f7ef82@gr.typevpn.top:2080?security=none&encryption=none&host=fifa.com&headerType=http&type=tcp#@TYPE+VPN-FREE+50G

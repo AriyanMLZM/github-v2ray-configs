@@ -20,7 +20,6 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#ᴛᴇʟᴇɢʀᴀᴍ ɪ
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@V2ray_confiig
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.116.34.16:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=/&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#⚡11 | ⚡Telegram = t.me/ex_proxies
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#@FarazV2ray
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080?type=tcp#
 vless://9d37e20f-5e2c-43ea-ad87-113f01a69af9@iran5.iraniannimdown.ir:3207?mode=auto&security=reality&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&pbk=8V62XfzNYJwXlqohC2kJ7LKOj-anP94cIFSroSA_SiU&fp=chrome&type=xhttp&sni=aparat.com&sid=574c3f184f6035a3#@Shh_Proxy-New⁷
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.179:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.179-0175
 vmess://eyJhZGQiOiAiNjcuMjIwLjk1LjMiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiAiQ29uZmlnVjJSYXlfRnJlZSIsICJzY3kiOiAibm9uZSIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9#kurdconfig
@@ -83,3 +82,4 @@ vless://e27bbe75-a1c1-47d6-a83a-9667a7ee5d7b@api.code-academy.ir:443?encryption=
 vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=52c46bf7fdd3b5be#@v2ray313 کانالمون 🥪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.76:19999#@meliproxyy
 vless://9d328839-6d44-44bb-af3e-075f7f0002d6@cdn.devmixa.ir:443?security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&host=english.havray2025.ir&fp=chrome&type=ws&allowInsecure=0&sni=english.havray2025.ir#🇬🇧139804 | ⚡️Telegram = t.me/SOSkeyNET
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.117.43:2083?path=/?TELEGRAM--MTMVPN--mtmvpn--MTMVPN--mtmvpn?ed=2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#MTMVPN-12

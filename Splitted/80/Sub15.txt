@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@45.198.0.190:8446?security=reality&encryption=none&pbk=w4olXG-0Yac614n5CMtBO34TDu3jov6FYNKxYqhaSV8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=a1b2c3d4e5f646#@NexGozar | 11
 vless://c1a633cd-c888-41af-9d0d-bec19d040fbc@sv8.nonpath.ir:42538?security=none&encryption=mlkem768x25519plus.native.0rtt.AVXFMcglKPJZWipMVvK2BeYTTGe4QD6Z1Srm7d7Q5Bk&host=tradingview.com&headerType=http&type=tcp&flow=xtls-rprx-vision#@vmesskhodam
 vless://fa95793c-2bf4-4286-953c-ada3f7623edb@p11real1.greewebservices.ir:1020?security=reality&encryption=none&pbk=xwbp4EcOtus1W5Au4XCJJbCl9jCb4DwGgYQYEwUDqTY&headerType=&fp=chrome&type=tcp&sni=play.googleapis.com&sid=354e34396eaa89ab#MTMVPN-81
 vless://c46844ba-1ee9-4592-8a40-dd220390f597@2.27.26.148:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=aq-1.global-cdn.org&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&fp=chrome&type=tcp#@V2ray_confiig
@@ -83,3 +82,4 @@ vless://4c910f7d-a04a-434d-9f33-974dd21446a8@us-1.veraspeed.ir:443?security=real
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.210:8080#@proxy_online_net
 vless://88bd71c3-78ec-41a4-b250-f8b8e6fe7071@144.31.172.12:24443?security=reality&encryption=none&pbk=mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.onecloudstream.com&sid=630ef6ed156efe69#@V2ray_confiig
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080#@FarazV2ray
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@64.204.147.195:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🔺68@oneclickvpnkeys

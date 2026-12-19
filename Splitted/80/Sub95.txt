@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://7121d0be-40f5-4eda-b3d1-1556e71ea4fa@188.114.97.6:8080?security=none&type=ws&host=shrill-recipe-0c1d.404-a1d.workers.dev&path=/pyip=ProxyIP.JP.CMLiussss.net&fm={#%3E%3E%40ShadowsocksM%3A%3AUS
 vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&fp=&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&security=reality&serviceName=sync.v1.RelayService&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&type=grpc#@VPsave
 vmess://eyJ2IjoiMiIsInBzIjoi4bSb4bSHyp/htIfJosqA4bSA4bSNIMmq4bSFID0gQOqcsHh4ybThtIfhtJvwn6uQIiwiYWRkIjoiODIuMTUyLjE5Mi4xMDgiLCJwb3J0IjoxMTM3MSwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6InhtZmhscHkuY29tIn0=
 vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@162.159.43.187:2086?&sni=8nj2r.2k8t.f88.hh.vavava.kdns.fr&type=ws&headerType=none&host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560security%3Dtls#%3E%3E%40v2nodes%3A%3AUS
@@ -83,3 +82,4 @@ vless://48cb335c-2210-4f81-bde9-e9c8d454ed7b@pl154.slovovpn.com:26417?security=r
 vless://1faf34a0-4182-73c4-9db7-545d5ed49723@leviko-de8619.shopingggg.ir:443?security=reality&encryption=none&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=usw.org&sid=3c49&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#🔵@chillguy_vpn
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@81.22.36.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#@VPsave
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.34:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[✅] [🇺🇸 US] VLESS-Reality | src:0xradikal-all | 22ms
+vless://50414e45-4c5f-5a45-5553-aa9bb4394120@104.24.54.184:443?path=/stream/PANEL_ZEUS/aa9bb4394120/loc-0&security=tls&encryption=none&insecure=0&host=mzzrgwe1ubqs.7nzwmge3u5cs.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=mzzrgwe1ubqs.7nzwmge3u5cs.workers.dev#@VPsave

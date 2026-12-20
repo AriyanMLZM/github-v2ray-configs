@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://f83fd704-d014-458b-8b52-0fd015309add@tpaa.sublinkplas.ir:12190?security=reality&encryption=none&pbk=33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM&headerType=none&fp=chrome&type=tcp&sni=delivery.mp.microsoft.com&sid=aa74a7a98e86f2ed#🔰 @prrofile_purple (تلگرام)
-vless://11afcead-4a5f-46ce-8ceb-4456c707dedd@b.xag.digital:57635?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=b.xag.digital#YFZ 707 @Outline_Vpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.76:19999#@ICV2RAY
 vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6Ik1UTVZQTi0yNDUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#🇺🇸248141 | ⚡️Telegram = t.me/SOSkeyNET
@@ -503,3 +501,5 @@ trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=realit
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@169.40.37.218:25330?security=reality&encryption=none&pbk=-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=35752dr.es1.hopnode.icu&sid=d5ecb7f638c7d229#@outline_ir
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@63.35.162.253:443#@meliproxyy
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.191.111.49:19999#%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.49-2474
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.169:52014?type=tcp&security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#@filembad

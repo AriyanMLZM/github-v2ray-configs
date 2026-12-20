@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://a5165282-0b90-4aa1-923b-a4adfc506770@176.117.107.205:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.gE-raXfQDJgLJOpZ0Fmp6M6NIgCU0EEId55HIkh4kig&host=tgju.org&headerType=http&type=tcp#⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 vless://920b3cd9-4f82-4669-bbd2-d4a28b9052c6@132.243.242.115:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#🔰 @prrofile_purple (تلگرام)
 vless://b594127e-a544-44dc-8e2e-bd1f370792f6@irvn1.pingyab.ir:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=irvn1.pingyab.ir#@proxy_online_net
 vless://508def4e-c863-4a40-b0a5-64ee001b8b3b@welovefoxy.ir:27418?security=reality&encryption=none&pbk=NK6XDLgB4fTDPA0MrAbMO1lI-abil9GMoVwonnzW5U8&headerType=none&fp=chrome&spx=/289089858e89456&type=tcp&sni=www.sony.pt&sid=530aff9727f2#YFZ 705 @Outline_Vpn
@@ -82,4 +83,3 @@ vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?path=/&security=tl
 vless://8820f3c5-7ffa-4d84-8e54-07ccfc6d6c6f@www.d.mobilesari.ir:443?security=reality&encryption=none&pbk=6yOrgIsMRfTe-Gr9TYgyan-0mnKTNfk6fDBxVOiT4HM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=amp-api-edge.apps.apple.com&sid=5002b5329814b487#@confiig_hub
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@V2ray_Alpha📿 8
 vless://c61ec320-29f1-4e00-9272-8b676e6957b4@89.169.39.55:443?security=reality&encryption=none&pbk=Lbug_wz0y9xgKeDK44D9kuUap0fXzNKyv_nMJxnZRzU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=max.ru&sid=28a059440d3d5ba1#❤️‍🔥 کانال تلگرام HiByeVPNN@
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@leviko-de8026.shopingggg.ir:443?security=reality&encryption=none&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=anytype.io&sid=eb3f70d5c2adb308#@ConfigV2RayNG

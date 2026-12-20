@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://ce7917cd-ec91-4839-9fc2-544d51d747ea@cache.loyalsmile.net:2083?path=/cache&security=tls&encryption=none&insecure=0&host=cache.loyalsmile.net&fp=chrome&type=ws&allowInsecure=0&sni=cache.loyalsmile.net#@mehrosaboran
 vless://55f7d143-a594-4a91-b030-f227039f85ef@79.127.196.11:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=cdg-1.fromblancwithlove.com#TEL;Father_vpn
 vless://7c750020-80db-4600-b860-3c849fc33b30@vip.sanich.loc.cc:2053?security=reality&encryption=none&pbk=Ey-bT3xrzx6MTZcjZK1S0MJhf0byZf_IBtqhdCpBrjE&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=f009f411e02f659b#@V2ray_confiig
 vless://69a9c571-1539-4fe4-8227-2d98314b7ff5@beta.altheora.ir:42188?security=reality&encryption=mlkem768x25519plus.native.0rtt.tYoZ5dtMVbfYxR8Tr7vgqmQb5Q340ZcDY5MWL6389Rk&pbk=wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=913ba29b511713ad#TEHRANARGO@کانال تلگرام
@@ -83,3 +82,4 @@ vmess://eyJhZGQiOiI4Mi4xNTMuNjIuNjkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9z
 trojan://humanity@www.multiplydose.com:443?path=/assignment&security=tls&fp=chrome&type=ws&sni=www.multiplydose.com#@CUSTOMVPNSERVER
 trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=ml8foff8rqo3.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#@mehrosaboran
 vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMTY5LjE5Ny4xNDIuMjIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkNoYW5uZWwgaWQ6IENvbmZpZ1YyUmF5Tkcg8J+HuvCfh7giLCJzY3kiOiJhdXRvIiwic25pIjoiMTY5LjE5Ny4xNDIuMjIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.201.129:19999#%F0%9F%87%AC%F0%9F%87%A7%20London%2C%20ENG%2C%20United%20Kingdom

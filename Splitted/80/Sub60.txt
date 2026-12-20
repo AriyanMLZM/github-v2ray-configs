@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@147.90.31.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@FarazV2ray
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#@VPsave
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080#@V2rayNPVTConfig
 vmess://eyJhZGQiOiIxNDkuNy4xNi4yNDAiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4yyQ29uZmlnVjJSYXlORyAiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==
@@ -82,4 +83,3 @@ ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.220:8080#@v
 vless://43948542-5c01-4fc3-bf42-e339e9ca3fbe@2.27.27.33:443?mode=auto&path=/??ed=2048&security=reality&encryption=none&pbk=B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E&host=pimg.mycdn.me&type=xhttp&sni=pimg.mycdn.me#@monix_shop8 🛡️
 vless://88a1d8c8-b9b3-47b4-a4b8-06a62078c26e@login.arakphone.ir:65409?security=reality&encryption=mlkem768x25519plus.native.0rtt.rL491cNfPl6V45qKtVGGcwb8Ps91aerqOkp1P9gisCs&pbk=DTa5gT2IhPihuppmXCeEOjwJ9-rukvpZvL5ocj7b0Wg&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=a2e817bdf40a1ac7#@V2ray_confiig
 vless://273e9057-8167-4d17-8de3-d44c82037cda@188.114.98.0:2083?path=/&security=tls&encryption=none&insecure=0&host=old-sky-2b90.seyowkclient.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=old-sky-2b90.seyowkclient.workers.dev#@Tarkshodeh 🇺🇲
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.177:19999#@proxy_online_net

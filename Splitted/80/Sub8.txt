@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@62.93.166.169:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🌲6@oneclickvpnkeys
 trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=bcg6lo3o7fnb.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@bored_vpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.213.9:19999#@proxy_online_net
 vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=/BetForward/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM?ed=2048&security=tls&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#@B2Hub
@@ -83,3 +82,4 @@ vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&e
 vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=rankbackoff.cleanfoodshop.org#@v2ray313 کانالمون 🚲
 vless://57e4c9a4-2673-40ee-a37a-e12f5623c058@vip-80.f-sub.cfd:1517?security=none&encryption=none&host=JouRNaloFbIgdATA.SpRinGeropEn.coM.&headerType=http&type=tcp#@CUSTOMVPNSERVER
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.25:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@meliproxyy
+vless://6d9ced8b-5e9d-4e0b-b2b5-7b66ed1bd491@t1.heroicshop.ir:1885?security=&encryption=none&headerType=none&type=tcp#[19609] - Telegram : @configraygan

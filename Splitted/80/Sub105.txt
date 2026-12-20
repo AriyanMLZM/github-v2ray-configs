@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://YWVzLTI1Ni1nY206MTIzNDU2@7.7.2.2:4#📡电报频道:@clashv8
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#@V2raySaman
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.36.156:19999#@ConfigV2RayNG
 vless://255dbc5b-339c-4b8c-aa59-ffb65af344bd@login.arakphone.ir:9742?security=reality&encryption=mlkem768x25519plus.native.0rtt.Y6LqIeUS_8JI6OVC-CMKFPC2bo_bUoiv97mXGQbLGiA&pbk=9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=be5d601ac81c8bfa#@V2ray_confiig
@@ -82,4 +83,3 @@ vless://b19b768d-bc57-4d03-9bea-61129ed5fef9@162.159.46.0:8880?encryption=none&s
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@5.253.176.70:19999#@ICV2RAY
 vless://50414e45-4c5f-5a45-5553-5a447647929f@77.232.140.7:443?path=/stream/PANEL_ZEUS/5a447647929f&security=tls&encryption=none&insecure=0&host=bbz1x6eau6gs.88bahpu62r.workers.dev&type=ws&allowInsecure=0&sni=bbz1x6eau6gs.88bahpu62r.workers.dev#🇦🇪247924 | ⚡️Telegram = t.me/SOSkeyNET
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@18.170.79.24:443#@proxy_online_net
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Telegram 👉🏼 @planB_net  • 06

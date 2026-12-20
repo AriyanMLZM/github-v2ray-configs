@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://ce0785c7-7340-4f30-9855-1fcf04ba1900@87.120.106.235:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com#@NexGozar | 15
 vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=/vless/&security=&encryption=none&type=ws#Tel-@AZARBAYJB1🌶️ 5
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@31.56.102.6:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🌲92@oneclickvpnkeys
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#Tel-@ProxyMtAlpha📣 9
@@ -82,4 +83,3 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@147.90.31.7:52014?flow=xtls-rprx-vi
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.101.225:19999#[21123] - Telegram : @V2All
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#@NexGozar | 5
 vless://89d41578-07cd-49d5-a101-e8554b958fbd@p1tun2.greewebservices.ir:2053?security=reality&encryption=none&pbk=ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo&host=www.aparat.com&headerType=none&fp=chrome&type=tcp&sni=www.aparat.com&sid=fac9ca37589c58de#@proxy_online_net
-vmess://eyJhZGQiOiIxODYuMTkwLjIxNS4xODgiLCJhaWQiOjAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6MTI3MCwicHMiOiLwn4eo8J+HrTA2IHwg4pqhVGVsZWdyYW0gPSB0Lm1lL2V4X3Byb3hpZXMiLCJzY3kiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9

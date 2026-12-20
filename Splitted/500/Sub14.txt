@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@136.234.9.12:52915?type=grpc&security=reality&fp=chrome&pbk=9VCoN8S1jmEYue5EV7w4vni0rZrH1EK2VGWcxfMmKBs&sid=852fc23ffbbaba80&sni=a77dd6g.de-p1.pebblynn.pics&serviceName=e428db270c25&spx=/#@VPsave
 vless://e0454af2-6fe9-4983-a55d-05e1da202602@199.232.78.159:443?path=/&security=tls&encryption=none&insecure=0&host=lsjaoijji.global.ssl.fastly.neT&type=ws&allowInsecure=0&sni=ssl.fastly.com#@leviconfigs🪐-2
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.7.70:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#MTMVPN-110
 vless://5cbc49cc-b18a-414c-8491-5aed339a0223@136.148.86.170:443?security=reality&encryption=none&pbk=nwx6T8kh95ooU72LBbBE70wu5u99ZJ7_aA4tLPkrOFw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl2b.manulconnect.org&sid=4d22dda1f98fd072#@v2ray313 کانالمون 🌆
@@ -503,3 +502,4 @@ vless://62b8f60b-1883-4094-b3c2-7c5214cf191a@iTV2RAY.ddns.net:999?path=/iTV2RAY&
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.80:19999#@Nexus_Panell چنل تلگرام
 vmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiQFNoaF9Qcm94eS1OZXfigbYiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@NexGozar | 13
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@v2ray313 کانالمون 🏓

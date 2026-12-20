@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://47c5636b-1819-4517-9814-484b7a01352d@holand.nexavps.ir:443?alpn=h2&fp=chrome&type=xhttp&sni=holand.nexavps.ir.&mode=packet-up&path=/xh&security=tls&encryption=mlkem768x25519plus.native.0rtt.Qj4JW1rSiOMfJjdlSX5r3uzv4Axf2DsLt5wP1YmSYhI&extra={"xmux":{"maxConcurrency":"16-32","maxConnections":"0","cMaxReuseTimes":"0","hMaxRequestTimes":"600-900"}}&insecure=0&host=holand.nexavps.ir.&allowInsecure=0&flow=xtls-rprx-vision#VEGAAS_VPN
 vless://69818a96-0c2b-42fb-b978-27ff5faab87c@172.67.143.24:443?security=tls&type=ws&headerType=&path=/vless&host=wislore2.kdns.fr&sni=wislore2.kdns.fr&fp=chrome&alpn=h3,h2,http/1.1#🇨🇦139901 | ⚡️Telegram = t.me/SOSkeyNET
 vmess://eyJhZGQiOiIzOC44Ni4xMzUuMTU5IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQG1lbGlwcm94eXkiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443
@@ -83,3 +82,4 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.101:52014?security=reali
 vless://3a01987c-3c82-410f-aee8-73a839456dfe@se.shahankhan.ir:443?security=reality&encryption=none&pbk=WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ&headerType=none&fp=chrome&spx=/67ed07bcf330ea5&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=48f26c013f#@monix_shop8 💎
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.102.239.195:19999#@ConfigV2RayNG
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@ConfigV2RayNG
+vless://ce7917cd-ec91-4839-9fc2-544d51d747ea@cache.loyalsmile.net:2083?path=/cache&security=tls&encryption=none&insecure=0&host=cache.loyalsmile.net&fp=chrome&type=ws&allowInsecure=0&sni=cache.loyalsmile.net#@mehrosaboran

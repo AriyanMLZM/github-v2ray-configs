@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://bc912911-ebd1-4df7-85aa-8173ff03637c@82.148.230.250:443?security=reality&alpn=networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-&encryption=none&pbk=sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=34d522eb873ccc55#@ConfigV2RayNG
 vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#Tel-@ProxyMtAlpha🚝 1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.140.9:19999#@ICV2RAY
 vmess://eyJhZGQiOiJsZXZpa28tYXQ1OTM5LnNob3BpbmdnZ2cuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJtb25peF9zaG9wIOKaoSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
@@ -83,3 +82,4 @@ vless://cd07ae0d-f31d-4209-a0a4-d9d9cfcca1ad@199.232.78.159:443?pcs=CD6E838B9BFE
 vmess://eyJhZGQiOiJkYXNoYm9hcmQucGFyc2lzaG9wLnRvcCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaWQiOiI1MGYyNDQ0Mi03YTdmLTQ0NWEtODJiMS04NTRkMzQ5NGFmYjgiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiNTM5MCIsInBzIjoi8J+HqfCfh6owMSB8IOKaoVRlbGVncmFtID0gdC5tZS9leF9wcm94aWVzIiwic2N5IjoiYXV0byIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiJ9
 vless://32e8f5c2-f0b9-49ea-ad4c-b6a6f5598587@rr.ourtune.loc.cc:32697?security=none&encryption=none&headerType=none&type=tcp#@proxy_online_net
 vless://a8d41546-37ba-4be7-b466-a6b4075650ca@dubai.napsternetx.ir:1008?mode=stream-up&path=/assets&security=&encryption=mlkem768x25519plus.native.0rtt.jOnqKdLsSsMpXQpkEbGs6N6-g9vnQRjd1rKFOWMpJSs&extra={"sessionIDKey":"100-1000"}&host=cafeariel.ir&type=xhttp#•🇦🇪🚀 امارات نیم بها•
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.217:8080#@V2raySamanbot

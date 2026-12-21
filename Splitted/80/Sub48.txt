@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.181:443#@V2raySamanbot
-vmess://eyJhZGQiOiI4Ny4yMjkuMzUuOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiSFUg8J+HrfCfh7ogfCBAUmF5ZGlrYWx4IHwgMDIwREFCIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoi4pqhMTAgfCDimqFUZWxlZ3JhbSA9IHQubWUvZXhfcHJveGllcyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@meliproxyy
 vless://57565f1e-d42a-49a0-a909-5fff0f07b146@91.107.188.182:443?encryption=none&security=none&type=tcp&headerType=none#FREE_IRAN (Germany) (Chain)
 vless://cc7d7117-bfcc-447a-a985-90549ba4ddb6@206.1.96.242:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#@hopev2ray💜
@@ -83,3 +81,5 @@ vless://247396b2-12d9-4744-8203-9cd761a1117a@soskeynets.srtongston.ir:2096?path=
 vmess://eyJhZGQiOiIzMS43Ny4xMTcuMTciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAVjJyYXlfQWxwaGHwn46zIDIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 vless://47921e53-9a38-4e2e-8a39-08b38512eff4@tpll.sublinkplas.ir:12190?flow=&type=tcp&headerType=none&security=reality&fp=chrome&sni=delivery.mp.microsoft.com&pbk=33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM&sid=aa74a7a98e86f2ed#@NOFILTERING2
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.139.193:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🇺🇸@FreakConfig
+vless://f495298f-2bdb-4fd8-9ac9-5dd33d1b482a@185.171.202.106:443?security=reality&encryption=none&pbk=W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fra2.loozerp.wiki&sid=ff776ff77be48b88#@daredevill_404
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.70:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@hex_proxy ¹

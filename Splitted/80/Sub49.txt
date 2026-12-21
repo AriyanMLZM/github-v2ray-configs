@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://f495298f-2bdb-4fd8-9ac9-5dd33d1b482a@185.171.202.106:443?security=reality&encryption=none&pbk=W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fra2.loozerp.wiki&sid=ff776ff77be48b88#@daredevill_404
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.70:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@hex_proxy ¹
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.147:8080#@EXPRESSVPN_420-2
 vless://24a263c8-3153-404d-a567-4089cba17c10@ansooyefilter-bot.qeshmdiyar.ir:8443?security=reality&encryption=none&pbk=k-wk6CQguQMtipx1iMfDyZhyUL4FSS4T4ISLC9YTeh4&headerType=none&fp=chrome&spx=/8a2dvjADssH7mCs&type=tcp&sni=www.nvidia.com&sid=fa#🔴@v2rayngsupbot
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#ZikkOVpnBot | کانفیگ مخصوص جمنای و انواع هوش مصنوعی
@@ -83,3 +81,5 @@ vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7hVU182X0BTdXJmYm9hcmR2MnJheSIsICJhZGQi
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#@V2rayng_Fast
 vless://767b6340-96dc-4aa0-8013-a8af7513d920@172.67.161.104:443?host=c7dabe95.proxy-978.pages.dev&path=/&security=tls&sni=c7dabe95.proxy-978.pages.dev&type=ws#[193225]
 vmess://eyJhZGQiOiIxNTguMTczLjE0MC4yMDgiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAdm1lc3NfaXIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vless://6ee18253-0481-a3e3-9f02-f15741fae9b3@inch.crossnet.ir:443?path=/login&security=tls&alpn=http/1.1&encryption=mlkem768x25519plus.native.0rtt.9qMhM75uBymVsaqkuASsOiemtTKtGmgJOhIwmI7vpHU&host=djweh9i8ltdsj.cloudfront.net&fp=chrome&type=ws&sni=djweh9i8ltdsj.cloudfront.net#@VPsave
+vless://78eb4455-0d07-4bc2-93e3-7c8654f11d74@185.123.100.56:8443?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com#%3E%3E%40configV2rayNG%3A%3ATR

@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoicmF3IiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQ29uZmlnVjJSYXlORyAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
-vless://66fd9d08-6279-42bd-904d-3227ad527a0c@ajcfyf9g.danqela.ir:5053?security=reality&encryption=none&pbk=K-ra5wYRignlacUglfdjgTJOf4C4_oxKVm_T6YdgsTM&headerType=none&fp=chrome&spx=/05ecd87e17&type=tcp&flow=xtls-rprx-vision&sni=android.clients.google.com&sid=8509f205ecd87e17#@Tarkshodeh 🇿🇼
-vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=/vless/&security=&encryption=none&type=ws#Channel:@v2rayng3
 vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?mode=auto&path=/xh&security=reality&encryption=none&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&type=xhttp&sni=www.amd.com&sid=635a76c25a4b1820#[🇸🇪]t.me/v2ray_configs_pools
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.199.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@vpnsal
 vless://753c69a3-c2c5-42fc-b212-d65be44eff11@186.244.245.117:443?security=reality&encryption=none&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=c5265be9bcd5c30c#@v2ray313 کانالمون 🥬
@@ -20,7 +17,6 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.198.7:52014?&security=reali
 vless://6d7efa49-4c6f-4fae-8e66-2f37749f18b1@140.225.208.61:11443?security=reality&encryption=none&pbk=f47Q5sABFjp150FZz2iy6-fNoD92u9xo5Da0p4xAxis&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=140.225.208.60&sid=716a29cacfca8f11#@B2Hub
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@172.67.182.80:443?path=/vl/e0BN8sjMhlKHJo6UNGRwuI3kOb1I?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET?ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=F2aU50vwmIGE9oFtda.netIZO14.WOrkErs.Dev#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.57:19999#برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
-ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.46:8080#%40FarazV2ray%20
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#🇳🇱@FreakConfig
 vless://d08d180d-cb07-4d82-b1bd-1e42fa523cd7@45.130.125.0:443?path=/sg-orcl&security=tls&encryption=none&insecure=0&host=ads.ruangguru.com.cyylr.eu.cc&type=ws&allowInsecure=0&sni=ads.ruangguru.com.cyylr.eu.cc#TEL:Father_vpn
 vless://7c750020-80db-4600-b860-3c849fc33b30@vip.sanich.loc.cc:2053?security=reality&encryption=none&pbk=Ey-bT3xrzx6MTZcjZK1S0MJhf0byZf_IBtqhdCpBrjE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=f009f411e02f659b#@NexGozar | 10
@@ -83,3 +79,7 @@ vless://ec1bb388-649c-4deb-9eb1-a096b784e0d3@104.16.25.21:80?encryption=none&sec
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:2999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹
 vless://58984fe1-5f01-486b-bb68-c2f8352d7a92@132.243.212.205:41503?security=reality&encryption=none&pbk=RIGmegmuEpwjJWkWnJF_woRYpLH5h8d_3uZQrcqgeRs&headerType=none&fp=chrome&type=tcp&sni=github.com&sid=acabab18bfcf51f4#@leviconfigs🪐-21
 vless://590dfbde-f8c8-429b-b947-39bb767ddd9c@172.64.92.243:80?encryption=none&security=none&type=ws&host=square-moon-bc81-ppal03.tivere6418.workers.dev&path=/?ed=2560#🔥Ch: @pPal03🔥
+vless://423b1d79-08c4-403f-9d5e-c541f791b55f@212.179.49.187:443?security=reality&encryption=none&pbk=b-Cm9hX-3UHsS1L_lnUB6AMjuKhlN1IDdBbZ506itjI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=eu-central.cendora.ru&sid=00bca5982f82d083#@leviconfigs🪐-6
+vless://21d557b8-36cd-4e5b-983f-e94e933001a3@tun.pannexo.ir:2053?mode=auto&path=/&security=tls&encryption=none&insecure=0&host=tun2.pannexo.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=tun2.pannexo.ir#@confing_v2rayy کانفینگ بیشتر در چنل 👈
+vmess://eyJhZGQiOiI0Ni4xODMuMTg3LjczIiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0Ijoid3d3LmJhaWR1LmNvbSIsImlkIjoiOTJhMDQ4ZWMtYTE2MC00OTdlLTgwNjktYzJlOTAyNjI2ZDdhIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkE0MiIsInNjeSI6ImFlcy0xMjgtZ2NtIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Imh0dHAiLCJ2IjoiMiJ9
+vless://27302727-9dfa-4975-990e-88c7a63747cd@188.114.97.6:443?path=/?ed=2048&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=tc.amoovictor.cc.cd&fp=chrome&type=ws&allowInsecure=0&sni=tc.amoovictor.cc.cd#TEL;Father_vpn

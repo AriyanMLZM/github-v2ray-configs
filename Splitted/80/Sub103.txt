@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@161.123.241.15:19999#@ICV2RAY
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.101:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#configraygan
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.198.9:19999#@bored_vpn
 vless://c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd@82.24.145.46:443?security=reality&encryption=none&pbk=7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw&headerType=&fp=chrome&type=tcp&sni=e842det.lv1.hopnode.icu&sid=0b33dbeefa773325#MTMVPN-66
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5ZHRrc3hoeWRqYmprZzB3@198.100.154.175:8080# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 vless://e6df2095-a73c-4043-8693-8d5a03686870@172.67.155.65:8443?path=/cart/docs/www/proxyip&security=tls&encryption=none&insecure=0&host=lucasjow.us.ci&ech=cloudflare-ech.com+udp://8.8.8.8&type=ws&allowInsecure=0&sni=lucasjow.us.ci#@hopev2ray🤍
@@ -83,3 +80,6 @@ vmess://eyJhZGQiOiIxNzguODMuMjA5LjY5IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhv
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.216.243.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@V2ray_Alpha🌉 9
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@rubifen.adaspoloandco.com:443?path=/GOrbEh&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#@Tarkshodeh 🇩🇪
 vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&encryption=none&pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=b2efed6d157e7bb0#@NexGozar | 13
+trojan://MItIVPN@199.232.78.160:443?security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-55e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🇺🇸US-🚀@VPNine1
+vmess://eyJhZGQiOiJmb3J3YXJkMy5tYXJ5YW0xNTAwLnRvcCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJlZmRmMWU0Yi02YmNhLTRiZjktODU2MS0xYWYwZThkMmNmODUiLCJuZXQiOiJncnBjIiwicGF0aCI6IiIsInBvcnQiOiI4NDQzIiwicHMiOiJATkVUTWVsbGlBbnRp8J+RiPCfj7vwn5GI8J+Pu9iz2LHZiNix2KzYr9uM2K8g2K/Yp9iu2YQg2obZhtmE8J+lgOKdpCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibXVsdGkiLCJ2IjoiMiJ9
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTT0NldXRvdTBJeFV4Tzho@168.63.59.158:443#MTMVPN-103

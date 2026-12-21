@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.212:8080#@ConfigV2RayNG
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@pass_net 2
-vless://9d328839-6d44-44bb-af3e-075f7f0002d6@soskeynets.net:8880?path=/?ed=2082&security=none&encryption=none&host=Goxfxgh.francee1.postshup.ir&type=httpupgrade#🇨🇦139807 | ⚡️Telegram = t.me/SOSkeyNET
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.146.124.9:19999#🇨🇿248107 | ⚡️Telegram = t.me/SOSkeyNET
 vless://949139db-dcd3-4da9-a510-6bf22d1f5cb6@varzesh3.com:2052?path=/&security=&encryption=none&host=sajjad.panivo.ir&type=ws#Brayirani
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#@V2rayNGVPN > کانفیگ رایگان
@@ -83,3 +80,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#@vmesskhodam
 vless://46d00b0a-2b5f-41b2-ab56-3af3e76a4706@pishshot.fusetea.ir:555?mode=auto&path=/&security=reality&encryption=none&pbk=oMYBUwoibSAquSuU9jKyHt2-M4he9p-r0uw2U517jGQ&fp=chrome&spx=/&type=xhttp&sni=www.aparat.com#@vasl_bashim
 vless://4928c901-be72-4f81-8d59-091ce9e01692@84.32.106.178:443?security=reality&encryption=none&pbk=pU7ElcbPMVObHoWqGThioVD4i5ux_phWFwElN97aDSQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=sw.api-yandex.net&sid=0f4dacf89993e21f#@confiig_hub
+vmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjExMCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IuKchSB0Lm1lL2JpZ0FWUE4g2KfbjNix2KfZhiDYotiy2KfYryDwn5GRIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7BIS18yMF9AU3VyZmJvYXJkdjJyYXkiLCAiYWRkIjogIjg3LjgzLjEuNiIsICJwb3J0IjogMTEzNzEsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==
+vless://5d16ac22-6eea-426f-b778-6f4c2961faef@176.108.246.58:9881?mode=gun&security=reality&encryption=none&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&fp=chrome&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com#@Tarkshodeh 🇮🇴

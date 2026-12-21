@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.178.169:19999#%F0%9F%87%BA%F0%9F%87%B8US-216.106.178.169-0324
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn#@v2ray313 کانالمون 🍑
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.138.33:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#MTMVPN-33
 vless://62ef5832-3d05-46fa-be3d-eb373e7dbb28@xneth2.gorpool.xyz:443?type=grpc&serviceName=assets.delivery.Sync&mode=gun&security=tls&fp=chrome&alpn=h2#🇳🇱NL-🚀@VPNine1
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.57.86:443# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 trojan://humanity@104.18.9.83:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0#Telegram:@v2rayng3
@@ -83,3 +80,6 @@ vmess://eyJhZGQiOiIxODUuMTQzLjIzNC4xMjAiLCJhaWQiOiIwIiwiaG9zdCI6Imtvb2NoZWhwYXMu
 vless://b53760f5-984f-4cf6-8c21-8f12686d22f5@login.arakphone.ir:37488?security=reality&encryption=mlkem768x25519plus.native.0rtt.tCjpJV9Ca3VHIB06BKo-BjIglMubL1fAjFng2TEPNDY&pbk=xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o&headerType=none&fp=chrome&type=tcp&sni=farsroid.ir&sid=f1702e9ba388719d#@proxy_online_net
 vless://eb45b5a6-ec5d-4cc7-b6b4-876774992feb@m.noviniko.cv:443?mode=stream-up&path=/gold-chart/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&encryption=mlkem768x25519plus.native.0rtt.OaacDFRxBmU96srJeioYgEm_N27Q5ztTpiJ134OgxTg&extra={"mode":"stream-up","xPaddingBytes":"100-1000"}&pbk=xFrv7CVGGZTbT3VLm1NcfIgPlXzLto2znnnziUAelWc&host=m.noviniko.cv&fp=chrome&spx=/c02927b8f265799&type=xhttp&sni=aghagame.ir&sid=641e#@vasl_bashim
 vless://0c96c537-ecdd-4bf4-b150-3ab1b8ee2af2@tun203.appii.ir:8022?security=reality&encryption=none&pbk=3VKs9HG9EgsB69ppfvFEJcXiO5MDOvvQOByDD2HceXQ&headerType=none&fp=chrome&type=tcp&sni=amp-api-edge.apps.apple.com&sid=b7e45d3a65bfc319#canfingV2rayNG-183
+vmess://eyJhZGQiOiIxNzguMTA1LjE4MC4xNDIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYjk5ZTIxZWEtZGVmNi00NjQ1LWFlNWItYTMwNGY5MDZmMzJiIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiI0NDQzIiwicHMiOiJDaGFubmVsOkB2MnJheW5nMyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vless://e78edf05-bd16-4f18-8cb8-2046866bc2e1@afshin.daltoonserver.ir:330?security=reality&encryption=none&pbk=x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg&headerType=&fp=chrome&spx=/eb311ef52cd2a46&type=tcp&sni=updates.cdn-apple.com&sid=847022334de869#@meliproxyy
+vless://99c3a53c-28b3-463f-89d7-63f04505eb32@104.17.107.134:8443?mode=auto&path=/&security=tls&encryption=none&insecure=0&host=www.66913.ir&type=xhttp&allowInsecure=0&sni=www.66913.ir#@Alfred_Config

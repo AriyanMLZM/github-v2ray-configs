@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@download.onecloudtraining.com:443?encryption=none&type=xhttp&mode=stream-up&path=/stream/v3/upload/KAawhnLCtp&extra={"xmux":{"cMaxReuseTimes":0,"hKeepAlivePeriod":0,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000","maxConcurrency":0,"maxConnections":2}}&security=tls&fp=chrome&sni=download.onecloudtraining.com&alpn=h2,http/1.1#⚡️ @Nap_v2ray 🇬🇧
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999
-vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@202.61.246.28:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#YFZ 757 @Outline_Vpn
 vless://bc912911-ebd1-4df7-85aa-8173ff03637c@82.148.230.250:443?security=reality&alpn=networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-&encryption=none&pbk=sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=34d522eb873ccc55#@ConfigV2RayNG
 vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#Tel-@ProxyMtAlpha🚝 1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.140.9:19999#@ICV2RAY
@@ -83,3 +80,6 @@ vmess://eyJhZGQiOiIyMTcuMjE3LjIxMi42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhv
 vless://15fd22d1-8931-4d41-af37-8ba6711e93fe@preview.netraidly.ru:40443?security=reality&encryption=none&pbk=d1gJntekIStCHyAwgJCuv-N4_BBx5dDQ7K6CeWmpMRo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=84fc#@leviconfigs🪐-14
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#@vmesskhodam
 vless://b2ee150f-58eb-4125-8fae-b0f79544bd25@pp2rnzr1.danqela.ir:27812?security=reality&encryption=none&pbk=K-ra5wYRignlacUglfdjgTJOf4C4_oxKVm_T6YdgsTM&headerType=none&fp=chrome&spx=/05ecd87e17&type=tcp&flow=xtls-rprx-vision&sni=android.clients.google.com&sid=8509f205ecd87e17#@Tarkshodeh 🇺🇲
+vless://c64992bd-54aa-4d3d-8527-42da7d7e520a@188.114.97.6:443?path=/vless-cdn&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=whuiy.xyz&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=whuiy.xyz#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
+vless://cd07ae0d-f31d-4209-a0a4-d9d9cfcca1ad@199.232.78.159:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=firefox.com#🔰 @prrofile_purple (تلگرام)
+vmess://eyJhZGQiOiJkYXNoYm9hcmQucGFyc2lzaG9wLnRvcCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaWQiOiI1MGYyNDQ0Mi03YTdmLTQ0NWEtODJiMS04NTRkMzQ5NGFmYjgiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiNTM5MCIsInBzIjoi8J+HqfCfh6owMSB8IOKaoVRlbGVncmFtID0gdC5tZS9leF9wcm94aWVzIiwic2N5IjoiYXV0byIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiJ9

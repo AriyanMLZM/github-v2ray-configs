@@ -3,10 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.138.33:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#kurdconfig
-vless://41b1216b-01ba-4da7-83b1-4c7b69c4b213@sawyers-debrief.sports-streams.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com#All Operators @MaSTeRSeRVeR1
-trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=bcg6lo3o7fnb.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@canfingV2rayNG🍓-5
-vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?mode=gun&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=grpc&allowInsecure=0&sni=it.amplik.net# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@139.64.165.125:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🧭97@oneclickvpnkeys
 vless://c4b13d22-205f-4ed2-a331-bdd912ffb692@dfn2.pconnectq.ir:8020?security=none&encryption=none&host=play-apps-features.googleusercontent.com&headerType=http&type=tcp#@Tarkshodeh 🇨🇵
 vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?security=reality&encryption=none&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&host=/?TELEGRAM---i10VPN&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi.nepulsed.org&sid=2d68a3ea032368b8#@VConfing
@@ -83,3 +79,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@108.162.198.178:80?eh=Sec-WebSocket-Protocol&encryption=none&host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
 vless://ae9bcc43-5fd8-4891-b06e-1c93e2747ed9@45.74.178.41:719?security=none&type=ws&host=play.google.com&path=/api/v2/xtrnwqjbkr?ed=2560&encryption=none#@v2rayng3
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@107.149.35.18:19999#@OutlineReleasedKey
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@5.175.161.102:443?mode=stream-up&path=/qx7m2d&security=reality&encryption=none&pbk=x3hvcm2GsiqkNhYvWkqYSNU2e48z-FwE6DerH4N8qEA&type=xhttp&sni=d2.source-open.cc#خرید اشتراک اختصاصی @MDvpnSECBot
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#@Nexus_Panell چنل تلگرام
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@V2ray_Alpha📿 7
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#@VPsave

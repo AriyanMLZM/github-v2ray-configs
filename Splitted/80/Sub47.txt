@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vmess://eyJhZGQiOiIxNDkuODguMTA4LjEyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfjLJDb25maWdWMlJheU5HICIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.10.217.198:443#💠 @MDvpnSEC
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.58:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#MTMVPN-100
 vless://0bb5fe65-891f-48ec-ac4d-9a594a14fcc5@laptop.samesung.tr:16400?security=none&encryption=none&host=www.dynu.com&headerType=http&type=tcp#🇹🇷TR-🚀@VPNine1
 vless://423b1d79-08c4-403f-9d5e-c541f791b55f@95.85.248.50:443?security=reality&encryption=none&pbk=m6RDw1b8R4lCaRUIzhHpy6TtX2Dhk6nyby8dWzeQqA0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=eu-west.cendora.ru&sid=dd3ff38418d29d22#@hopev2ray🤎
@@ -83,3 +81,5 @@ vless://fde98723-3d8f-49f7-a6da-2b78e6b968f2@f490dex.de3.brisbyne.shop:443?secur
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.123.20:19999#%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%20%D9%85%D8%A7%20%F0%9D%99%AB%F0%9D%9F%AE%F0%9D%99%A7%F0%9D%99%96%F0%9D%99%AE%F0%9D%99%89%F0%9D%99%82_%F0%9D%99%88%F0%9D%99%96%F0%9D%99%A9%F0%9D%99%A8%F0%9D%99%AA%F0%9D%99%A7%F0%9D%99%9E%40
 vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@178.217.98.139:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&fp=chrome&security=reality&pbk=1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0&sid=4aedd39bbafa2957#🇳🇱20@exclavevpn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkZjd1bnM0ZHZ1aWlzY2M2@shine.beautifaster.ir:10026#@appsooner کانال تلگرام 🕊️
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.181:443#@V2raySamanbot
+vmess://eyJhZGQiOiI4Ny4yMjkuMzUuOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiSFUg8J+HrfCfh7ogfCBAUmF5ZGlrYWx4IHwgMDIwREFCIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoi4pqhMTAgfCDimqFUZWxlZ3JhbSA9IHQubWUvZXhfcHJveGllcyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==

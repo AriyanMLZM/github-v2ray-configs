@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://ecf12398-8689-4c8d-91e2-8f1aeb8bd556@31.77.188.214:443?mode=auto&path=/3c0ffc0e4b37&security=reality&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&pbk=T1DzX4CYLd98VHpbbGrVHGnWsXlWVud1AcGM6mqhulc&fp=chrome&spx=/5eb6fb3476782fe&type=xhttp&sni=www.cisco.com&sid=d6afc6488f1d1758#🇩🇪 @cnetvpn
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.140:19999#@ghand_sheken
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.192.34:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#@proxy_online_net
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.197:19999#@VPsave
 vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@rs3.univesalsrv.com:443?mode=gun&security=reality&encryption=none&pbk=gHDoSWGWMVZKWNKONWHw-Cpl0-bdI6GaKusgJIQ-vWQ&fp=chrome&type=grpc&serviceName=edge.v2.FeedService&sid=35d05b666e2c6cdf#@Tarkshodeh 🇺🇲
@@ -81,5 +83,3 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.101:52014?security=reali
 vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@wallweb-c24d-3e0d-2uwfg2.cranl.net:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net#@WallWeb CranL 🇩🇪
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#✅ t.me/bigAVPN ایران آزاد 👑
 vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#@v2raybaaz
-trojan://mitivpn@188.114.97.6:443?path=/?mitivpn&security=tls&alpn=http/1.1&insecure=0&host=sdasdfgv.global.ssl.fastly.net.mitivpn-a.site&fp=chrome&type=ws&allowInsecure=0&sni=global.fastly.com.mitivpn-a.site#TEL;Father_vpn
-vmess://eyJhZGQiOiI0NS4xNTkuMTMuOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IkBmYXN0a2FuZmlnIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJAZmFzdGthbmZpZyJ9

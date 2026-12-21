@@ -41,6 +41,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vmess://eyJhZGQiOiIxODguMTkxLjExMS4zOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkBtZWxpcHJveHl5Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn#Tel@MARAMBASHI 🇷🇺
 vless://cc7d7117-bfcc-447a-a985-90549ba4ddb6@trtn.fusetea.ir:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#خرید اشتراک اختصاصی @MDvpnSECBot
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40FarazV2ray
 vless://My-chanel-Telegram-ATOVPN @152.89.253.167:22413?security=reality&encryption=none&pbk=ZmypNzB5eDiTrqkQUKmOVa_Ctvc6TQXumygE8G0AOjI&headerType=none&fp=chrome&spx=/50195ada8f221da&type=tcp&sni=cdn.samsung.com&sid=69dca8ad#گیگی3500@ATOVPN
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net 2
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.155.131.70:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#@fastkanfig
@@ -82,4 +83,3 @@ vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@91.107.246.183:443?path=/&security=
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#@OutlineReleasedKey
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.189:8080#@V2rayNGVPN > کانفیگ رایگان
 vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@leviko-de9008.shopingggg.ir:443?path=/&security=&encryption=none&type=ws#@v2ray313 کانالمون 🍬
-vless://ec7b8366-7003-4363-802a-9a08494ffc40@bb.1x7.ccwu.cc:443?security=tls&type=xhttp&path=/EvWssEcPbZoQUZQQrOeEycl&host=bb.1x7.ccwu.cc&packetEncoding=none&alpn=http/1.1&sni=bb.1x7.ccwu.cc&fp=chrome&mode=auto#@V2ray_confiig

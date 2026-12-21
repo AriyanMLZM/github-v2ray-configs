@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@176.108.245.71:443?security=reality&encryption=none&pbk=GDnuYv5RXVsS0JDK1Ur9xO4ZxwhoCGKUDuREPMYRWwc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=sbmicro731.alexdjane.am&sid=8f13dddf58af611f#@NexGozar | 2
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.45:19999#@ConfigV2RayNG
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrPCfh6dHQl8xX0BTdXJmYm9hcmR2MnJheSIsICJhZGQiOiAiODIuMTUyLjE5Mi4xNTMiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIn0=
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@MigMigVPNSHOP
@@ -82,4 +83,3 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.189:8
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.135.83.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@meliproxyy
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?mode=gun&security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&type=grpc&serviceName=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c#@vpnsal
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@92.113.194.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇺🇸248143 | ⚡️Telegram = t.me/SOSkeyNET
-vless://7cd19b78-82d9-41a7-ab3b-deb35a923496@kioz.freezen.shop:2053?security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ps.freezen.shop#@V2ray_confiig

@@ -1,0 +1,29 @@
+name: Clear workflow runs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  clear:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete all workflow runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          CURRENT_RUN: ${{ github.run_id }}
+        run: |
+          # Collect IDs first so pagination isn't disturbed by deletions
+          gh api --paginate "repos/$REPO/actions/runs?per_page=100" \
+            --jq ".workflow_runs[] | select(.id != $CURRENT_RUN) | .id" > run_ids.txt
+
+          echo "Deleting $(wc -l < run_ids.txt) runs"
+
+          while read -r id; do
+            gh api -X DELETE "repos/$REPO/actions/runs/$id" --silent \
+              && echo "Deleted $id" || echo "Failed $id"
+          done < run_ids.txt

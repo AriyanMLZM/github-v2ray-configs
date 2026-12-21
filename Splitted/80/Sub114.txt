@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.96:23576?flow=xtls-rprx-vision&encryption=none&security=reality&sni=fuck.rkn&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01&type=tcp&headerType=none#%3E%3E%40ISVvpn%3A%3ANL
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@217.217.212.27:19999#@ICV2RAY
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.160.74:22224?encryption=none&security=none&type=tcp#@VPsave
 vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#@ConfigV2RayNG
 vless://781d1198-acd2-4aa9-a823-6452b469a330@40.80.94.58:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-f078.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-f078.shipzo.tech#@WallWeb Shipzo 🇮🇳-IP

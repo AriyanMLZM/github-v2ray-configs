@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#🇩🇪@IRAN_V2PING
 vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiIOKanO+4j/Cdl53wnZe88J2XtvCdl7sg4p6gW1RlbGVncmFtOnRpazduZXRfdnBuXSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 vless://0314428a-6fe4-4f90-ab0e-559ac1f8a190@168.110.21.56:18461?security=none&encryption=none&headerType=none&type=tcp#[177202]
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@141.164.34.105:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&fp=chrome&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇰🇷 17@exclavevpn
@@ -82,4 +83,3 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@45.198.0.190:8443?security=reality&encryption=none&pbk=Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=cd#@monix_shop8 🩵
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@194.45.47.7:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#Channel : @Daily_Configs
 ss://YWVzLTI1Ni1nY206ZmFCQW9ENTRrODdVSkc3@15.204.247.124:2375#@ConfigV2RayNG
-trojan://2223970e6a0b8ad289d3c43dd85dd2c9@167.82.101.159:443?mode=auto&security=tls&alpn=h2&extra={  "uplinkDataPlacement" : "auto"}&insecure=0&host=denyyyour-name.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=ssl.fastly.com#@V2rayLs | Telegram ✅️

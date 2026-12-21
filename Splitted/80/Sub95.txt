@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.184.73.95:443#🇩🇪16@shadowsockskeys
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel@MARAMBASHI 🇳🇱
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#✅  @vistav2ray کانال ما ✅
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#@EXPRESSVPN_420-New²
@@ -82,4 +83,3 @@ vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.61.224.112:22222?encryption=none&security=none&type=tcp#kurdconfig
 vless://eb4732c1-b7c4-4dae-8d6d-ca0237fcc831@63.189.233.45:39011?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=amp-api.games.apple.com&headerType=http&type=tcp&allowInsecure=0&sni=63.189.233.45#@v2ray313 کانالمون 🧬
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999#vpnbaz
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@93.177.115.36:19999#🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸

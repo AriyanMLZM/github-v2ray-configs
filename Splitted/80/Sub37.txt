@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.99.82.22:19999#[31057] - Telegram : @V2All
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.128.66.100:19999#@monix_shop8 🚀
 vmess://eyJhZGQiOiJ0dW4uZnhodW50ZXIuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InR1bi5meGh1bnRlci5pciIsImlkIjoiZmYwMmVjNjgtMTkzNi00ZDYyLTg2MDQtMzYxZDQ3OWJiOTNhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL0ZyZWR4aHVudGVyICIsInBjcyI6IiIsInBvcnQiOiI2ODU2IiwicHMiOiLimqEwMiB8IOKaoVRlbGVncmFtID0gdC5tZS9leF9wcm94aWVzIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 vless://643a00f5-90a6-4563-a497-185613544aa9@91.107.184.221:443?encryption=mlkem768x25519plus.native.0rtt.JKrzlfLG_pnmGO67czoFnZCY7oeBBsoJNOweDQTaNVw&security=reality&sni=www.sony.co.th&fp=chrome&pbk=wCY_XM7Dj7Oy2vQCmJrbbhJMltA-v8qc5Neigq3UylI&sid=4decb7021a3dde06#@VPsave
@@ -83,3 +82,4 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://ecbc4229-e8d3-4607-8f02-fd592c9a0743@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&alpn=http/1.1&type=ws&host=adheres-scruple.quick-cdn.net&path=/ws#Channel : @Daily_Configs
 vless://357b1831-c65f-4ae6-9bf4-d177606811f2@189.24.114.68:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&allowInsecure=1&fp=chrome&security=reality&pbk=GFEKnRGLV6sKoi44c_6iwaZQRG51XlqPVz5-enBQIhA&sid=4639f623df39a97d&packetEncoding=xudp#🇩🇪1 @exclavevpn
 vless://cc7d7117-bfcc-447a-a985-90549ba4ddb6@206.1.96.242:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#@hopev2ray💜
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@202.50.253.87:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🎉35@oneclickvpnkeys

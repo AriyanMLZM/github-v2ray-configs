@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://06285b43-b428-4512-9e49-715154406d4a@37.49.225.96:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl-globalcdn.msemse.ru&fp=chrome&pbk=uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE&sid=c68cb2aa8432aeb8&type=tcp&headerType=none#🇩🇪All⁴ | @BigSmoke_Config
 vless://0f0b7f69-78e1-4e9e-8b35-0986444613e4@188.114.97.6:443?ed=2048&eh=Sec-WebSocket-Protocol&encryption=none&host=xwrivr.pages.dev&path=%2F&security=tls&sni=xwrivr.pages.dev&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
 vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@MDvpnSEC 🌱
 vless://5565d325-4c89-4854-6002-c1f9f7141149@drink.qirvud.ir:8080?security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&encryption=none&path=&sni=tgju.org&fp=chrome&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&sid=9aedd2b94769&spx=/#🇩🇪  ویژه ایرانسل
@@ -83,3 +82,4 @@ vless://06285b43-b428-4512-9e49-715154406d4a@37.49.225.94:443?encryption=none&fl
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#@vmesskhodam
 vless://fd3a4d9f-7046-4b20-9f58-11ff455e11df@tr.parsclad.ir:37447?security=reality&encryption=none&pbk=lTpDCNC2RYBlKblFo9h5Dbbz7FSIJMLmbnVOFCbdlBk&headerType=&fp=chrome&spx=/3b8386ff48b485e&type=tcp&sni=blogs.nvidia.co.jp&sid=f4556a56e9fc86#@Capoit
 vless://5b754a1a-11aa-4df9-a8ba-44af9a579fe1@94.228.171.159:8443?security=reality&encryption=none&pbk=hcjZwWlIplwEKT-Ea-vTM2n4jwiTCeL9wTUZG0WgCj0&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=de.b2ai.top#@Tarkahodeh 🏴󠁧󠁢󠁷󠁬󠁳󠁿
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#All Operators @MaSTeRSeRVeR1

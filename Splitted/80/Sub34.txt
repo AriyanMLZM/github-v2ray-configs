@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://a7eb93fe-4515-4e37-b30a-d78fa5265ecb@ona.cryo-networks.com:443?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=eb11f7630faaaf60#Telegram 👉🏼 @planB_net  • 10
 vless://4200af57-0d8b-4519-b031-4ef46d4017da@193.151.133.252:1000?security=none&encryption=none&headerType=none&type=tcp#@V2rayNPVTConfig
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.9:19999#🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.231.9:19999#🇲🇽256072 | ⚡️Telegram = t.me/SOSkeyNET
@@ -83,3 +82,4 @@ vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?secur
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=@MigMigVPNSHOP&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@MDvpnSEC 🌱
 vless://c62f6a70-7ac4-494b-a7ef-cefc34f049e1@id3qqu.salamatradio.net:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=TJRqracyCHlLDWiQpw5y-g0gBKiF74ZWIvd3RqI4xRc&sid=243190b779550320#🔵@chillguy_vpn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#@VPsave
+vless://3afeca27-8f56-4573-aa5d-1b6739586e54@star0.kharabetam.de:2053?encryption=none&security=tls&sni=cld.kharabetam.de&fp=chrome&alpn=h3,h2,http/1.1&type=ws&host=cld.kharabetam.de&path=/NoBodyKnowS#Channel : @Daily_Configs

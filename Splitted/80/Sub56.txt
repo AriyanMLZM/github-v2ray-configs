@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#@ConfigV2RayNG
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.194:19999#@ghand_sheken
 vless://58d2fb1c-7ae2-42c8-8c0d-a393603ebc9f@199.232.78.160:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#🔰 @prrofile_purple (تلگرام)
 vless://1131f6fc-d8fe-41f7-afa5-dd50e46b7f66@robin.wingerdt.org:64815?mode=auto&path=/&security=reality&encryption=none&pbk=59Fl4mMEYwB2pOcBZzX4Bdd0OA4xG8BXjd73RtER_QQ&fp=chrome&type=xhttp&sni=radar.arvancloud.ir&sid=16fbfc284dcf4954#🇹🇷 @VConfing
@@ -83,3 +82,4 @@ vless://3c82bbe9-ad4c-4c13-a0d7-da693881b02f@194.164.31.175:443?security=reality
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.36.89:19999#IRAN_V2PING@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpydndENlNUNTZYMElxQ1Z4aW5ra3o3@54.36.209.221:22#@FarazV2ray
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206UDFTc29VSmMzQlp5alhYR05rZCt4Vy9xQXU5cE5pbDJVTGl1Qm9vOG5vbz06ODljQTNpMDN6M1hESnd4eGllcE04UUVicVRkKzBkQlZlNy9YeGEvUnpQYz0@206.1.103.111:37453#⚡️ KURDNET | کورد نت | @vpn_kurdnet
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=45.145.56.78#@hopev2ray❤️

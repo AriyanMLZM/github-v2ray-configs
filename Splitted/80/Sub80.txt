@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://9acefc01-f649-42f8-a09e-9d62414f140b@93.183.127.54:2087?mode=auto&path=/v2/sync/6e9367&security=reality&encryption=none&extra={"xmux": {"cMaxReuseTimes": 0, "maxConcurrency": "16-32", "hKeepAlivePeriod": 0, "hMaxRequestTimes": "1800-3000", "hMaxReusableSecs": "10800-14400"}}&pbk=mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY&fp=chrome&spx=/&type=xhttp&sni=harbor.blog-forme.ru&sid=3258252d44113e23#@ICV2RAY
+vless://464a5541-f5b0-436c-8a6c-10c8e1a82f32@35.178.25.135:443?security=reality&encryption=none&pbk=dBz_lTdwq2oEecsl-6WfwS4guryrVEp6jvtVFzeiTHM&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.hendy.co.uk&sid=a5e62406c8a34a7f#✅ t.me/bigAVPN ایران آزاد 👑
 vless://5fc42ee9-d9ac-8f9e-424a-1ab5fad8e503@install.bexmal.ir:8080?security=reality&encryption=none&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=9aedd2b94769#@TEHRANARGO
 vless://91a32c70-7a90-42ca-94d5-cd44b98cd262@openai.com:8880?mode=auto&path=/&security=none&encryption=mlkem768x25519plus.native.0rtt.CybG6umLP4jQpLdOkQISWZWrQD_caUk8ey4j8b4clx0&host=sitewebs.f8r.ir&type=xhttp#چنل عضو شو @v2ra_config
 vless://b7450b04-ffa9-43ea-b8f5-045ccd0bd79e@websaitiran.zorfel.ir:443?encryption=mlkem768x25519plus.native.0rtt.eI0EmSrzEsuxUeKjq6Bx5uL_B1fEPyDi73gYCMTixwo&type=xhttp&mode=auto&host=v2German8443as.global.ssl.fastly.net&path=/&security=tls&fp=chrome&sni=cdn.akamai.steamstatic.com&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E#⚡️  @Nap_v2ray 🇩🇪
@@ -81,5 +83,3 @@ vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0
 vless://588456a5-f724-46a7-a08b-5d336d9f8f56@carina.yokkastars.com:40443?security=reality&encryption=none&pbk=3cW_F0us0je_lhnl5xpwSxHyRfTQaKFELxWLr8jRzic&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=e496c7fe1cefc9ff#@Tarkshodeh 🇷🇴
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206ZVJreUROSEVKT0RWZlBxMFJEL25FTlc4RkRTWUdabmdtM25SU08yYVBxST06c3o5QXVTdFVrUG9ibDFZbHl1cVZoRXg3SzJCMUlWN0swK2JaK212UlZIMD0@138.124.90.40:40374?#🇦🇹139727 | ⚡️Telegram = t.me/SOSkeyNET
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.193:19999#@appsooner کانال تلگرام 🕊️
-vless://d171491a-9995-46ce-8719-f64463ca3a45@172.67.74.10:443?path=/download.php&security=tls&encryption=none&insecure=0&host=sertraline.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=sertraline.adaspoloandco.com#@leviconfigs🪐-17
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.233.41:8882#@ghand_sheken

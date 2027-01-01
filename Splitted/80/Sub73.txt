@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://be5851ff-9af5-45ea-b874-a0a035714114@104.27.66.214:8443?path=/admin.php&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=ratatouille.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=ratatouille.adaspoloandco.com#@tanhanet
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.134:19999#@monix_shop8 💫
 trojan://bpb-trojan@190.93.244.202:443?path=/tr?ed&security=tls&host=fcspring.ggff.net&type=ws&sni=fcspring.ggff.net#🩵+@Azarakhsh_Proxy+🩷
 vless://ea115db6-e2ce-4073-8611-ff9726270f0b@chatgpt.com:2083?encryption=none&security=tls&type=ws&headerType=none&path=/ed=4096&host=arzooni.vezzeee.com&sni=arzooni.vezzeee.com&fp=chrome&alpn=http/1.1#[🇺🇸]t.me/v2ray_configs_pools
 vless://62cd6e5a-f41a-462a-8df9-31ab0ef75e46@minimize-evenness.cdn-content.com:443?path=/ws&security=tls&alpn=http/1.1&encryption=none&host=minimize-evenness.cdn-content.com&fp=chrome&type=ws&allowInsecure=0&sni=minimize-evenness.cdn-content.com#🇨🇦256097 | ⚡️Telegram = t.me/SOSkeyNET
@@ -81,5 +83,3 @@ vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?security=reality
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.122.130.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.122.130.9-0158
 vless://77777777-8a3e-6666-b6d1-a9c5f0e8b3a2@mfa.gov.ua:2087?ed=2560&eh=Sec-WebSocket-Protocol&encryption=none&fp=chrome&host=fx3l5i2wdfxln0.fx6hsv0.ccwu.cc&path=%2F&security=tls&sni=fx3l5i2wdfxln0.fx6hsv0.ccwu.cc&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
 vless://06285b43-b428-4512-9e49-715154406d4a@37.49.225.96:443?security=reality&encryption=none&pbk=uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl-globalcdn.msemse.ru&sid=c68cb2aa8432aeb8#@fastkanfig
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.201:19999#♾️𝗝𝗼𝗶𝗻➠🆔️ @ATLAS_V2VPN | 743
-vless://12c39efa-b6d8-4467-bfd5-22dca077225e@48.102.217.33:443?encryption=none&type=xhttp&mode=auto&host=www.samsung.com&path=/&security=reality&fp=chrome&sni=www.samsung.com&pbk=NVwzzeQbvYYkT2-MGGBCgsHNnGfsSWupuMtTvd6gEzY&sid=733857f978b623eb#⚡️ @v2rayToXIC_bot 🇺🇸

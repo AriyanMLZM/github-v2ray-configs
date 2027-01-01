@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.85.175:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
 vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&security=reality&sid=35743ad235e9b7aa&sni=6eceedt.tr2.safetunn.shop&type=tcp#🎉93@oneclickvpnkeys
 trojan://6ec301428255a78a1d826988d86cc87e@95.40.43.135:50887?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=www.nintendogames.net#@leviconfigs🪐-27
 vless://8dc7722c-2767-4eea-a28b-2f8daacc07e3@151.115.164.134:8880?mode=gun&security=none&encryption=none&type=grpc#TEL;Father_vpn
@@ -65,7 +66,6 @@ vless://04cb4bd0-fc75-4fdc-9d76-d2f34bb59d5c@melipars.netbazshop.ir:54405?securi
 vmess://eyJhZGQiOiAiMTk4LjIuMjIyLjc3IiwgImFpZCI6IDY0LCAiaG9zdCI6ICJ3d3cuNjI2Nzk2MTEueHl6IiwgImlkIjogIjQxODA0OGFmLWEyOTMtNGI5OS05YjBjLTk4Y2EzNTgwZGQyNCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvcGF0aC8xNzA0MzYzMTgyNDkzIiwgInBvcnQiOiAzMDAwMCwgInBzIjogIlsyMTQ5NDFdIC0g8J+HuvCfh7ggVW5pdGVkIFN0YXRlcyB8IEBmcmVlbmV0dGlyIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 trojan://humanity@188.42.145.180:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.volumeroot.com&fp=chrome&type=ws&allowInsecure=0&sni=www.volumeroot.com#@Tarkshodeh 🇺🇲
 vless://83afd88f-200f-4d89-bfc7-66eff160c1d8@104.16.79.73:443?path=/?TELEGRAM-leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp://8.8.8.8&type=ws&allowInsecure=0&sni=josni.hoyes.cloudns.ch#@leviconfigs🪐-14
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.68.134.29:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 vless://4777d90d-265b-4927-a0d1-63f36ed1421c@94.241.172.107:443?insecure=0&fp=chrome&pcs=67fa1e374feaeb232157317d6ace682475cb1a826e0cf8657151a254681aed62&security=tls&alpn=h2,http/1.1&allowInsecure=0&sni=94.241.172.107&encryption=none&path=/assets/nl02/&mode=packet-up&type=xhttp#@NOFILTERING2🇩🇪
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#@FarazV2ray
 vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@92.118.206.218:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dur.sky-vault.top&sid=3cbc3d737fb9c4af#🇨🇦 @EXPRESSVPN_420

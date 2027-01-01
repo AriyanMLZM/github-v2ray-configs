@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@169.197.141.37:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🎉94@oneclickvpnkeys
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080
 trojan://mitivpn@216.24.57.18:443?type=ws&security=tls&path=/31642/mitivpn&host=www.clouds.lifestyle&sni=www.clouds.lifestyle&alpn=h3,h2,http/1.1&fp=chrome&insecure=1&allowInsecure=1#@vasl_bashim
 vless://5b754a1a-11aa-4df9-a8ba-44af9a579fe1@2.56.172.228:8443?security=reality&encryption=none&pbk=MjRaYQ5TjfU2rfHxVQ2Sa4nXRHHvsMvi3DW-x09n8Ts&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=poland.b2ai.top#@Tarkahodeh 🏴󠁧󠁢󠁷󠁬󠁳󠁿
@@ -83,3 +82,4 @@ vless://e2532983-7b0e-4210-d4a3-0c1984648fec@[2a01:4f8:1c1b:1635::1]:2080?encryp
 vless://3d4ea5b8-501a-426c-8ba3-554e089bc1d9@cart.ankerios.ir:8443?security=none&encryption=none&host=tgju.org&headerType=http&type=tcp#⚡Telegram =@CUSTOMVPNSERVER
 vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJULm1lL1Zwbl9NYWZpYSDwn4e68J+HuCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIifQ==
 vless://43435b47-d554-418d-b858-efa9a345bf32@panel.programming-gaming.com:44761?security=reality&encryption=none&pbk=jPl1vHqOmMF0nreyfJUb6zJq_x1rU9RgdzbmhNwsRnQ&headerType=none&fp=chrome&spx=/&type=tcp&sni=www.tesla.com&sid=2c#@bored_vpn
+vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#@meliproxyy

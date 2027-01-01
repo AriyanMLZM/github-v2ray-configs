@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@202.50.253.87:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🎉35@oneclickvpnkeys
 vless://4fdec620-73bb-40a7-a8d5-2570a59f1832@45.197.134.49:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=storage.yandex.net&pbk=8qHRGcCezzSu4S-Cz9l19BNRLWm4MkaSwZV3dNrLEwc&sid=d515d6cfdfe60b02&type=tcp&headerType=none@VPsave#@VPsave
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#@v2rayng3
 vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@188.114.97.6:2086?ed=2560&eh=Sec-WebSocket-Protocol&encryption=none&host=zb1zi.s3nx.dyz.hh.vavava.kdns.fr&path=%2F&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
@@ -82,4 +83,3 @@ vless://44eae030-290b-4083-8102-6f8bab05701b@104.16.10.121:443?path=/&security=t
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0Mjg3NzQ3NTk5NzU@34.96.133.153:30334#🇭🇰1@shadowsockskeys
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.178.94:19999#⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 ss://YWVzLTI1Ni1jZmI6VmNGdXlYdk5EMnlRV1NGWQ@213.183.63.60:9054#⚡03 | ⚡Telegram = t.me/ex_proxies
-vless://5a87dc2f-3673-4a0f-a2f4-5e3bb90cda56@104.19.222.91:2096?encryption=none&security=tls&sni=c1.arvnovin.cv&alpn=http/1.1&fp=chrome&type=ws&host=c1.arvnovin.cv&path=/assets/v2/sync&headers={  "Host": "c1.arvnovin.cv"}#🇩🇪All² | @BigSmoke_Config

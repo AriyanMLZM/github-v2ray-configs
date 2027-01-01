@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=45.145.56.78#@hopev2ray❤️
 vless://b37f0ada-79ea-4bf6-9bfd-858e8ff7e6c4@vip.black-tuunel.shop:443?path=/Black-tunnel&security=tls&encryption=mlkem768x25519plus.native.0rtt.TXURi8qAdA9a-7P6EZPsUROkL_jx5DRQTOHg8HLNmRY&insecure=0&host=vip.black-tuunel.shop&fp=chrome&type=ws&allowInsecure=0&sni=vip.black-tuunel.shop#🔰 @prrofile_purple (تلگرام)
 vless://4200af57-0d8b-4519-b031-4ef46d4017da@193.151.134.39:1000?security=none&encryption=none&headerType=none&type=tcp#@V2rayNPVTConfig
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.79:19999?#✅  @vistav2ray کانال ما ✅
@@ -82,4 +83,3 @@ ss://YWVzLTI1Ni1nY206bEdxczk1UWtGSG8yTlY@141.164.45.187:5498#%3E%3E%40shadowprox
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.194:19999#برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.189:5555#🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.85.175:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
-vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&security=reality&sid=35743ad235e9b7aa&sni=6eceedt.tr2.safetunn.shop&type=tcp#🎉93@oneclickvpnkeys

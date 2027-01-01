@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7@usir.vgs.net.tr:443?mode=auto&path=/requestdatasources&security=tls&alpn=h2,http/1.1&encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&extra={"xPaddingBytes":"100-1000"}&insecure=0&host=usir.vgs.net.tr&fp=chrome&type=xhttp&allowInsecure=0&sni=digikala.vgs.net.tr#@proxy_online_net
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.20:23576?encryption=none&flow=xtls-rprx-vision&fp=&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3ANL
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@vmess_ir
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.134.135.225:22222?encryption=none&security=none&type=tcp#🇬🇧GB-🚀@VPNine1
@@ -502,4 +503,3 @@ vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGViXHVkODNjXHVkZGY3IEpvaW4rVGVsZWdyYW06
 vless://252f7811-d86f-4dc2-97e0-83d3172ef4b8@23.237.192.18:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=NvvQrD-Febpqip-6DM7al1RrjlwMzlEJzxCjtlgcu3Y&security=reality&sid=b9ab7b4fadce963c&sni=edge-us2.mystatic-cdn.ru&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3AXX
 vless://b2d2454a-3120-448e-8f5c-2cc02b9c39d8@3.164.159.128:443?allowInsecure=1&alpn=h3&encryption=none&fp=chrome&host=cf15.gedipo.cyou&mode=packet-up&path=/api/sync/v3&security=tls&sni=cf15.gedipo.cyou&type=xhttp#@V2ray_confiig
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.46:5555#T.me/Vpn_Mafia 🇯🇵
-vless://8d1e0577-bfcb-4cbd-91c0-1f8788d4ba44@sg10.levikogjgfdd.ir:443?security=reality&encryption=none&pbk=rJ-aDop3jUC-FzyETfI2uDSXQ659PFlehr7XWm5Cm0A&host=Telegram-Leviko_v2ray&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=fe1a104caf309f5a#@leviconfigs🪐-16

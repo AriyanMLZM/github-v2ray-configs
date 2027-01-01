@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://fb7c8fef-21bb-45cd-9639-1213763de788@62.238.75.34:443?security=tls&encryption=none&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.73.190.109.65.clients.your-server.de#@VPsave
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.36.89:19999#@meliproxyy
 vless://XpnTeam-70@199.232.78.160:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=Appxdn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@leviconfigs🪐-6
 vless://94d7cfe1-791e-4985-9631-29c50a9e5850@116.202.176.53:8443?alpn=h2,http/1.1&encryption=mlkem768x25519plus.native.0rtt.oK_7AP4RHJTvWM_8_hhNe0vMKouW-D3easaoAVJ4WmE&fp=chrome&headerType=http&host=tgju.org&path=/@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---&pcs=9a66db2dbe0b42dcd35c80db19f15d9d0953a5a854d8a1cadc12bebcf7bea436,97658de8c68dfa98ace1e5028a63d54a1aae911b3e21471076c6850cd08cbab4,0fc0901cca2bae9e9fdbb02d50d02f1094f7b36672086991b9e897626dc485f0,ee5f7abd6981bb0255632cd8f49283451b4b18844d12040b44ee00f07b8fe2c6&security=tls&sni=static.101.15.18.78.clients.your-server.de&type=tcp#@TurboConfigs🇩🇪
@@ -502,4 +503,3 @@ vless://484d6ef7-e018-4ca3-bb9d-ce05f47f4c7a@146.75.117.242:443?path=/ws&securit
 vless://47ac34ba-cbf3-42c0-8c36-8d43bab5df6a@47.254.173.61:443?security=reality&encryption=none&pbk=5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=ed01ae834922b965#Tel-@ProxyMtAlpha🙂‍↔️ 6
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.251:19999#@ICV2RAY
 trojan://humanity@104.18.9.83:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0#Telegram:@v2rayng3
-vless://67289a8d-0af5-40cb-84ba-8574bf65650e@de-tube-02.wl-hub.stre4m.net:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#@V2ray_Alpha⛪ 3

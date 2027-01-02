@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://5d785463-373f-468c-a479-eeaad63e3c57@VO.XORFUNO.IR:2096?encryption=none&security=tls&type=xhttp&headerType=none&path=/&host=f1.speedovv.shop&mode=stream-up&extra={"xPaddingBytes":"100-1000","xPaddingObfsMode":true}&sni=irsil3.wannexo.ir&fp=chrome#@filembad
 vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?encryption=none&security=none&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3AIT
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.233.36:19999#%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.36-0326
 vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws95-03d6.ir-learn.com#برای اتصال دائمی جوین شو🛸 TelegramID ⌲Express_freevpn 🪩
@@ -83,3 +82,4 @@ vless://083399de-c587-47b3-aa4b-7ae55e40d68f@193.151.133.114:1000?security=&encr
 vless://62cd6e5a-f41a-462a-8df9-31ab0ef75e46@minimize-evenness.cdn-content.com:443?path=/ws&security=tls&alpn=http/1.1&encryption=none&host=minimize-evenness.cdn-content.com&fp=chrome&type=ws&allowInsecure=0&sni=minimize-evenness.cdn-content.com#@monix_shop8 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.27:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.27-0177
 vless://8673eeae-6eb2-4161-bc64-eae476d74990@sg-sg-003.superfast-vpn.com:443?security=reality&encryption=none&pbk=_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=2a51b55c#🇸🇬04 | ⚡Telegram = t.me/ex_proxies
+vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?path=/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=aws23-5f99.ir-learn.com&fp=chrome&type=ws&allowInsecure=0&sni=aws23-5f99.ir-learn.com#Channel : @Daily_Configs

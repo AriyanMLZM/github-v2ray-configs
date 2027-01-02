@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.178:8080#@meliproxyy
 vless://1d00151e-a3c7-479a-877a-0aac4011c6cb@51.24.252.205:443?encryption=none&path=/Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw&security=tls&sni=aws94-bffb.ir-learn.com&type=ws#🎉92@oneclickvpnkeys
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.89:19999#filembad-48
 vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?path=/hag&security=none&encryption=none&host=dqui7e5fwurxg.cloudfront.net&type=ws&sni=aisplay.ais.co.th#V2raySamanbot
@@ -83,3 +82,4 @@ vless://048eccb7-16a1-4f33-9001-0094f582c8cf@gr.rgtacloud.ir:2010?security=none&
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.75.134:443#@MigMigVPNSHOP
 vless://ecd01b9c-8172-41a4-be72-6167fd7d932d@104.19.140.106:443?path=/139.99.124.165=443&security=tls&encryption=none&insecure=1&host=afrcloud1.c01.kr&type=ws&allowInsecure=1&sni=afrcloud1.c01.kr#Arshiavpn12
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.9-0176
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=/?#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Telegram 👉🏼 @planB_net  • 07

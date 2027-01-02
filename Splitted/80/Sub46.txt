@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.101.201:19999#Tel-@ProxyMtAlpha🎢 9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.54:19999#%F0%9F%87%A7%F0%9F%87%B7BR-151.244.213.54-0343
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dHltN2t1ZnZzY2RwMHV5@185.230.137.193:8443#🇳🇱 🎄@shadowsockskeys
 vless://f8f6509a-dd01-4474-88ba-6ff51d499989@176.117.107.147:4030?security=none&encryption=none&host=tgju.org&headerType=http&type=tcp#🇮🇷IR-🚀@VPNine1
@@ -83,3 +82,4 @@ vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=realit
 vless://c5fdc4c7-d70b-459c-a26a-3c74a66dfd95@ZO.XORFUNO.IR:2083?mode=stream-up&path=/&security=tls&encryption=none&extra={"xPaddingBytes":"100-1000","xPaddingObfsMode":true}&fp=chrome&type=xhttp&sni=irsil1.wannexo.ir#🇮🇷256837 | ⚡️Telegram = t.me/SOSkeyNET
 vless://1f5cef06-38a8-4e91-9f67-7a42dd4de5f4@185.42.212.148:30570?encryption=none&security=reality&sni=www.google.com&fp=chrome&pbk=Km-oW_i8bF01jJJN8D5nAkDCB8DZ0fkzUvCyTBxmV2I&sid=f239a08a&type=tcp&headerType=none#🇮🇷256699 | ⚡️Telegram = t.me/SOSkeyNET
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.123.122:19999#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.94.107:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#@Selinc

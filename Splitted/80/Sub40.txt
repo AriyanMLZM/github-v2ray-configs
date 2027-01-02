@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?path=/Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws32-6220.ir-learn.com# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.194-0235
 vless://47e5a966-f2a3-4dd2-a335-77e581bb3bfe@103.41.7.33:2298?security=reality&encryption=none&pbk=vg3cqgYLLla-tIFMqeLoGn5p4b5POmS4x5sPSBToHE8&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=ded48887dd6ed070#Tel@MARAMBASHI 💟
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@169.197.141.37:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🎉94@oneclickvpnkeys
@@ -83,3 +82,4 @@ vless://3d4ea5b8-501a-426c-8ba3-554e089bc1d9@cart.ankerios.ir:8443?security=none
 vless://43435b47-d554-418d-b858-efa9a345bf32@panel.programming-gaming.com:44761?security=reality&encryption=none&pbk=jPl1vHqOmMF0nreyfJUb6zJq_x1rU9RgdzbmhNwsRnQ&headerType=none&fp=chrome&spx=/&type=tcp&sni=www.tesla.com&sid=2c#@bored_vpn
 vless://7a629a11-b75a-4889-957d-dc0987a73a19@188.114.97.6:2086?encryption=none&host=jimifree.jimshofree1.workers.dev&path=%2FeyJqdW5rIjoieVMzbmVFWlBsd3prIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMjYwMjpmYzU5OmIwOjY0OjpdIl19%3Fed&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
 vless://9dd38d60-e683-47c6-bd53-d71bdfee78f3@179.43.187.67:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=portal.mavexa.ir#@VPsave
+vless://96acd1f8-8225-4694-82ec-7018285c800d@38.244.25.89:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8&sid=4786fc78d7727096#⚡05 | ⚡Telegram = t.me/ex_proxies

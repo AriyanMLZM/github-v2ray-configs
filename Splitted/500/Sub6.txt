@@ -199,7 +199,6 @@ vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9z
 vless://456f5b41-469e-4db8-b692-4c6ce4c9108d@robin.wingerdt.org:64815?mode=auto&path=/&security=reality&encryption=none&pbk=59Fl4mMEYwB2pOcBZzX4Bdd0OA4xG8BXjd73RtER_QQ&fp=chrome&type=xhttp&sni=radar.arvancloud.ir&sid=16fbfc284dcf4954#@VPsave
 vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#@ConfigV2RayNG
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@57.128.141.208:19999
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080?type=tcp&headerType=none#
 vless://63c3eab5-4333-463c-aaff-e2b1dfbadad5@13.61.204.146:443?path=/Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws92-a1f3.ir-learn.com#@V2ray_confiig
 vless://5c262cce-e978-7a7f-19fb-1819e7e1a74e@multipanel-production-c545.up.railway.app:443?encryption=none&security=tls&sni=multipanel-production-c545.up.railway.app&fp=chrome&alpn=http/1.1&type=ws&path=/ws/5c262cce-e978-7a7f-19fb-1819e7e1a74e&host=multipanel-production-c545.up.railway.app#کانال @FaultPass
 vless://chudlifeview@31.15.17.114:8443?security=reality&encryption=none&pbk=4Ia-5LZG79Fmj8k4Gmz6QLlkQrVhSJsHDrQwIwq6nXo&headerType=none&fp=chrome&spx=/b4d7a9f83d83940&type=tcp&sni=blog.api.www.cloudflare.com&sid=5e6e64e945#@bored_vpn
@@ -503,3 +502,4 @@ vless://64b73520-b1f0-482d-8abd-3e3e4f030f98@31.76.104.239:24443?security=realit
 ss://YWVzLTI1Ni1jZmI6UzJ6RHl5UGNtWk4yaDhFQw==@217.30.10.44:9076#🇵🇱03 | ⚡Telegram = t.me/ex_proxies
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.121.43.231:19999#@vasl_bashim
 vless://c19792e9-66de-4b5b-90ba-4fc939e70e5d@81.12.34.37:4064?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.nvidia.com&fp=chrome&pbk=cpl6BMRNLpFY6SsdOMPGasfzSYQpxx2gS-4R5zqmIjM&sid=628c94eb&type=tcp&headerType=none#Channel : @Daily_Configs
+vless://d7ff1a6d-529e-4260-aa46-3c8a7fd681f4@178.72.167.151:443?mode=auto&path=/eCuiEa7kedJ1UIGB3Gbgdt3XeUd&security=reality&encryption=none&pbk=54p7hD_YYV5f2ATL7rTBk4NG_KhStO76-1_tSKmXah8&host=2gis.ru&fp=chrome&type=xhttp&sni=2gis.ru&sid=d45603#@hopev2ray💛

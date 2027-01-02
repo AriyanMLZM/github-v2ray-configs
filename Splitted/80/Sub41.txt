@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://96acd1f8-8225-4694-82ec-7018285c800d@38.244.25.89:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8&sid=4786fc78d7727096#⚡05 | ⚡Telegram = t.me/ex_proxies
 vless://c70ddc43-3031-4594-b4fc-aa4d4681754a@185.143.233.235:2087?encryption=none&security=tls&type=ws&headerType=none&path=/&host=de2.faso-gafe.ir&sni=de2.faso-gafe.ir&fp=chrome#🇮🇷IR-🚀@VPNine1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.5.163:19999#%F0%9F%87%BA%F0%9F%87%B8US-152.233.5.163-0170
 vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@45.15.152.212:443?security=reality&encryption=none&pbk=QuzyzyxKkPes6-qjTKVwg7_-7zpO8jFaagxCm-Or3hE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi-343-0jyo.tunel-to-russia.site&sid=3bd77238ca292d6e&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#Telegram 👉🏼 @planB_net  • 04
@@ -83,3 +82,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8
 vless://be3960db-f339-0065-be7b-c1a130601141@213.193.255.206:443?security=reality&encryption=none&pbk=fYAeaCv2jMnzpu7WzQmx38eBRW43kEfpUqj_RwnVnEA&host=/?BIA_TELEGRAM@leviconfigs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gb.cdn.cachefleet.com#@leviconfigs🪐-29
 vless://8673eeae-6eb2-4161-bc64-eae476d74990@sg-sg-003.superfast-vpn.com:443?security=reality&encryption=none&pbk=_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=2a51b55c#🇸🇬05 | ⚡Telegram = t.me/ex_proxies
 vless://e5cc16a6-ea42-46b2-82ae-ad2157e1641b@172.64.150.28:2082?path=/fp&security=none&encryption=none&host=hhlfy.twiladaphne.ndjp.net&type=ws#Telegram:@v2rayng3
+vless://bbfd1f68-ec64-452f-8404-9e2bcf1df951@138.124.60.146:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=mJ-0fJDvKp0rhuyUvs1bw4RasRRM-BEOAl9iAZ8gXy0&security=reality&sni=usa.oblaco.bet&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3AUS

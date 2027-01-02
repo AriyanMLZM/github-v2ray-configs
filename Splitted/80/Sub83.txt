@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://06285b43-b428-4512-9e49-715154406d4a@bl2-mwscloud.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=bl2-mwscloud.msemse.ru&fp=chrome&pbk=0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4&sid=165392389d994467&type=tcp&headerType=none#Channel : @Daily_Configs
 vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@leviko-nl1622.shopingggg.ir:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.asus.com&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&sid=b79e34c67850ba15&type=tcp&headerType=none#Channel : @Daily_Configs
 vless://e0d32158-891e-41b0-9320-42ef9d51092d@dl.tak2.uploadeliasiran03.ir:8443?security=reality&encryption=none&pbk=9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=39b301abbc615e74#@Capoit
 vless://37d5517c-c793-4d5b-a0d4-52b7f0fc3d56@pnldir.connectads.ir:2089?security=reality&encryption=none&pbk=W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&sni=www.apple.com&sid=f6a7b8c9#@B2Hub
@@ -37,6 +38,7 @@ vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=/vles
 vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoicmF3IiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQENvbmZpZ1YyUmF5Tkcg8J+HuvCfh7giLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#@ConfigV2RayNG
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.101:19999#configraygan
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.202:8080#%D8%AF%D9%86%D8%A8%D8%A7%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D9%82%D9%88%DB%8C%20%D9%87%D8%B3%D8%AA%DB%8C%E2%9D%93%D8%A8%D9%87%20%D8%A7%DB%8C%D9%86%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D9%88%D8%B5%D9%84%20%D8%B4%D9%88%20%D9%88%D8%B3%D9%BE%D8%B3%20%D8%A7%D8%B2%20%D8%B7%D8%B1%DB%8C%D9%82%20%D9%84%DB%8C%D9%86%DA%A9%20%D8%A7%D9%87%D8%AF%D8%A7%20%D8%A8%D8%A7%D9%84%D8%A7%DB%8C%20%D8%B5%D9%81%D8%AD%D9%87%20%D8%B9%D8%B6%D9%88%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%D9%85%D9%88%D9%86%20%D8%B4%DB%8C%D8%AF
 vless://a3a26b69-84b3-4355-af99-64962794f5e3@77.112.179.209:443?path=/Cpanel/Api/Logs/key=k8cw23t17jcly5pszjw7f1uf073k8cvpihnbfbxftsvaludehjobffxeuqnebd9s&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws25-1c33.ir-learn.com#@VPsave
 vless://43488128-319e-f480-64ea-0acdc712e2a8@51.255.71.16:443?security=reality&encryption=none&pbk=ZnlCl_Jc2dV5-KK_ymmMcEDoe5lPyZ-5z_LGMRoiNTU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.booking.com&sid=b87063a35aaa942e#TEL;Father_vpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.219.151.70:19999#@VPsave
@@ -79,7 +81,5 @@ vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9z
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.101.201:19999#IRAN_V2PING@
 vless://4eb6facf-58d3-4fd9-8fe7-e98f24e47c55@nokia.samesung.tr:8080?security=&encryption=none&headerType=http&type=tcp#🇳🇱 | 𝗡𝗘𝗧𝗛𝗘𝗥𝗟𝗔𝗡𝗗𝗦 | 𝗦𝗢𝗦 🚨
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.234:19999#@filembad
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#@VIPV2rayNGNP5
 vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv4.zedmodeonfu.cyou:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM--ZEDMODEONVPN--ZEDMODEON--ZEDMODEONVPN--JOIN--ZEDMODEONVPN--ZEDMODEON-CHANNEL--ZEDMODEONVPNed=2048&security=tls&alpn=h2&encryption=none&insecure=0&host=agatha.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com#configraygan
 vless://88e0912f-a80d-5781-b0a4-62bc8d664258@65.109.209.69:9443?encryption=none&fp=chrome&security=tls&sni=s.vnexjet.ir&type=tcp#@VPsave
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080#TEL;Father_vpn

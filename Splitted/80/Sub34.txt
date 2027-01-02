@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?encryption=none&type=ws&path=/yay&host=d37bawnvqx75hf.cloudfront.net#@meliproxyy
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.191.111.9:19999#%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.9-0215
 vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=aws95-03d6.ir-learn.com#@ICV2RAY
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNR1U0WmpWa01HTmhZMlkzWXpNME5tSXhNRGd5TkRRNU9HVmpaalkyWTJZPQ@144.24.226.223:61312#🇬🇧139861 | ⚡️Telegram = t.me/SOSkeyNET
@@ -82,4 +83,3 @@ trojan://mitivpn@167.82.76.7:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshod
 vless://9c335d0c-7150-45e4-bde4-cb5da62ec219@xray1-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#برای اتصال دائمی جوین شو🕸 𝗧𝗘𝗟𝗘𝗚𝗥𝗔𝗠 ⌲Express_freevpn 🪩
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.63:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.63-0178
 trojan://mitivpn@cdn.deep-seek.website:443?type=ws&security=tls&path=/31642/mitivpn&host=www.clouds.lifestyle&sni=www.clouds.lifestyle&alpn=h3,h2,http/1.1&fp=chrome#🌍255953 | ⚡️Telegram = t.me/SOSkeyNET
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#V2raySamanbot

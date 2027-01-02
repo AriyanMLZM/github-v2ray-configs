@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://4510982e-27aa-42ec-b7b8-22e6b7d345ca@kwkwkwkw.captain-na.com:29083?security=reality&encryption=none&pbk=TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU&host=www.google.com&headerType=http&fp=chrome&spx=/&type=tcp&sni=www.google.com&sid=e38d74e1#@V2ray_confiig
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.19.28.118:19999#@hex_proxy ²
 vless://62889ef3-ff14-4931-b612-726ba602796c@webshecan.webredirect.org:2087?type=tcp&security=reality&fp=chrome&pbk=2M6UwPCIFyRuf41xzoiHRo_5DUDNBs8lfe-sK3c8-Dw&sni=www.speedtest.net&flow=xtls-rprx-vision&sid=53242a95&spx=/#@WebShecan-28Mordad-1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.116.32.18:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
@@ -82,4 +83,3 @@ vless://81c00a21-0f6f-4de0-949c-2a119f7f1635@13.33.53.42:443?alpn=http/1.1&encry
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.145:19999#%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.145-0252
 vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@5.175.161.102:443?mode=stream-up&path=/qx7m2d&security=reality&encryption=none&pbk=x3hvcm2GsiqkNhYvWkqYSNU2e48z-FwE6DerH4N8qEA&type=xhttp&sni=d2.source-open.cc#خرید اشتراک اختصاصی @MDvpnSECBot
 vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?encryption=none&security=tls&sni=aws12-4383.ir-learn.com&alpn=http/1.1&fp=chrome&type=ws&path=/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&headers={  "Host": ""}#🇩🇪All⁷ | @BigSmoke_Config
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵

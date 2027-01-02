@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://eab7ba22-54cc-4d8a-984d-0d055eb62819@sr7.qevnora.site:443?security=reality&encryption=none&pbk=t5dTj3Sk5wZkAJGqzdG2xZID-LqOxzHhdck2oqGd5mw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=g7.qevnora.site&sid=833b825b75344057#%F0%9F%8E%81%20%DB%B1%20%DA%AF%DB%8C%DA%AF%20%D9%87%D8%AF%DB%8C%D9%87%20%D9%81%D9%82%D8%B7%20%D8%A8%D8%A7%20%DB%8C%D9%87%20%DA%A9%D9%84%DB%8C%DA%A9%20%D8%B1%D9%88%DB%8C%20%D8%B9%D9%84%D8%A7%D9%85%D8%AA%20%E2%86%97%EF%B8%8F%D8%A8%D8%B2%D9%86
 vless://--DIGiV2RAY---@185.146.173.59:80?path=/Digiv2ray-&security=none&encryption=none&host=digi--v2raycncfs.RadioTeHran.oRG.&type=ws#MTN
 vless://--DIGiV2RAY---@discord.gg:80?path=/Digiv2ray-&security=none&encryption=none&host=ædígí.RadioTeHran.oRG.&type=ws#MCI
 vless://-DIGiV2RAY@185.146.173.59:80?path=/Digiv2ray-&security=none&encryption=none&host=digi--v2raycncfs.RadioTeHran.oRG.&type=ws#MTN

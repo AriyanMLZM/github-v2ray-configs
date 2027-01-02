@@ -24,9 +24,9 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://2b565599-2c23-4e91-9038-89e8d0b5a06f@185.156.72.173:32631?security=reality&encryption=mlkem768x25519plus.native.0rtt.zdVkYPbFGhWBw9DUHn15qeVEyWS285XRAHQBTkMyzEE&pbk=HqaQdD7buKSTfjnVRkurgqFEeP-C8q7HlXk5iMpanyY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=77da2204487a7e19#@EXPRESSVPN_420-8
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.207.224:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.213.46:19999?spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#@B2Hub
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@149.50.214.5:19999#%40V2rayng_Fast
 vless://7b7f5625-eb06-41c0-8ce0-8c771efa0f17@as2.mefozia.com:443?security=tls&type=ws&headerType=&path=/ws/a6114f515aba7b73&host=trcdn.foxmeosh.com&sni=trcdn.foxmeosh.com&fp=chrome&alpn=http/1.1#🇮🇷IR-🚀@VPNine1
 vless://57ae2ef6-2aef-0002-b0c1-b8c9d4dfc233@5.129.198.223:443?mode=auto&path=/api/v3/updates&security=reality&encryption=none&pbk=MiyOBOmkjV9uSx-oM1Aoq9JgIXKjAgvXceTNgSeBvRk&fp=chrome&type=xhttp&sni=cdn-tw-msk-mishka.attention-game.ru&sid=d8c870848236fa69#@Tarkshodeh 🇮🇴
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.211:19999#%E2%9C%85%40vmessprotocol
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#@FarazV2ray
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.181:443#♾️𝗝𝗼𝗶𝗻➠🆔️ @ATLAS_V2VPN | 733
 vless://95d05447-6be9-4aa0-80ce-9fcdd01fbd8f@89.208.255.196:10443?security=reality&encryption=none&pbk=GVygZHGegRCVYmBXbLhcfmWIAaX7prBktsAdelXJ_UU&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com#@monix_shop8 🇷🇺

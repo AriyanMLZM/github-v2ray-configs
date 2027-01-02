@@ -3,8 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://1077ae5b-668f-7bbc-c822-5ba7f17cae85@fastlynews2.zefmul.ir:443?vcn=office.net&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&alpn=h2&fp=chrome&type=xhttp&sni=office.net&mode=auto&path=/&security=tls&encryption=mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI&extra={"xPaddingBytes":"32-256","scMaxEachPostBytes":32768,"scMinPostsIntervalMs":5,"scMaxBufferedPosts":30}&insecure=0&host=josephine.global.ssl.fastly.net&allowInsecure=0#@appsooner کانال تلگرام 🕊️
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.7.16.228:19999#@ICV2RAY
 vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#@V2ray_Alpha🥒 5
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.79:19999?#Channel : @Daily_Configs
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@FarazV2ray
@@ -38,7 +36,6 @@ vless://3d15500f-f7f9-4ae0-a5f9-10df9ce32083@5.78.48.21:39824?security=&encrypti
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk#@appsooner کانال تلگرام 🕊️
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@leviko-nl1333.shopingggg.ir:8080#@ConfigV2RayNG
 ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.61:8080#@ConfigV2RayNG
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpyNWk4NDlvN3hkbWx6c3ls@[2001:41d0:701:1100::a8a5]:8080?type=tcp#DE-SS-IPv6
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.201:19999#@ConfigV2RayNG
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.19.28.118:19999#@ICV2RAY
 vmess://eyJhZGQiOiI2Ni4xNjMuMTE0LjIzMyIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxMjcwIiwicHMiOiLimqEwMiB8IOKaoVRlbGVncmFtID0gdC5tZS9leF9wcm94aWVzIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
@@ -83,3 +80,6 @@ vless://14b48651-3738-4926-bc09-4c04e87ff80b@5.175.249.149:443?mode=stream-one&p
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#@V2raySaman
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MmQ5NGFkZTE4MzZlYzQwMjRmN2I2YWJiNjc2NWEwMA==@201.11.239.224:1443#🇺🇸 t.me/V2rayngVPN
 vless://7f116341-0109-4266-875b-828176e74040@109.176.202.7:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=id-nl-01.mintrocket.org&fp=chrome&pbk=XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q&sid=fee1f986a72444db&type=tcp&headerType=none#✅  @vistav2ray کانال ما ✅
+vmess://eyJhZGQiOiIxNzIuNjcuMTUzLjEyNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJARVhQUkVTU1ZQTl80MjAiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
+vless://7536801d-8b86-4063-8ea4-107350dcbfd5@157.180.94.33:8880?type=grpc&serviceName=@cephalon_ai_bot&authority=@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala&security=none#🚸 Cephalon_ala-[16]
+vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@132.243.74.237:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=hyspera.embercascade.org#@B2Hub

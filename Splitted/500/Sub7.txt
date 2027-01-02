@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.80.18:443#vpnbaz
 vless://16569657-116c-46ed-8920-758ab8abaac4@62.238.60.118:2096?security=reality&encryption=none&pbk=jqDgERbgQ5DVnJvw4p_j8XnM4GXUSXvPEn2t0TOtMms&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=50797b67f581e453#@leviconfigs🪐-9
 vless://7b13dd68-32ad-46f6-8f44-a5d9fdeac871@myweb-production-b72f1c6b.up.railway.app:443?path=/api/v2/telemetry/socket/5fba21f9-3eb5-4425-a646-e156ef9e1df2?ed=2560&security=tls&alpn=h2&encryption=none&insecure=0&host=myweb-production-b72f1c6b.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=myweb-production-b72f1c6b.up.railway.app#@UnboundWave🇳🇱
 trojan://humanity@185.225.68.232:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#@Tarkshodeh 🇺🇲
@@ -38,7 +37,6 @@ vless://73e61d86-b9ae-4691-8769-3e7676bc42ba@172.67.187.188:2083?path=/speedtest
 vless://04fa7947-c1e9-4739-898b-1c5236851277@44.221.106.173:52784?security=reality&encryption=none&pbk=TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8&headerType=none&fp=chrome&spx=/77d2e1a54494893&type=tcp&sni=wwwqa.microsoft.com&sid=972f#@VPsave
 vless://a8e3155b-ceb1-4fcb-bc0c-2e77ec005401@88.216.220.88:443?mode=gun&security=reality&encryption=none&pbk=q3kOYHdjmqWLLYj8oikvna1bTjofk45ktegGaJE611g&type=grpc&serviceName=api.v1.StreamService&sni=files.noneok.com&sid=d3b394558cfe0266#@v2rayng3
 vless://8230fa43-a36c-4b8f-f3c5-3cc8e8fc1999@104.16.68.38:8080?path=/?ed=2048&security=none&encryption=none&host=b2.iraniancp.click&type=ws#🔺@DemonVpn🔻
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozOTJqOGYyYnk2dmppMTI1@[2001:41d0:601:1100::4c4e]:8080?type=tcp#PL-SS-IPv6
 vless://b4edb80a-7720-43fa-b02f-a4bfd1b484ff@t.m.servergod2.loves-beer.com:22280?security=reality&encryption=none&pbk=hJh4vPMyr6OAi7t5WTOVuLNQeg6bvo1yCzmkQxo9aDs&headerType=none&fp=chrome&spx=/rWzUkwzSbam9FMt&type=tcp&sni=www.handle.com&sid=febf58d0#[31053] - Telegram : @V2All
 vless://44eae030-290b-4083-8102-6f8bab05701b@104.16.10.121:443?path=/&security=tls&encryption=none&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104","1"],"delays":["0"],"maxSplit":"0"}},{"type":"fragment","settings":{"packets":"1-1","lengths":["114","1"],"delays":["1"],"maxSplit":"11"}}]}&insecure=0&host=cfvvv-ev1.pages.dev&type=ws&allowInsecure=0&sni=cfvvv-ev1.pages.dev#@Tarkshodeh 🇮🇱
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0Mjg3NzQ3NTk5NzU@34.96.133.153:30334#🇭🇰1@shadowsockskeys
@@ -158,7 +156,6 @@ vless://3d15500f-f7f9-4ae0-a5f9-10df9ce32083@5.78.48.21:39824?security=&encrypti
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk#@appsooner کانال تلگرام 🕊️
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@leviko-nl1333.shopingggg.ir:8080#@ConfigV2RayNG
 ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.61:8080#@ConfigV2RayNG
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpyNWk4NDlvN3hkbWx6c3ls@[2001:41d0:701:1100::a8a5]:8080?type=tcp#DE-SS-IPv6
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.201:19999#@ConfigV2RayNG
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.19.28.118:19999#@ICV2RAY
 vmess://eyJhZGQiOiI2Ni4xNjMuMTE0LjIzMyIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxMjcwIiwicHMiOiLimqEwMiB8IOKaoVRlbGVncmFtID0gdC5tZS9leF9wcm94aWVzIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
@@ -503,3 +500,6 @@ vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.97:23576?encryption=none
 vless://a5842ead-4a3a-48fb-8bf8-40b8cabcb948@3.69.57.134:443?path=/Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws100-e525.ir-learn.com#برای اتصال دائمی جوین شو🎐 TelegramID ⌲Express_freevpn 🪩
 vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkNoYW5uZWwgOiBAcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMU5kcUNLNXdQN1VDNE1kNGFScA@43.173.115.131:36666#@ConfigV2RayNG
+vless://3a87ed61-c186-4feb-b3fc-d9da4f31842f@connection.qd.je:40443?path=/joker&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=UzKqChVo3.DoGbLuEs.iR&type=ws&allowInsecure=0&sni=UzKqChVo3.DoGbLuEs.iR#Channel : @Daily_Configs
+vless://a8d41546-37ba-4be7-b466-a6b4075650ca@01--ir.napsternetx.ir:1014?mode=stream-up&path=/assets&security=&encryption=mlkem768x25519plus.native.0rtt.R9j5g75DV8zcpqID3zCuG7yb1frQjYlt0UC5a_fwTRA&extra={"sessionIDKey":"100-1000"}&host=skyroom.online&type=xhttp#•🇹🇷 ترکیه نیم بها•
+vmess://eyJhZGQiOiIxODguMTY1LjYxLjY4IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImIwOWIxMTFlLWY0MWMtNDE0NS04M2M5LTAyOTAyN2E1YTc0NSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjI2MTI2IiwicHMiOiJATkVUTWVsbGlBbnRp8J+RiPCfj7vwn5GI8J+Pu9iz2LHZiNix2KzYr9uM2K8g2K/Yp9iu2YQg2obZhtmE8J+lgOKdpCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIn0=

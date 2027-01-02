@@ -3,6 +3,12 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.193-0245
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#@FarazV2ray
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#Channel:@v2rayng3
+vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv4.zedmodeonfu.cyou:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN=2048&security=tls&alpn=h2&encryption=none&insecure=0&host=janet.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com#@VPsave
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.74:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.74-0337
+vless://AlfredConfig@104.17.107.134:443?path=/?ed=2048&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=alfi.yas-nowin.ir&fp=chrome&type=ws&allowInsecure=0&sni=alfi.yas-nowin.ir#Alfred_Config
 vless://ef8ced2d-38a2-456a-95bc-a4b4ffebf097@108.165.164.112:9443?security=reality&encryption=none&pbk=z3RLIQX-j_dCv4yBY0nKm5Kg0HQ5vaJ4PnnH9z7WME4&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=24ac30913687cca6#Tel@MARAMBASHI 🇸🇪
 vless://45e66283-51ea-4184-8104-bef27b73b989@38.17.64.132:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#Tel@MARAMBASHI 🇩🇪
 vless://b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7@usir.vgs.net.tr:443?mode=auto&path=/requestdatasources&security=tls&alpn=h2,http/1.1&encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&extra={"xPaddingBytes":"100-1000"}&insecure=0&host=usir.vgs.net.tr&fp=chrome&type=xhttp&allowInsecure=0&sni=digikala.vgs.net.tr#@proxy_online_net
@@ -77,9 +83,3 @@ vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:8443?mode=packet-up&pa
 vless://dd31a357-170a-4533-b347-12f38fa462ba@guessable-turnpikes.cdn-content.com:443?path=/ws&security=tls&encryption=none&insecure=0&host=guessable-turnpikes.cdn-content.com&fp=chrome&type=ws&allowInsecure=0&sni=guessable-turnpikes.cdn-content.com#🇺🇸US-🚀@VPNine1
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.223:8080#@ConfigV2RayNG
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@140.150.199.42:19999#%E2%9C%85%40vmessprotocol
-vless://a74099c6-2d46-42f7-b117-cc7ffaf09e63@139.28.98.115:443?security=reality&encryption=none&pbk=uMDJI4EuoKDaY6cCu26RACdCtBnN9DFq0JyhEZMdGhg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com#🇳🇱139851 | ⚡️Telegram = t.me/SOSkeyNET
-vmess://eyJhZGQiOiIxMDQuMjEuMTUuMjUxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImlkIjoiYmExMTE2ZTItOGMyZi00ZTNkLThlNTAtYzk1NDM2MGNmOTcwIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoP1RFTEVHUkFNLS1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwb3J0IjoiNDQzIiwicHMiOiJAQjJIdWIiLCJzY3kiOiJjaGFjaGEyMC1wb2x5MTMwNSIsInNuaSI6Ind3dy53aW5kb3dzc2VhcmNodG9vbHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=
-vless://87a5d3eb-afd4-4193-9787-c54ef7c26c8c@172.64.88.251:8880?type=ws&host=patient-cake-39c7.44-e7a.workers.dev&path=/pyip=ProxyIP.KR.CMLiussss.net#%3E%3E%40ShadowsocksM%3A%3AUS
-vless://8a07740f-b932-4372-a3a2-ed91f184cd33@8.6.112.0:443?path=/eyJqdW5rIjoiNDBNWGY3Z0NPd0loZ2YiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119?ed=2560&security=tls&encryption=none&insecure=0&host=khamenei.dpdns.org&fp=chrome&type=ws&allowInsecure=0&sni=KhAmeneI.DPdNs.OrG#@V2rayNPVTConfig
-trojan://humanity@srv1.khatibirepair.ir:443?path=/assignment&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=www.calmlunch.com#TEL;Father_vpn
-vless://91a32c70-7a90-42ca-94d5-cd44b98cd262@www.b.mobilesari.ir:443?security=reality&encryption=none&pbk=6yOrgIsMRfTe-Gr9TYgyan-0mnKTNfk6fDBxVOiT4HM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=amp-api-edge.apps.apple.com&sid=5002b5329814b487#چنل عضو شو @v2ra_config

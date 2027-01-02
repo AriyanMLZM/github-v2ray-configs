@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vmess://eyJhZGQiOiJvdC5kaWdpc3RvcmV0Zy5pciIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIxZTYwYzU2Yy00M2E4LTQzYTAtYTBmZC0zOTlhYmNmNjYxYzkiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6Ijg5ODkiLCJwcyI6IuKZvu+4j/Cdl53wnZe88J2XtvCdl7vinqDwn4aU77iPIEBBVExBU19WMlZQTiB8IDc0MiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 vless://97ff65fa-ce80-42ed-b546-1514829c4ce1@43.174.246.115:443?path=/30262/api&security=tls&encryption=mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg&insecure=0&host=ded1.ircdn.lat&fp=chrome&type=httpupgrade&allowInsecure=0&sni=ded1.ircdn.lat#🇸🇬256022 | ⚡️Telegram = t.me/SOSkeyNET
 vless://23957702-65ba-4b54-b7fd-416a8caf27f9@87.58.203.23:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl8.zelviroi.org&sid=7da3ba09a037e956#@Selinc
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.121:19999#@V2ray_Alpha🪂 5
@@ -83,3 +82,4 @@ vless://8212a50b-25bf-4739-bba1-aaffb5ffc84c@194.55.189.249:40443?security=reali
 trojan://mitivpn@mitivpn.miti.lifestyle:443?type=ws&security=tls&path=/mitivpn?&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http/1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#configraygan
 vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@90.98.8.117:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM--ZEDMODEONVPN--ZEDMODEON--ZEDMODEONVPN--JOIN--ZEDMODEONVPN--ZEDMODEON-CHANNEL--ZEDMODEONVPNed=2048&security=tls&alpn=h2&encryption=none&insecure=0&host=jacqueline.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com# telegram @mtmvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.76:19999#@ICV2RAY
+vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:35947?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=l4cAcRonDBsZYKfKpJ4Th5ixqtzfWoO-P7zqg05HaQ0&sid=d480ba37937d80e2#[224086] - 🇺🇸 United States | @freenettir

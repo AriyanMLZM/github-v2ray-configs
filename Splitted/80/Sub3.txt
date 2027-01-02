@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vmess://eyJhZGQiOiJ0dW4uZnhodW50ZXIuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InR1bi5meGh1bnRlci5pciIsImlkIjoiZmYwMmVjNjgtMTkzNi00ZDYyLTg2MDQtMzYxZDQ3OWJiOTNhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL0ZyZWR4aHVudGVyICIsInBjcyI6IiIsInBvcnQiOiI2ODU2IiwicHMiOiLimqEwNSB8IOKaoVRlbGVncmFtID0gdC5tZS9leF9wcm94aWVzIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 vless://1d908702-d0ad-45a2-b18e-b58adaa6ec79@fstg.apziin.ir:8014?mode=auto&path=/?Telegram---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud//&security=none&encryption=mlkem768x25519plus.native.0rtt.T1a5tqMY0zwbdtmGl5CR9ddQhiqHbt3r-212rATofzA&host=soft98.ir&type=xhttp#𝗝𝗼𝗶𝗻 ➺ @CoonfigCloud
 vless://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d23br0fn2cyr09.cloudfront.net&fp=chrome&type=httpupgrade&allowInsecure=0&sni=d23br0fn2cyr09.cloudfront.net#@ConfigV2RayNG
 vless://61d839a8-2bc8-4739-a737-585d8fa38350@138.2.102.168:45119?type=ws&host=138.2.102.168&path=/#🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬
@@ -83,3 +82,4 @@ vless://0df351c9-5725-43ca-811d-0b5b2d7f35db@tr-pro.mobistora.ir:8036?mode=auto&
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#Tel-@ProxyMtAlpha🐗 5
 vless://02f02e8c-8c99-4339-af2e-5cf381cc1a9a@trust.honeycdn.org:2096?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=cf-de.honeyweb.net#Telegram 👉🏼 @planB_net  • 08
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.206:19999#✅  @vistav2ray کانال ما ✅
+vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com/&headerType=http&type=tcp# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]

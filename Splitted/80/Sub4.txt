@@ -29,7 +29,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://e228fd04-c980-0010-9f44-7bb93eee623d@ger.zitronn.ir:8443?path=/&security=tls&encryption=none&insecure=0&host=ger.zitronn.ir&fp=chrome&type=ws&allowInsecure=0&sni=ger.zitronn.ir#🇮🇷256698 | ⚡️Telegram = t.me/SOSkeyNET
 ss://YWVzLTI1Ni1nY206Y0NNSmdKVEEzQkE0ODlZVVlyRnE3WEhYU2lTcFdsTGE@46.17.47.58:18443#@cnetvpn 🇫🇮
 vless://31e19abc-cfda-4368-a80a-ea3429559668@31.76.27.151:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=play.google.com&fp=chrome&pbk=fzaq3JkJ6ULM9l1hlzzUFylSiUEmhMJTCIPujyF4_jY&sid=4c127fd284c9fc&spx=/ff9236d5a850696&type=tcp&headerType=none#@V2ray_confiig
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080?type=tcp&headerType=none#
 vless://75985152-e16e-4a48-87ff-35c2615e0ab5@147.45.46.157:8443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=apple.com#✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1&sni=202.146.222.29#%3E%3E%40oneclickvpnkeys%3A%3AHK
 vless://de178eba-d2c0-419b-849c-d66dcc0c0e3d@91.107.191.110:443?security=reality&encryption=none&pbk=AUlUBgfu10aO2aTaT-YwKbdh00NU1SP4uzZVt6Q0Th8&headerType=none&fp=chrome&spx=/583c1d205c1b22e&type=tcp&sni=es-us.vida-estilo.yahoo.com&sid=ee93f78385e68258#@daredevill_404
@@ -83,3 +82,4 @@ vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.195.56:8448?security=realit
 ss://YWVzLTI1Ni1jZmI6VmNGdXlYdk5EMnlRV1NGWQ@213.183.63.60:9054#⚡04 | ⚡Telegram = t.me/ex_proxies
 vless://81c00a21-0f6f-4de0-949c-2a119f7f1635@13.33.53.44:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=wet.edgesim.site&fp=chrome&type=ws&allowInsecure=0&sni=wet.edgesim.site#Telegram 👉🏼 @planB_net  • 05
 vless://4777d90d-265b-4927-a0d1-63f36ed1421c@94.241.172.107:443?mode=packet-up&pcs=67fa1e374feaeb232157317d6ace682475cb1a826e0cf8657151a254681aed62&path=/assets/nl02/&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=94.241.172.107#@ICV2RAY
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#@FarazV2ray

@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.116.35.9:19999#@proxy_online_net
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptZmhxMWtkc3V5eTU1aW5x@51.77.144.182:8080#@ghand_sheken
-vless://37d5517c-c793-4d5b-a0d4-52b7f0fc3d56@pnldir.connectads.ir:2054?security=reality&encryption=none&pbk=urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE&headerType=none&type=tcp&sni=www.microsoft.com&sid=c3d4e5f6#@monix_shop8 🌐
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptZmhxMWtkc3V5eTU1aW5x@tel-eliv2.mymasterpieceart.com:8080#⚡@EliV2ray
 vless://d685033d-1bc9-443a-ba10-e4b1ce9c3bd0@178.251.204.22:8443?security=reality&encryption=none&pbk=qTD5n8GkCYcA1bk4iUfstQvpIQKmfkGQB5o5Aq5RDD4&headerType=none&fp=chrome&spx=/1e9c9ad108120f0&type=tcp&sni=i.s-microsoft.com&sid=a301b593#🇨🇭 t.me/V2rayngVPN
 ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.220:8080#Channel%20%3A%20%40proxy_kafee%20
@@ -83,3 +80,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://0d0b3fe7-cd79-4ff4-a760-aa6e5357ab41@172.67.175.86:443?path=/pa&security=tls&encryption=none&insecure=0&host=hs-495e987f.ndkwiut2718.ir&fp=chrome&type=ws&allowInsecure=0&sni=ndkwiut2718.ir#@KAFING_2
 vless://857eead5-3381-4739-9c9d-06e9c52f8805@game.celvixo.ir:2087?path=/&security=none&encryption=none&host=cp.xelzano.ir&type=ws#@vmesskhodam
 trojan://MiTIVPN@151.101.56.7:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🌙
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@MDvpnSEC 🌱
+ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦
+vless://0568be18-2be9-48e7-b837-17add74d88e1@83.143.112.18:443?type=xhttp&security=reality&encryption=none&sni=se1.murzikvpn.site&fp=chrome&pbk=W_NrfJkoSRmDvTD9kqKLZIbxmlRy2tTf56bGvSe2q2U&sid=0d73fbc744a0e417&spx=/&path=/api/game&host=se1.murzikvpn.site&mode=auto#@fastkanfig

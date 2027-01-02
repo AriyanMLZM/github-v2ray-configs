@@ -3,6 +3,10 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.46:8080#@FarazV2ray
+vless://06285b43-b428-4512-9e49-715154406d4a@bl2-mwscloud.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=bl2-mwscloud.msemse.ru&fp=chrome&pbk=0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4&sid=165392389d994467&type=tcp&headerType=none#Channel : @Daily_Configs
+vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@leviko-nl1622.shopingggg.ir:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.asus.com&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&sid=b79e34c67850ba15&type=tcp&headerType=none#Channel : @Daily_Configs
+vless://e0d32158-891e-41b0-9320-42ef9d51092d@dl.tak2.uploadeliasiran03.ir:8443?security=reality&encryption=none&pbk=9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=39b301abbc615e74#@Capoit
 vless://37d5517c-c793-4d5b-a0d4-52b7f0fc3d56@pnldir.connectads.ir:2089?security=reality&encryption=none&pbk=W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&sni=www.apple.com&sid=f6a7b8c9#@B2Hub
 vless://a4b3ebb6-1bc4-452b-a30b-c3815dccf9ec@vh-pan-47.kingmna.com:31047?security=reality&encryption=none&pbk=7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ&headerType=none&fp=chrome&type=tcp&sni=aws.amazon.com&sid=b6195160d1118229#@meliproxyy
 vless://8525fe74-67e6-4a55-8a26-95f227bd1384@46.101.196.101:2096?alpn=http%2F1.1&encryption=none&fp=chrome&host=lucky-sky-0104.alvlirm444.workers.dev&path=%2F&security=tls&sni=lucky-sky-0104.alvlirm444.workers.dev&type=ws#%3E%3E%40oneclickvpnkeys%3A%3ADE
@@ -79,7 +83,3 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#@VIPV2rayNGNP5
 vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv4.zedmodeonfu.cyou:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM--ZEDMODEONVPN--ZEDMODEON--ZEDMODEONVPN--JOIN--ZEDMODEONVPN--ZEDMODEON-CHANNEL--ZEDMODEONVPNed=2048&security=tls&alpn=h2&encryption=none&insecure=0&host=agatha.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com#configraygan
 vless://88e0912f-a80d-5781-b0a4-62bc8d664258@65.109.209.69:9443?encryption=none&fp=chrome&security=tls&sni=s.vnexjet.ir&type=tcp#@VPsave
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080#TEL;Father_vpn
-vless://37d5517c-c793-4d5b-a0d4-52b7f0fc3d56@pnldir.connectads.ir:2089?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ&sid=f6a7b8c9&type=tcp&headerType=none#✅  @vistav2ray کانال ما ✅
-vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv4.zedmodeonfu.cyou:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN=2048&security=tls&alpn=h2&encryption=none&insecure=0&host=jasmine.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com#@meliproxyy
-vless://ec1bb388-649c-4deb-9eb1-a096b784e0d3@104.16.25.21:80?encryption=none&security=none&type=ws&host=round-truth-4e97-ppal03.vegasow726.workers.dev&path=/?ed=2560#🇺🇸Ch: @pPal03🇺🇸جوین بدید عزیزانم🇺🇸

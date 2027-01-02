@@ -3,6 +3,10 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#TEL;Father_vpn
+vless://b19b768d-bc57-4d03-9bea-61129ed5fef9@162.159.46.0:8880?encryption=none&security=none&type=ws&host=new.106-79e.workers.dev&path=/pyip=ProxyIP.SG.CMLiussss.net#t.me/ConfigFori  -  Config 88288
+vless://81cd8b38-b317-486b-a69c-2f826a37554e@195.123.221.36:443?security=reality&encryption=none&pbk=VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=946d06b6b1377d54#@meliproxyy
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGViXHVkODNjXHVkZGY3IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWJcdWQ4M2NcdWRkZjciLCJhZGQiOiI5MS4xMzQuNTQuMjM3IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
 vless://252f7811-d86f-4dc2-97e0-83d3172ef4b8@23.237.192.18:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=NvvQrD-Febpqip-6DM7al1RrjlwMzlEJzxCjtlgcu3Y&security=reality&sid=b9ab7b4fadce963c&sni=edge-us2.mystatic-cdn.ru&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3AXX
 vless://b2d2454a-3120-448e-8f5c-2cc02b9c39d8@3.164.159.128:443?allowInsecure=1&alpn=h3&encryption=none&fp=chrome&host=cf15.gedipo.cyou&mode=packet-up&path=/api/sync/v3&security=tls&sni=cf15.gedipo.cyou&type=xhttp#@V2ray_confiig
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.46:5555#T.me/Vpn_Mafia 🇯🇵
@@ -79,7 +83,3 @@ vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?security=tls&encrypt
 trojan://TgTrWOUNeU@66.33.22.242:30797?security=reality&pbk=RJ0RY863D8N8ntZJhZ_79rNb8BrKxZ2Tn-pr1W9iBEQ&headerType=&fp=chrome&spx=/&type=tcp&sni=is1-ssl.mzstatic.com&sid=16#🇺🇸139733 | ⚡️Telegram = t.me/SOSkeyNET
 vless://a87bf8a2-17a4-3054-b51e-876b5f1d0f24@5.181.171.2:443?security=reality&encryption=none&pbk=YNGotlyAx3ELUmi4lxOUjiEDmibqf1pPUTE9o3YYT2Y&host=/?BIA_TELEGRAM@leviconfigs_leviconfigs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=speed.cloudflare.com#@leviconfigs🪐-9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.124:19999#@monix_shop8 💎
-ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.46:8080#@FarazV2ray
-vless://06285b43-b428-4512-9e49-715154406d4a@bl2-mwscloud.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=bl2-mwscloud.msemse.ru&fp=chrome&pbk=0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4&sid=165392389d994467&type=tcp&headerType=none#Channel : @Daily_Configs
-vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@leviko-nl1622.shopingggg.ir:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.asus.com&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&sid=b79e34c67850ba15&type=tcp&headerType=none#Channel : @Daily_Configs
-vless://e0d32158-891e-41b0-9320-42ef9d51092d@dl.tak2.uploadeliasiran03.ir:8443?security=reality&encryption=none&pbk=9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=39b301abbc615e74#@Capoit

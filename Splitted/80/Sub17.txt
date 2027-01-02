@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.61:8080#@vmesskhodam
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.157:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@vasl_bashim
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.88.61.95:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#@meliproxyy
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.9:443#@ConfigV2RayNG
@@ -83,3 +82,4 @@ vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@fr-free.fastestrelay.com:443?path=/
 vless://cb5a2b85-eef0-4c67-937f-cf2ed7960720@cache.loyalsmile.net:2053?path=/cache&security=tls&encryption=none&insecure=0&host=cache.loyalsmile.net&fp=chrome&type=ws&allowInsecure=0&sni=cache.loyalsmile.net#🇮🇷IR-🚀@VPNine1
 vless://7b7f5625-eb06-41c0-8ce0-8c771efa0f17@as2.meow1o1.com:443?security=tls&type=ws&headerType=&path=/ws/1def1dfe16d053b3&host=uscdn.foxmeosh.com&sni=uscdn.foxmeosh.com&fp=chrome&alpn=http/1.1#🇮🇷IR-🚀@VPNine1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.83.114.26:19999#برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
+vmess://eyJhZGQiOiIxMDQuMTcuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvd3M/ZWRcdTAwM2QyMDQ4IiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJUZWxlZ3JhbSBAbXRtdnBuICIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9

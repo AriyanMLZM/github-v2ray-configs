@@ -3,11 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-vless://0f0b7f69-78e1-4e9e-8b35-0986444613e4@188.114.97.6:443?ed=2048&eh=Sec-WebSocket-Protocol&encryption=none&host=xwrivr.pages.dev&path=%2F&security=tls&sni=xwrivr.pages.dev&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
-vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@MDvpnSEC 🌱
-vless://5565d325-4c89-4854-6002-c1f9f7141149@drink.qirvud.ir:8080?security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&encryption=none&path=&sni=tgju.org&fp=chrome&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&sid=9aedd2b94769&spx=/#🇩🇪  ویژه ایرانسل
-vless://4574ff5c-01b6-4eb2-a32a-aaaef69a3d62@172.66.40.229:2096?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=freenettunneling.sahanwickraramasinghe.tech&fp=chrome&type=ws&allowInsecure=0&sni=freenettunneling.sahanwickraramasinghe.tech#@Nexus_Panell چنل تلگرام
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.36.105:19999#@FarazV2ray
 vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@108.162.198.178:8080?eh=Sec-WebSocket-Protocol&encryption=none&host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
 vmess://eyJhZGQiOiIxNjMuOC40NC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+Hr/Cfh7Ug8J+OhEBleGNsYXZldnBuIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
 vless://f911cfc2-32e6-4f34-87b6-31e3d4165d42@dl6.cacatoo.ir:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=dl6.cacatoo.ir#@monix_shop8 🌐
@@ -83,3 +78,8 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8
 vless://fd3a4d9f-7046-4b20-9f58-11ff455e11df@tr.parsclad.ir:37447?security=reality&encryption=none&pbk=lTpDCNC2RYBlKblFo9h5Dbbz7FSIJMLmbnVOFCbdlBk&headerType=&fp=chrome&spx=/3b8386ff48b485e&type=tcp&sni=blogs.nvidia.co.jp&sid=f4556a56e9fc86#@Capoit
 vless://5b754a1a-11aa-4df9-a8ba-44af9a579fe1@94.228.171.159:8443?security=reality&encryption=none&pbk=hcjZwWlIplwEKT-Ea-vTM2n4jwiTCeL9wTUZG0WgCj0&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=de.b2ai.top#@Tarkahodeh 🏴󠁧󠁢󠁷󠁬󠁳󠁿
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#All Operators @MaSTeRSeRVeR1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.20.18:19999#@proxy_online_net
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.98:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#🔰 @prrofile_purple (تلگرام)
+vmess://eyJhZGQiOiJnZWZvcmNlLXJ0eC5zaW1wcm9vbmxpbmUuYml6LnRyIiwiYWlkIjoiMCIsImFscG4iOiJoMixodHRwLzEuMSIsImZwIjoiIiwiaG9zdCI6InNjaG9sYXIuZ29vZ2xlLmNvbSIsImlkIjoiMzYyMmZhMzQtMjQ2OC00MzM1LWJlNjYtNWJlZmMyMGRkZWUwIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoieGh0dHAiLCJwYXRoIjoiLz9lZFx1MDAzZDI1NjAiLCJwY3MiOiIiLCJwb3J0IjoiMjg1IiwicHMiOiIg4pqc77iP8J2XnfCdl7zwnZe28J2XuyDinqBbVGVsZWdyYW06dGlrN25ldF92cG5dIiwic2N5IjoiYXV0byIsInNuaSI6ImFzdXMtcm9nc3RyaXguc2ltcHJvb25saW5lLmJpei50ciIsInRscyI6InRscyIsInR5cGUiOiJhdXRvIiwidiI6IjIiLCJ2Y24iOiIifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@142.202.49.109:19999#🇺🇸 t.me/V2rayngVPN
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.123.120:19999?type=tcp&headerType=none#%40proxy_kafee%20%20%F0%9F%91%91%2018

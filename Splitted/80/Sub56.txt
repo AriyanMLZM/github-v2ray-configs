@@ -3,10 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#@FarazV2ray
-vless://55240d8d-5891-4d84-882d-394e14b51b85@lon.edgeptr.org:443?mode=auto&path=/api/v1/data&security=reality&encryption=none&pbk=NgeK43tvGe6YZNEdr4HL-CdimEA59KNFtu1nCNh8LFE&fp=chrome&spx=/assets/img?v=2&type=xhttp&sni=ajax.aspnetcdn.com&sid=f0eb800bd980b00b#@WallWeb Veilora 🇬🇧 GB London Reality
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.104:19999#@ConfigV2RayNG
-vless://153e2ecd-4f02-4c88-9d78-90d26570946f@data.nightnet.ir:55863?security=none&encryption=mlkem768x25519plus.native.0rtt.cfJHHVpdgs9PAwyLidezn1gBruqTSwVddIZ-sc57zDw&host=play.google.com&headerType=http&type=tcp#@Cnetvpn 🇩🇪
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@leviko-us2858.shopingggg.ir:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#🔰 @prrofile_purple (تلگرام)
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#𝗝𝗼𝗶𝗻 ➺ @𝘾𝙤𝙤𝙣𝙛𝙞𝙜𝘾𝙡𝙤𝙪𝙙
 vless://4168f024-0039-49cd-8946-1379b9c4359b@192.71.218.29:443?mode=auto&pcs=5a371ba98ae6afc7990b185206034dc27e8dfb0d1b8024f4c4a303e932da2aa9&path=/&security=tls&alpn=h3&encryption=none&fm={"udp":[{"settings":{"dgram":true,"ips":[192.71.218.29]},"type":"xicmp"}]}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=reza-barfi.xyz#@MigMigVPNSHOP
@@ -83,3 +79,7 @@ vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJo
 trojan://mitivpn@188.114.97.6:443?path=/?mitivpn&security=tls&alpn=http/1.1&insecure=0&host=sdasdfgv.global.ssl.fastly.net.mitivpn-a.site&fp=chrome&type=ws&allowInsecure=0&sni=global.fastly.com.mitivpn-a.site#TEL;Father_vpn
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Tel@v2ray_configs_pools 🇮🇹
 vless://dc8dcc6a-f3ff-4dca-9909-581eff8c1b16@stm.fovrax.ir:443?security=reality&encryption=none&pbk=Iw5X4tpu-uNqn_x2yez3y1w2St80sStgTQhwOFmGoDc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=ff0583a4e8563440#@VPsave
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.109.228.76:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@ConfigV2RayNG
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-0156
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpweU81WHZ5Q2JQMjl5cUs4WGJyRjEx@82.38.31.192:8080?#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%201%20-%20%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.48.23:19999#@MigMigVPNSHOP

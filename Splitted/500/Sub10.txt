@@ -3,9 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.200.167:443#خرید اشتراک اختصاصی @MDvpnSECBot
-ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#Telegram:@v2rayng3
-ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.178:8080#vpnbaz
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.9:19999#%F0%9F%87%AA%F0%9F%87%B8ES-93.177.115.9-0513
 vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&type=ws&sni=aws95-03d6.ir-learn.com#@filembad
 vmess://eyJhZGQiOiJ0dW4uZnhodW50ZXIuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InR1bi5meGh1bnRlci5pciIsImlkIjoiZmYwMmVjNjgtMTkzNi00ZDYyLTg2MDQtMzYxZDQ3OWJiOTNhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL0ZyZWR4aHVudGVyICIsInBjcyI6IiIsInBvcnQiOiI2ODU2IiwicHMiOiLimqEwMyB8IOKaoVRlbGVncmFtID0gdC5tZS9leF9wcm94aWVzIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
@@ -429,7 +426,6 @@ vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?en
 vless://90ef664a-69f0-460d-bb79-12a5efd298e9@185.126.11.168:777?security=reality&encryption=mlkem768x25519plus.native.0rtt.A5AkGm9Axj0aJcUSauHeNg-yH8UxZVEMGnv2XX6g3xc&pbk=Y2rq7hgWHOAEj7uLp-6EPPYDBhVSQ_WTZz5XochF4xE&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=75bd5f5d7b8651f3#@V2raySaman
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@46.105.222.156:19999#برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6UlpOQnN6WXlXbzU%3D@51.77.225.200:8388#%3E%3E%40V2rayNG3%3A%3AXX
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@103.14.27.239:19999#%40proxy_kafee%20%F0%9F%91%91%2014
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.50.214.5:19999#@v2rayyng7Hamrahaval💙
 trojan://0c075281-23c1-4e73-b52f-86e6991a537c@91.228.155.198:443?host=a6lcn.d1pu.3vx.yg.250602.cc.cd&path=/pg/li8571-f86256e9bb5299f2&sni=a6lcn.d1pu.3vx.yg.250602.cc.cd&type=ws#@V2ray_confiig
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080?type=tcp#%40V2raysCollector%20%F0%9F%8F%B5%EF%B8%8F
@@ -503,3 +499,7 @@ vless://55240d8d-5891-4d84-882d-394e14b51b85@cdn-ams.edgeptr.org:443?path=/&secu
 vless://fc1f6c3b-ca7d-4b81-9ae3-e8a20db97e90@89.125.94.140:11443?security=reality&encryption=none&pbk=945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=141.0.187.6&sid=21bb339df984afbd#@MigMigVPNSHOP
 vless://0dfbc01e-db05-4db8-b7ec-dbfa82ec5c78@v2kingshop.cfd:443?encryption=none&security=tls&type=xhttp&headerType=none&path=/stream&host=v2kingshop.cfd&mode=auto&sni=v2kingshop.cfd&alpn=h2#🇫🇮 Finland Tunnel • آیپی ثابت
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.27:19999#%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.27-0164
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.154.136.231:19999#🇺🇸 t.me/V2rayngVPN
+vless://45e66283-51ea-4184-8104-bef27b73b989@84.75.64.108:443?security=reality&encryption=none&pbk=WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=bcd707t.es21.hopnode.icu&sid=44c5c40fa91e2b97#@v2ray_configs_pools
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.162:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.162-0153
+vless://5ed7fb94-bacd-485b-aca1-6a439738ed1f@tunnle.izumii.ir:2009?security=none&type=tcp&headerType=&path=&host=#🇮🇷⇆🇹🇷| 𝐓𝐮𝐧𝐞𝐥

@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.178.171:443# 🇩🇪 29@shadowsockskeys
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.103.207:19999#%F0%9F%87%AF%F0%9F%87%B5JP-149.88.103.207-5637
 vless://ef739806-3059-47d0-abc6-9a7d85c6f224@137.175.100.108:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=chrome&pbk=FW8vs23wRi1U9TUcuDWELyiZYjbmHjOwc1GEojlnK0s&sid=138b8b7095503302&encryption=none&type=tcp#⚡06 | ⚡Telegram = t.me/ex_proxies
 vless://4e20435d-755d-49b5-894c-5e068b21389a@178.214.127.50:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg&security=reality&sid=208fcaa5883d97bb&sni=s4z21lap4a.mail.ru&type=tcp#👽38@oneclickvpnkeys
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGRDNyQ3VPc3hPYXk=@15.235.75.71:8388#@v2rayng3
@@ -81,5 +83,3 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://d171491a-9995-46ce-8719-f64463ca3a45@104.26.0.7:443?path=/download.php&security=tls&encryption=none&insecure=0&host=sertraline.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=sertraline.adaspoloandco.com#@leviconfigs🪐-23
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.182.139:19999?type=tcp&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#@B2Hub
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.51.22:19999#@meliproxyy
-vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@leviko-nl1622.shopingggg.ir:443?security=reality&encryption=none&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=b79e34c67850ba15#Tel-@ProxyMtAlpha😈 3
-vless://2cd5f052-6455-4153-b7d3-0545184dc64c@201.24.49.69:4100?encryption=none&path=%2Fv1&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AXX

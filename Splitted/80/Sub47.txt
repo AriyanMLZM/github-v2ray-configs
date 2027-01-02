@@ -46,7 +46,6 @@ vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.36.9:19999#@vasl_bashim
 vless://b37f0ada-79ea-4bf6-9bfd-858e8ff7e6c4@vip.black-tuunel.shop:443?path=/Black-tunnel&security=tls&encryption=mlkem768x25519plus.native.0rtt.TXURi8qAdA9a-7P6EZPsUROkL_jx5DRQTOHg8HLNmRY&insecure=0&host=vip.black-tuunel.shop&fp=chrome&type=ws&allowInsecure=0&sni=vip.black-tuunel.shop#🔰 @prrofile_purple (تلگرام)
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.101.131:19999#@hex_proxy ⁸
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.133:19999?type=tcp&headerType=none#%40proxy_kafee%20%20%F0%9F%91%91%203
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.79:19999?#✅  @vistav2ray کانال ما ✅
 vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAam9qb19jb25maWcgfCAxNkE4NkYiLCJhZGQiOiI0NS40My4xOTIuNDQiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
 vless://9e811e76-dd3c-4633-a45c-019b5f325376@xray1-direct-mci1-fs-ce.freesocks.work:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dl.google.com&fp=chrome&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI#@vmesskhodam
@@ -83,3 +82,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1Mm9qN1RmV3dZSUg3SWhzUzVUUjhi@82.38.31.192:8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.128.66.100:19999#🇺🇸 t.me/V2rayngVPN
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5dHcyYXdu@pl140.vpnbook.com:443#%3E%3E%40oneclickvpnkeys%3A%3APL
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.106:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#@fastkanfig
+vless://95f226a4-0301-6bd2-867f-89df7b7f5c87@multipanel-production-f5dd.up.railway.app:443?encryption=none&security=tls&sni=multipanel-production-f5dd.up.railway.app&fp=chrome&alpn=http/1.1&type=ws&path=/ws/95f226a4-0301-6bd2-867f-89df7b7f5c87&host=multipanel-production-f5dd.up.railway.app#کانال @FaultPass

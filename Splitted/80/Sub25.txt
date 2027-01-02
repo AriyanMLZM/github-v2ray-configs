@@ -3,6 +3,10 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+vless://982b57eb-8f57-49ea-a087-42b90dddb64b@157.180.94.33:8880?type=grpc&serviceName=@cephalon_ai_bot&authority=@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala&security=none#🚸 Cephalon_ala-[15]
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#✅ t.me/bigAVPN ایران آزاد 👑
+vless://c2c0aa75-dd08-48e7-8dc2-db81d6938c56@pars.rgteam.ir:443?alpn=http/1.1&encryption=none&host=pars.rgteam.ir&path=/apira-m/nEVHv74ilk4iTkkTPxX0An6Qt6U&security=tls&sni=pars.rgteam.ir&type=ws#🇩🇪256773 | ⚡️Telegram = t.me/SOSkeyNET
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.37:19999#Tel-@ProxyMtAlpha🌶️ 8
 vless://f911cfc2-32e6-4f34-87b6-31e3d4165d42@dl6.cacatoo.ir:443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&sni=dl6.cacatoo.ir#@filembad
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.149:19999#@kurdconfig
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.20.7:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#@VPsave
@@ -65,7 +69,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@108.162.198.178:8080?eh=Sec-WebSocket-Protocol&encryption=none&host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
 vmess://eyJhZGQiOiIxNjMuOC40NC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+Hr/Cfh7Ug8J+OhEBleGNsYXZldnBuIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
 vless://f911cfc2-32e6-4f34-87b6-31e3d4165d42@dl6.cacatoo.ir:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=dl6.cacatoo.ir#@monix_shop8 🌐
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.100:19999#%40ghand_sheken
 vless://30e4c878-15ca-4f53-ab32-04c60ecd3f31@172.65.90.52:8880?encryption=none&security=none&type=ws&host=blue-rice-7142.30-346.workers.dev&path=/pyip=ProxyIP.US.CMLiussss.net#%3E%3E%40ShadowsocksM%3A%3AUS
 vless://SoonTeam @fr.abbaas.net:443?security=reality&encryption=none&pbk=wBh3jtk45kBonp2-uVqsx71F4ziNH7vZcU6DAC6t2xs&headerType=&fp=chrome&spx=/96792ab71d05b03&type=tcp&sni=stg.crazimals.com&sid=7e3eec#FRANCE🇫🇷-@SoonTeam|📊2.02TB
 vless://44285ef8-77e0-4d48-a1fc-e5cf58898f87@157.180.81.207:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&fp=chrome&sni=tcptlsdigikala.savfasf.ir.#⚡️  @Nap_v2ray 🇩🇪
@@ -80,6 +83,3 @@ vless://4bf5a71c-d726-4585-b095-7396675706d5@72.56.81.165:40443?security=reality
 vless://a51f9538-ba26-4570-aa9b-7a816123f4e0@germany2.emergency-service.org:443?path=/&security=tls&encryption=none&insecure=0&host=germany2.emergency-service.org&fp=chrome&type=ws&allowInsecure=0&sni=germany2.emergency-service.org#🔰 @prrofile_purple (تلگرام)
 trojan://ee1b9e94-9b95-11ef-8967-f23c91cfbbc9@5c71bf3c-swmcg0-sz052u-amya.cu.plebai.net:15229?sni=5c71bf3c-swmcg0-sz052u-amya.cu.plebai.net&allowInsecure=1#🌍256813 | ⚡️Telegram = t.me/SOSkeyNET
 vless://590dfbde-f8c8-429b-b947-39bb767ddd9c@104.24.87.230:80?encryption=none&security=none&type=ws&host=square-moon-bc81-ppal03.tivere6418.workers.dev&path=/?ed=2560#🔥Ch: @pPal03🔥
-vless://06285b43-b428-4512-9e49-715154406d4a@194.242.46.101:443?security=reality&encryption=none&pbk=O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=buchacloud.msemse.ru&sid=15a718e184b318cd#برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
-vless://977bac99-33d4-408a-91f5-0ce737793a54@172.64.159.64:80?security=none&allowInsecure=0&encryption=none&type=ws&host=britain.vipserver14.workers.dev&path=/?ed=2048#🇬🇧 CxrolVPN
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.128:19999#@OutlineReleasedKey

@@ -3,6 +3,8 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.50.214.2:19999#🇨🇭249904 | ⚡️Telegram = t.me/v2ray_configs_pools
+vless://d94fec81-4f2c-409f-99a2-e06f5f54a10a@net.ultimateseale.com:2096?path=/&security=tls&encryption=mlkem768x25519plus.native.0rtt.aNZjFw01gMWHMkUljE71a2vnwjASpvMa0iBB19gCrTg&insecure=0&host=net.ultimateseale.com&fp=chrome&type=ws&allowInsecure=0&sni=net.ultimateseale.com#🇮🇷IR-🚀@VPNine1
 vless://083399de-c587-47b3-aa4b-7ae55e40d68f@193.151.133.114:1000?security=&encryption=none&headerType=none&type=tcp#@CUSTOMVPNSERVER
 vless://62cd6e5a-f41a-462a-8df9-31ab0ef75e46@minimize-evenness.cdn-content.com:443?path=/ws&security=tls&alpn=http/1.1&encryption=none&host=minimize-evenness.cdn-content.com&fp=chrome&type=ws&allowInsecure=0&sni=minimize-evenness.cdn-content.com#@monix_shop8 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.27:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.27-0177
@@ -14,7 +16,6 @@ vless://e7f6f783-6754-4228-a5d0-aeed84b9949a@172.66.214.247:8880?encryption=none
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.123.20:19999#IRAN_V2PING@
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.155.131.124:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#[31532] - Telegram : @V2All
 ss://YWVzLTI1Ni1jZmI6anQyZWtCTmM5SHVWdG0yYQ@217.30.10.44:9052#🇵🇱02 | ⚡Telegram = t.me/ex_proxies
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.122.94:19999?type=tcp&headerType=none#%40proxy_kafee%20%20%F0%9F%91%91%201
 vless://14b48651-3738-4926-bc09-4c04e87ff80b@89.144.30.154:443?encryption=none&security=tls&sni=static.lotussec.com&fp=chrome&alpn=h2&insecure=0&allowInsecure=0&type=xhttp&host=static.lotussec.com&path=/Join-JavidnamanIran-on-Telegram&mode=stream-one#🇩🇪139874 | ⚡️Telegram = t.me/SOSkeyNET
 vless://753f569c-2df2-447d-b535-18943673fefa@ir1.katooniha.my.id:2081?encryption=none&security=tls&type=ws&headerType=none&path=/&host=filimo.com&sni=fr-2.pptel.ir&fp=chrome#🇮🇷256824 | ⚡️Telegram = t.me/SOSkeyNET
 vless://06d44c57-8e1a-41f4-b9c4-65d35869e078@78.17.109.126:13868?security=reality&encryption=none&pbk=YxGdcVKnOjKUtaG-E68lzI_rd9DI5RvsbLY0qyMFX2w&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wp.pl&sid=e852dc#🇵🇱139889 | ⚡️Telegram = t.me/SOSkeyNET
@@ -82,4 +83,3 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYUkZOOHFNcm5xb1NLZWhLYjhMbWFoVEVCeTdxdWFsag@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.79:19999#🇺🇸@v2ray_configs_pools🎖سرور8
 vless://8344360f-0349-4784-a19f-33fd92e89389@188.114.98.0:443?mode=gun&security=tls&encryption=none&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","length":"10-20","delay":"10-20"}},{"type":"fragment","settings":{"packets":"1-1","length":"1-3","delay":"5"}}]}&insecure=0&fp=unsafe&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#🇨🇦256759 | ⚡️Telegram = t.me/SOSkeyNET
 vless://fd2b9390-a192-416b-a5aa-d36032109cb3@cdn.id.supercell.com:443?path=/ddeb189f4c124344a2023128&security=tls&alpn=http/1.1&encryption=none&host=d2h008me94llq4.cloudfront.net&fp=hellochrome_120&type=ws&allowInsecure=0&sni=d2h008me94llq4.cloudfront.net#🇳🇱 t.me/V2rayngVPN
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵

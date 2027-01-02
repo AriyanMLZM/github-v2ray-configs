@@ -3,6 +3,10 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080?type=tcp#v2ray_dalghak
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#@vpnsal
+vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws95-03d6.ir-learn.com#Tel-@ProxyMtAlpha🌶️ 2
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.141.52:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.36.105:19999#%40FarazV2ray
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-il7549.shopingggg.ir:19999?#Channel : @Daily_Configs
 vless://3f5d77ff-a0b7-4214-8a27-aea1febf1548@5.222.118.93:8080?encryption=mlkem768x25519plus.native.0rtt.6yx60BfmRYr99B7KnmVVJIA-k-GZ_5V4Un8szRHFzA8&security=tls&type=tcp&headerType=none&host=nuv.v2mamad-fee.loc.cc&sni=nuv.v2mamad-fee.loc.cc&fp=chrome&alpn=h3,h2,http/1.1#@VPsave
@@ -79,7 +83,3 @@ vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9z
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.222.112.197:19999#🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.123.121:19999#@ConfigV2RayNG
 vless://b146167d-ae82-4cd4-907c-e28f124d68e8@201.78.130.42:443?security=tls&alpn=http/1.1&fp=chrome&sni=edge-de-2688.lumetracloudnetwork.app#@meliproxyy
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.114.236:19999#@ConfigV2RayNG
-vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?security=tls&encryption=none&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=v5p.sabermusic.ir#Telegram 👉🏼 @planB_net  • 04
-vless://efd400cd-98e1-4a9b-a98c-6f4a3b7cce7f@31.77.170.110:443?security=reality&encryption=none&pbk=TC8D2edifNXaro0S31ZiC9izi8tAmXJyxdOHptwNUTw&host=/?JOIN_TELEGRAM@leviconfigs_leviconfigs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=edge-nl.mystatic-cdn.ru&sid=660c1badc77a422b#@leviconfigs🪐-4
-vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLimb7vuI/wnZed8J2XvPCdl7bwnZe74p6g8J+GlO+4jyBAQVRMQVNfVjJWUE4gfCA3NDEiLCJzY3kiOiJub25lIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9

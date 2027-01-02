@@ -3,6 +3,7 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.134.118.18:19999#🇱🇰 Join+Telegram:@Farah_VPN 🇱🇰
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@66.163.123.122:19999#@vmesskhodam
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4YWYyMjZiNzcyNmY0ZDRjYjVjNzJmZTNiNTcwNTBmMA==@3.75.179.86:443#Telegram:@v2rayng3
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080#@monix_shop8 💎
@@ -82,4 +83,3 @@ vless://475d944f-758a-4f33-a135-8127ac325cfa@194.39.254.187:21422?mode=auto&path
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.88.16:52014?security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#@fastkanfig
 vless://456f5b41-469e-4db8-b692-4c6ce4c9108d@wjends.zelmuro.ir:19462?mode=auto&path=/&security=reality&encryption=none&pbk=59Fl4mMEYwB2pOcBZzX4Bdd0OA4xG8BXjd73RtER_QQ&fp=chrome&type=xhttp&sni=radar.arvancloud.ir&sid=16fbfc284dcf4954#@VPsave
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.189.142:19999#%F0%9F%87%AB%F0%9F%87%B7FR-172.99.189.142-0527
-vless://313d5e18-7c14-4c53-a87a-a20b64899b74@nl01.oasisv.su:443?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl01.oasisv.su&sid=e632bdae512b4ccc#@ConfigV2RayNG 👑 1

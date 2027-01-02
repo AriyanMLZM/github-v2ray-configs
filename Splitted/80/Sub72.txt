@@ -3,7 +3,6 @@
 #support-url: https://github.com/AriyanMLZM/github-v2ray-configs/issues
 #profile-web-page-url: https://github.com/AriyanMLZM/github-v2ray-configs
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.177.109.37:19999#🔰 @prrofile_purple (تلگرام)
 vless://90da514d-8888-4a53-912e-ac2981c8c6ee@188.220.67.140:2087?path=%2F8f2690e2d016&security=&encryption=none&type=ws#%3E%3E%40V2rayNG3%3A%3AXX
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.19.28.118:19999#@EXPRESSVPN_420
 vless://a74e9161-c87d-4d6a-972b-364a9e2287ac@vpn.pingooshop.ir:25891?security=none&encryption=none&headerType=none&type=tcp#🇫🇷256631 | ⚡️Telegram = t.me/SOSkeyNET
@@ -26,6 +25,7 @@ vless://7044c50d-2ff7-4f42-9351-1f7f99aaa886@63.184.201.29:443?security=tls&type
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.114.120.48:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#@V2ray_confiig
 vmess://eyJhZGQiOiI4Ny44Mi4yMDYuMTciLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiMTI3MCIsInBzIjoiQE91dGxpbmVSZWxlYXNlZEtleSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsIm5hbWUiOiJ2MmdvIHwg8J+HrPCfh6cgR0IgfCBWTUVTUyB8IDUwOSJ9
 vless://4510982e-27aa-42ec-b7b8-22e6b7d345ca@kwkwkwkw.captain-na.com:29083?security=reality&encryption=none&pbk=TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU&host=www.google.com&headerType=http&fp=chrome&spx=/&type=tcp&sni=www.google.com&sid=e38d74e1#@V2ray_confiig
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDczY3Q2xXNlRaY05iTHlHazFmV1JJ@82.38.31.204:8080?#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%203%20-%20%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.86.49.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇺🇸256683 | ⚡️Telegram = t.me/SOSkeyNET
 vless://62889ef3-ff14-4931-b612-726ba602796c@webshecan.webredirect.org:2087?type=tcp&security=reality&fp=chrome&pbk=2M6UwPCIFyRuf41xzoiHRo_5DUDNBs8lfe-sK3c8-Dw&sni=www.speedtest.net&flow=xtls-rprx-vision&sid=53242a95&spx=/#@WebShecan-28Mordad-1
 trojan://humanity@8.47.69.0:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#Telegram:@v2rayng3
